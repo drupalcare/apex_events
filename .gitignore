@@ -1,1 +1,42 @@
+# .gitignore for the drupal.org project `apex_events`.
+#
+# .gitattributes decides what is left out of the release tarball. This file
+# decides what never enters the repository. A .gitignore never untracks a file
+# that is already tracked, so it is safe in a repository that already holds
+# these files.
+#
+# Every project-specific entry below is derived from the export-ignore list in
+# .gitattributes. Add to both together.
+
+# --- OS and editor noise -----------------------------------------------------
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Dependencies, installed rather than committed ---------------------------
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+
+# --- Tooling caches ----------------------------------------------------------
+.phpunit.result.cache
+.phpcs.cache
+.stylelintcache
+.eslintcache
+.twig-cs-fixer.cache
+
+# --- Build output ------------------------------------------------------------
+/dist/
+/build/
+
+# --- Local tool files ---------------------------------------------------
+.claude/
+
+# --- Python caches left by local scripts (added 2026-12-09) -----------------
+__pycache__/
+*.pyc

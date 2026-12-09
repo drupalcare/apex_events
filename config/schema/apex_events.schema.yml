@@ -1,0 +1,15 @@
+# Config schema for the APEX Events theme.
+#
+# Core has no wildcard schema for `<theme>.settings`, so a theme must declare
+# its own, as core's themes (olivero, claro, stark) do.
+#
+# `type: apex_theme.settings` rather than `theme_settings`: once the theme
+# settings form is saved, this object holds the same keys as apex_theme's,
+# merged from every `apex_<module>.theme_settings` fragment. `theme_settings`
+# alone would cover only `logo`, `favicon` and `features`.
+#
+# Add keys below only if they belong to this theme alone; shared keys belong
+# in the fragment of the module that owns them.
+apex_events.settings:
+  type: apex_theme.settings
+  label: 'APEX Events theme settings'

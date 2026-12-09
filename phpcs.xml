@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Ruleset for the APEX Events sub-theme. Self-contained: every path it
+  references resolves inside this directory, so it works the same in a
+  drupal.org release.
+
+  - `extensions` is limited to PHP files, so PHPCS does not read css/ through
+    the Drupal standard's CSS sniffs.
+  - LineLength is excluded for tests/ and *.md, as Drupal core does.
+  - @author tags are allowed.
+  - `ValidFunctionName` strict mode is off: strict mode rejects two adjacent
+    capitals, so a test named testRendersACard fails on the article "A". It
+    still flags snake_case method names.
+-->
+<ruleset name="APEX Events">
+  <description>APEX Events sub-theme coding standards - Drupal + DrupalPractice.</description>
+
+  <file>.</file>
+
+  <arg name="extensions" value="php,module,inc,install,test,profile,theme"/>
+
+  <exclude-pattern>*/node_modules/*</exclude-pattern>
+
+  <rule ref="Drupal"/>
+  <rule ref="DrupalPractice"/>
+
+  <rule ref="Drupal.Commenting.DocComment.AuthorTag">
+    <severity>0</severity>
+  </rule>
+  <rule ref="DrupalPractice.Commenting.AuthorTag">
+    <severity>0</severity>
+  </rule>
+
+  <rule ref="Drupal.Files.LineLength.TooLong">
+    <exclude-pattern>*.md</exclude-pattern>
+    <exclude-pattern>*/tests/*</exclude-pattern>
+  </rule>
+
+  <rule ref="Drupal.NamingConventions.ValidFunctionName">
+    <properties>
+      <property name="strict" value="false"/>
+    </properties>
+  </rule>
+</ruleset>

@@ -1,0 +1,26 @@
+# APEX Events theme settings.
+#
+# This file must live in config/install/, not config/optional/: core's
+# ConfigInstaller::installOptionalConfig() installs only config entities
+# from config/optional, so simple config there is silently skipped. The
+# block.block.*.yml files stay in config/optional because they are entities
+# with dependencies.theme (as in core/themes/olivero).
+#
+# Every key this theme needs must be declared here. There is no base-theme
+# fallback: ThemeSettingsProvider::buildThemeSettings() reads
+# system.theme.global plus <theme>.settings only.
+
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+
+logo:
+  use_default: true
+
+favicon:
+  use_default: true
