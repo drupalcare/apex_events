@@ -1,0 +1,20 @@
+/* cspell:ignore mainnav */
+/**
+ * @file
+ * APEX Events: the main menu (in the header region), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/events/v001/home.html (.mainnav).
+ * Verdicts (CSS-10): SUB; the spacing uses the variable apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight or the underline. The underline color
+ * is in css/scheme/apex_events-scheme.css (CSS-87). The hidden arrows are the
+ * block setting menu__hide_arrows_on, written by mockup_frame.py.
+ */
+
+@layer apex.subtheme {
+  /* Bold labels and an underline on the current page (mockup 3px; 2px, a token, CSS-36). */
+  .hx-sc-main-menu .apex-menu__link {
+    border-width: 0 0 var(--apex-px2);
+    border-style: solid;
+    font-weight: var(--apex-font-bold);
+  }
+}
