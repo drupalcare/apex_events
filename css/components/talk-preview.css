@@ -1,0 +1,56 @@
+/**
+ * @file
+ * APEX Events: program card preview on the call-for-speakers form, layout and type only.
+ *
+ * The section and card are built by js/talk-preview.js, under the "What is the
+ * talk about?" field. Colors are not here: the scheme file sets them (CSS-87).
+ * Without JavaScript none of these classes exist on the page.
+ */
+
+@layer apex.subtheme {
+  /* The section: one column under the field, with the form's own spacing above it. */
+  .apex-events-talk-preview {
+    margin-block: var(--apex-space-m);
+  }
+
+  .apex-events-talk-preview__heading {
+    margin: 0 0 var(--apex-px8);
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+  }
+
+  /* The card: a thin outline, so its edge shows without color (and in forced colors). */
+  .apex-events-talk-preview__card {
+    display: grid;
+    gap: var(--apex-px8);
+    padding: var(--apex-space-s);
+    border: var(--apex-border-thin) solid;
+    border-radius: var(--apex-radius-md);
+    overflow-wrap: anywhere;
+  }
+
+  .apex-events-talk-preview__card > p {
+    margin: 0;
+  }
+
+  .apex-events-talk-preview__title {
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-snug);
+  }
+
+  .apex-events-talk-preview__speaker {
+    font-weight: var(--apex-font-semibold);
+  }
+
+  .apex-events-talk-preview__count {
+    font-size: var(--apex-text-2xs);
+  }
+
+  /* Placeholder lines (a field still empty): italic, so the state is not shown by color alone. */
+  .apex-events-talk-preview .is-placeholder {
+    font-style: italic;
+  }
+}

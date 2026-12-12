@@ -17,3 +17,27 @@ scheme:
       css/scheme/apex_events-scheme.css: {}
   dependencies:
     - apex_events/global
+
+# Live program-card preview on the speaker proposal form (feature EV3).
+talk_preview:
+  css:
+    component:
+      css/components/talk-preview.css: {}
+  js:
+    js/talk-preview.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex_events/global
+
+# Links to single passages of a talk transcript (feature EV4).
+transcript_links:
+  css:
+    component:
+      css/components/transcript-links.css: {}
+  js:
+    js/transcript-links.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex_events/global

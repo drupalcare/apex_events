@@ -26,3 +26,32 @@
 .hx-sc-footer-logo .site-name-link {
   color: var(--r-heading);
 }
+
+/* Speaker card preview (css/components/talk-preview.css sets its layout). */
+.apex-events-talk-preview__card {
+  color: var(--r-text);
+  border-color: var(--r-border);
+  background-color: var(--r-background);
+}
+
+.apex-events-talk-preview__heading,
+.apex-events-talk-preview__title {
+  color: var(--r-heading);
+}
+
+/* Transcript passage links (css/components/transcript-links.css sets their size). */
+.apex-events-transcript-link {
+  color: var(--r-link);
+}
+
+.apex-events-transcript-link:hover {
+  color: var(--r-link-hover);
+}
+
+.apex-events-transcript-link:focus-visible {
+  outline-color: var(--apex-focus-ring-color);
+}
+
+.apex-events-transcript-passage.is-targeted {
+  outline-color: var(--r-link);
+}

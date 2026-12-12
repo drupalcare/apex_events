@@ -12,6 +12,8 @@ php: 8.3
 
 libraries:
   - apex_events/global
+  - apex_events/talk_preview
+  - apex_events/transcript_links
   - apex_events/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not
