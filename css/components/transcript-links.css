@@ -2,6 +2,8 @@
  * @file
  * APEX Events: the link beside each transcript paragraph (feature EV4).
  *
+ * The link's own rules moved to css/pb/transcript-links.css (Paragraphs Bundles
+ * resets links outside any layer, CSS-88 exception); this file keeps the passage outline.
  * Markup comes from js/transcript-links.js: `.apex-events-transcript-passage` on each
  * paragraph, `.apex-events-transcript-link` for its link, `.is-targeted` on the
  * paragraph the address names. Layout and type only; colors live in
@@ -11,49 +13,11 @@
  */
 
 @layer apex.subtheme {
-  /* A small glyph in the text line; its 44px target is drawn by ::after so the line height does not change. */
-  .apex-events-transcript-link {
-    position: relative;
-    display: inline-block;
-    margin-inline-start: var(--apex-px4);
-    transition: opacity var(--apex-transition-fast);
-    text-decoration-line: none;
-    opacity: 0;
-    font-weight: var(--apex-font-bold);
-    line-height: var(--apex-leading-none);
-  }
-
-  .apex-events-transcript-link::after {
-    position: absolute;
-    inset: calc((100% - var(--apex-interactive-min-size)) / 2);
-    content: "";
-  }
-
-  /* Shown when its paragraph is hovered, when it has focus, or when its paragraph is the one linked to. */
-  :where(.apex-events-transcript-passage:hover) > .apex-events-transcript-link,
-  .apex-events-transcript-link:focus,
-  :where(.is-targeted) > .apex-events-transcript-link {
-    opacity: 1;
-  }
-
-  .apex-events-transcript-link:focus-visible {
-    outline-width: var(--apex-focus-ring-width);
-    outline-style: solid;
-    outline-offset: var(--apex-focus-ring-offset);
-  }
-
   /* The passage a visitor arrived at: an outline, so it never depends on color alone. */
   .apex-events-transcript-passage.is-targeted {
     border-radius: var(--apex-radius-sm);
     outline-width: var(--apex-focus-ring-width);
     outline-style: solid;
     outline-offset: var(--apex-px4);
-  }
-
-  /* Touch screens have no hover: the links are always shown. */
-  @media (hover: none) {
-    .apex-events-transcript-link {
-      opacity: 1;
-    }
   }
 }

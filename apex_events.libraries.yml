@@ -35,6 +35,7 @@ transcript_links:
   css:
     component:
       css/components/transcript-links.css: {}
+      css/pb/transcript-links.css: {}
   js:
     js/transcript-links.js: {}
   dependencies:

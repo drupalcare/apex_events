@@ -39,16 +39,16 @@
   color: var(--r-heading);
 }
 
-/* Transcript passage links (css/components/transcript-links.css sets their size). */
-.apex-events-transcript-link {
+/* Transcript passage links (css/pb/transcript-links.css sets their size). */
+.paragraphs-bundles .apex-events-transcript-link {
   color: var(--r-link);
 }
 
-.apex-events-transcript-link:hover {
+:where(.paragraphs-bundles) .apex-events-transcript-link:hover {
   color: var(--r-link-hover);
 }
 
-.apex-events-transcript-link:focus-visible {
+:where(.paragraphs-bundles) .apex-events-transcript-link:focus-visible {
   outline-color: var(--apex-focus-ring-color);
 }
 

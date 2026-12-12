@@ -1,0 +1,58 @@
+/**
+ * @file
+ * APEX Events: the link beside each transcript paragraph (feature EV4), outside any layer.
+ *
+ * Paragraphs Bundles resets every link inside its paragraphs outside any cascade
+ * layer: paragraphs_bundles/css/paragraphs-bundles-base.css:93-99
+ * (`.paragraphs-bundles a { all: unset; ... }`, specificity 0,1,1). Layered
+ * rules lose to it, so these declarations live here, also outside a layer, naming
+ * the PB class at 0,2,0 (CSS-88 exception). State selectors put the PB class in
+ * :where() so they stay at 0,2,0.
+ * Markup comes from js/transcript-links.js. Colors: css/scheme/apex_events-scheme.css.
+ * The passage outline (`.is-targeted`, a paragraph, not a link) stays in
+ * css/components/transcript-links.css.
+ */
+
+/* A small glyph in the text line; its 44px target is drawn by ::after so the line height does not change. */
+.paragraphs-bundles .apex-events-transcript-link {
+  position: relative;
+  display: inline-block;
+  margin-inline-start: var(--apex-px4);
+  transition: opacity var(--apex-transition-fast);
+  text-decoration-line: none;
+  opacity: 0;
+  font-weight: var(--apex-font-bold);
+  line-height: var(--apex-leading-none);
+}
+
+.paragraphs-bundles .apex-events-transcript-link::after {
+  position: absolute;
+  inset: calc((100% - var(--apex-interactive-min-size)) / 2);
+  content: "";
+}
+
+/* Shown when its paragraph is hovered, when it has focus, or when its paragraph is the one linked to. */
+.paragraphs-bundles :where(.apex-events-transcript-passage:hover) > .apex-events-transcript-link {
+  opacity: 1;
+}
+
+:where(.paragraphs-bundles) .apex-events-transcript-link:focus {
+  opacity: 1;
+}
+
+.paragraphs-bundles :where(.is-targeted) > .apex-events-transcript-link {
+  opacity: 1;
+}
+
+:where(.paragraphs-bundles) .apex-events-transcript-link:focus-visible {
+  outline-width: var(--apex-focus-ring-width);
+  outline-style: solid;
+  outline-offset: var(--apex-focus-ring-offset);
+}
+
+/* Touch screens have no hover: the links are always shown. */
+@media (hover: none) {
+  .paragraphs-bundles .apex-events-transcript-link {
+    opacity: 1;
+  }
+}
