@@ -55,3 +55,26 @@
 .apex-events-transcript-passage.is-targeted {
   outline-color: var(--r-link);
 }
+
+/* Tickets band in the top region (css/pb/top-band.css sets its layout): the button face, its link and its icon. */
+.apex-region--top-first .pb-icon > .pb-ui-inner > .pb-content__full {
+  background-color: var(--r-button-background);
+}
+
+.apex-region--top-first .pb-icon > .pb-ui-inner > .pb-content__full:hover {
+  background-color: var(--r-button-background-hover);
+}
+
+.apex-region--top-first .pb-icon :where(p) a[href],
+.apex-region--top-first .pb-icon svg {
+  color: var(--r-button-text);
+}
+
+.apex-region--top-first .pb-content__full:hover :where(p) a[href],
+.apex-region--top-first .pb-content__full:hover svg {
+  color: var(--r-button-text-hover);
+}
+
+.apex-region--top-first .pb-icon :where(p) a[href]:focus-visible {
+  outline-color: var(--apex-focus-ring-color);
+}

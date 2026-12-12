@@ -1,0 +1,75 @@
+/**
+ * @file
+ * APEX Events: the tickets band in the top region (dates on the left, "Register" button on the right).
+ *
+ * Source: the approved mockup, mockups/view/events/v001/home.html (.apex-top, .bar, .btn).
+ * Outside any cascade layer: Paragraphs Bundles resets every link inside its
+ * paragraphs with `all: unset` outside any layer (paragraphs_bundles/css/
+ * paragraphs-bundles-base.css:93-99, specificity 0,1,1), so layered rules lose
+ * (CSS-88). Selectors stay low; the link rule is 0,3,1 because Paragraphs
+ * Bundles' `.paragraphs-bundles p a[href]` underline (0,2,2) must lose. The band's blocks carry no APEX class of
+ * their own, so they are reached through the region class and the PB classes
+ * `.pb-ui-block`, `.pb-simple`, `.pb-icon`. Verdict (CSS-10): SUB.
+ * Colors: only the region's --r-* variables (CSS-98). The dark ground and the
+ * button colors come from the top region's scheme values (needs a script change).
+ */
+
+/* The row: dates left, button right, 60px tall, a hairline above and below. */
+.apex-region--top-first > .pb-ui-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 60px;
+  gap: 1rem;
+  border-block: 1px solid var(--r-border);
+}
+
+.apex-region--top-first > .pb-ui-block > .pb-simple {
+  margin: 0;
+}
+
+/* The dates line is one line of text, no paragraph spacing. */
+.apex-region--top-first .pb-simple p {
+  margin: 0;
+}
+
+.apex-region--top-first .pb-simple b {
+  margin-inline-end: 1rem;
+}
+
+/* The button: the icon block is the button face; the link stretches over it. */
+.apex-region--top-first .pb-icon > .pb-ui-inner > .pb-content__full {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding: 0.5rem 1.5rem;
+  gap: 0.5rem;
+  border-radius: 3px;
+}
+
+.apex-region--top-first .pb-icon .pb-icon__header {
+  display: flex;
+}
+
+.apex-region--top-first .pb-icon p {
+  margin: 0;
+}
+
+.apex-region--top-first .pb-icon :where(p) a[href] {
+  text-decoration-line: none;
+  font-weight: 700;
+}
+
+/* The whole button is the link's target. */
+.apex-region--top-first .pb-icon :where(p) a[href]::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.apex-region--top-first .pb-icon :where(p) a[href]:focus-visible {
+  outline-width: var(--apex-focus-ring-width);
+  outline-style: solid;
+  outline-offset: var(--apex-focus-ring-offset);
+}
