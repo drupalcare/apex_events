@@ -1,0 +1,99 @@
+/* cspell:ignore nightstory */
+/* cspell:ignore vvja */
+/**
+ * @file
+ * APEX Events: the home page content sections (bands), drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/events/v001/home.html (.band, .band>.wrap>h2,
+ * .band+.band, h1/h2 rules). Outside any cascade layer: Paragraphs Bundles' own CSS and its
+ * `all: unset` on links are outside any layer (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99),
+ * so layered rules lose (CSS-88). This file is in css/pb/, so the CSS-88 exception applies: a rule is as strong as
+ * the Paragraphs Bundles or APEX pattern selector it beats, and each selector names `.paragraphs-bundles` or a `.pb-*` class.
+ * Colors: css/scheme/apex_events-scheme.css only (CSS-87, CSS-98).
+ *
+ * The band's space (40px to 72px) and the heading size (32px to 46px) are the mockup's own
+ * fluid values; no --apex-space-* or --apex-text-* token equals them (apex_theme
+ * css/base/apex-tokens.css:41-48 and :120-146). The gutter is the region's own variable
+ * (apex_theme css/base/apex-tokens.css:191), set fluid by css/regions/gutter.css.
+ */
+
+/* The ground runs edge to edge (the content region has no side padding here, measured 2026-12-12); the section keeps the gutter inside. */
+:where(.node__content) :is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-band-carousel-nightstory, .hx-sc-rows-vvja-agenda, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup, .hx-sc-prose-simple) {
+  --apex-events-band-space: clamp(2.5rem, 1.6rem + 3vw, 4.5rem);
+
+  padding-inline: var(--apex-region-padding-inline);
+  padding-block: var(--apex-events-band-space);
+}
+
+/*
+ * Band space on the APEX pattern sections. Beats apex_patterns css/pb-sl-base.css:133
+ * (`.paragraphs-bundles.pb-sl { padding-block: var(--pb-sl-band) }`, 0,2,0); this is 0,3,0.
+ */
+.paragraphs-bundles.pb-sl:is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup) {
+  padding-block: var(--apex-events-band-space);
+  padding-inline: var(--apex-region-padding-inline);
+}
+
+/*
+ * A pattern section that follows another one lost its top space to
+ * apex_patterns css/pb-sl-base.css:135-137 (`& + &`, 0,4,0); this is 0,5,0.
+ */
+.paragraphs-bundles.pb-sl + .paragraphs-bundles.pb-sl:is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup) {
+  padding-block-start: var(--apex-events-band-space);
+}
+
+/* A heading paragraph and the part under it are one band: the space is at the ends only. */
+:where(.node__content) .hx-sc-prose-simple {
+  padding-block-end: 0;
+}
+
+:where(.node__content) .hx-sc-prose-simple + :is(.hx-sc-band-carousel-nightstory, .hx-sc-rows-vvja-agenda) {
+  padding-block-start: 0;
+}
+
+.paragraphs-bundles.hx-sc-prose-simple + .paragraphs-bundles.pb-sl:is(.hx-sc-tabs-text-top, .hx-sc-features-grid-icon-cards) {
+  padding-block-start: 0;
+}
+
+/*
+ * Section headings: Bebas Neue, one weight, 46px at most; the space under is 1.5rem.
+ * The h2 of a pattern section is `.pb-content__full > h2.pb-content__title`. It beats
+ * apex_patterns css/pb-sl-base.css:139-148 (0,3,1: font-size text-xl then text-2xl, margin, tracking) and
+ * css/pb-sl-two-col.css:35-40 (0,5,0: font-size text-xl, bold weight, leading); this is 0,6,1.
+ * Item titles are h3 and are not touched.
+ */
+.paragraphs-bundles.pb-sl:is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup) .pb-ui-inner .pb-content__full > h2.pb-content__title {
+  letter-spacing: 0.02em;
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-block: 0 1.5rem;
+}
+
+/* The same heading on the carousel (its h2 sits in .pb-ui-inner, not directly in the paragraph: round 3), the agenda view and the prose paragraphs, which carry no pb-sl rule. */
+.paragraphs-bundles.hx-sc-band-carousel-nightstory .pb-ui-inner > h2.pb-content__title,
+.paragraphs-bundles.hx-sc-rows-vvja-agenda .pb-content__full > h2.pb-content__title,
+.paragraphs-bundles.hx-sc-prose-simple h2 {
+  letter-spacing: 0.02em;
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+  font-weight: 400;
+  line-height: 1.1;
+  margin-block: 0 1.5rem;
+}
+
+/* Light bands are separated by a hairline, as in the mockup (.band+.band). */
+.paragraphs-bundles.pb-sl:is(.hx-sc-features-grid-flip-boxes, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup) {
+  border-block-start: 1px solid var(--r-border);
+}
+
+/*
+ * Hero heading (mockup h1: Bebas 400, clamp(2.6rem, 1.6rem + 4vw, 4.4rem)/1.1, +.02em). Without this it takes
+ * apex_theme css/typography/apex-typography-base.css:117-122 (:where weight bold) and :152-153 (`h1 { font-size: var(--apex-h1-font-size) }`,
+ * layer apex.tokens), measured 52px/700. This rule is outside any layer, so it wins; scoped to the hero section by its first item class.
+ */
+.paragraphs-bundles.pb-sl.hx-sc-features-two-columns-layout:has(.hx-it-content-home-hero-dates-i1) .pb-ui-inner h1 {
+  letter-spacing: 0.02em;
+  font-size: clamp(2.6rem, 1.6rem + 4vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+}

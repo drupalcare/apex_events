@@ -1,3 +1,4 @@
+/* cspell:ignore nightstory vvja */
 /**
  * @file
  * APEX Events: color declarations of the theme's own CSS (website rule CSS-87).
@@ -84,4 +85,43 @@
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
+}
+
+/* Content sections (css/pb/sections.css sets their space and headings). The mockup's dark and
+   coral bands, from the scheme's own colors: ink-dark ground with ink-light text, secondary ground. */
+:where(.node__content) :is(.hx-sc-features-two-columns-layout:has(.hx-it-content-home-hero-dates-i1), .hx-sc-prose-simple:has(+ .hx-sc-tabs-text-top), .hx-sc-tabs-text-top, .hx-sc-prose-simple:has(+ .hx-sc-band-carousel-nightstory), .hx-sc-band-carousel-nightstory) {
+  --r-background: var(--apex-scheme-ink-dark);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: color-mix(in sRGB, var(--apex-scheme-secondary) 25%, var(--apex-scheme-ink-light));
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 35%, var(--apex-scheme-ink-dark));
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+:where(.node__content) .hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-watch-i1) {
+  --r-background: var(--apex-scheme-secondary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 40%, var(--apex-scheme-secondary));
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Section headings take the band's heading color. */
+:where(.node__content) :is(.hx-sc-prose-simple h2, h2.pb-content__title) {
+  color: var(--r-heading);
+}
+
+/* Same color on the pattern sections' h2, which apex_patterns styles at 0,3,1 and 0,5,0 (see css/pb/sections.css). */
+.paragraphs-bundles.pb-sl:is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup) .pb-ui-inner .pb-content__full > h2.pb-content__title,
+.paragraphs-bundles.hx-sc-band-carousel-nightstory .pb-ui-inner > h2.pb-content__title,
+.paragraphs-bundles.hx-sc-rows-vvja-agenda .pb-content__full > h2.pb-content__title,
+.paragraphs-bundles.hx-sc-prose-simple h2 {
+  color: var(--r-heading);
 }
