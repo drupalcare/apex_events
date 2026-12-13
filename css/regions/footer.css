@@ -12,22 +12,37 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at the APEX xl text size (25px at desktop) (mockup 25.6px), 8px above the lines, as in the mockup. */
+  /* These regions keep the mockup's 1.0625rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.0625rem;
+
+    font-size: 1.0625rem;
+  }
+
+  /* Column headings: the heading font at 1.6rem at every width (mockup 25.6px; APEX's fluid xl size drops to 20px on a phone), 8px above the lines, as in the mockup. */
   :where(.hx-sc-menu-block-nav-attend, .hx-sc-menu-block-nav-take-part) h2 {
     margin: 0 0 var(--apex-px8);
     letter-spacing: 0.02em;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-xl);
+    font-size: 1.6rem;
     font-weight: var(--apex-font-normal);
   }
+
   /* The footer menus: one link per line, 36px lines, the icon right before its words, as in the mockup. */
   :where(.hx-sc-menu-block-nav-attend, .hx-sc-menu-block-nav-take-part) .apex-menu__menubar {
     flex-direction: column;
     align-items: flex-start;
-    gap: 0;
+    gap: var(--apex-border-thin);
   }
 
-  :where(.hx-sc-menu-block-nav-attend, .hx-sc-menu-block-nav-take-part) .apex-menu {
+  /* Menu icons 1.25em (21px), as in the mockup. Each icon carries its own inline 16px width from the menu link, so the box is sized here. */
+  :where(.hx-sc-menu-block-nav-attend, .hx-sc-menu-block-nav-take-part) .apex-menu__icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
+  }
+
+  .hx-sc-menu-block-nav-attend.apex-menu,
+  .hx-sc-menu-block-nav-take-part.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
   }
@@ -37,6 +52,27 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
     font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
+  }
+
+  /* Footer spacing as the mockup .foot: 40px above and below, 32px between columns; APEX's own 24px slot padding goes. */
+  .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  .apex-footer__inner {
+    padding-block: calc(var(--apex-px32) + var(--apex-px8));
+    column-gap: var(--apex-px32);
+  }
+
+  /* Menu row as the mockup .base: 12px above and below, a 1px line on top. */
+  .apex-nav-footer .apex-container__inner {
+    padding-block: var(--apex-px12);
+    border-block-start: 1px solid var(--r-border);
+  }
+
+  /* Legal line container as the mockup .copy: 16px above and below. */
+  .apex-copyright .apex-container__inner {
+    padding-block: var(--apex-px16);
   }
 
   /* The text block (address line, phone): 12px above and below each paragraph, links as 36px rows with the icon 8px before the words, as in the mockup. */
@@ -51,10 +87,10 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
   }
 
-  /* The legal line: the base text size, links in the line (mockup 17px, inline-flex). */
+  /* The legal line: 17px at every width (APEX's fluid base drops to 14px on a phone), links in the line (mockup 17px, inline-flex). */
   .hx-sc-copyright,
-  .hx-sc-copyright a {
-    font-size: var(--apex-text-base);
+  .hx-sc-copyright :where(a, span) {
+    font-size: 1.0625rem;
   }
 
   .hx-sc-copyright a {
@@ -68,15 +104,23 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
-    padding-inline: 0;
+    padding: 0;
+  }
+
+  /* Each link a 36px row, a 21px icon (1.25em) 8px before the name, no padding, the name at the footer's text size, as in the mockup. */
+  .hx-sc-social-links .apex-social__link {
+    gap: var(--apex-px8);
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    padding: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {
-    inline-size: var(--apex-px20);
-    block-size: var(--apex-px20);
+    inline-size: 1.25em;
+    block-size: 1.25em;
   }
 
   .hx-sc-social-links .apex-social__label {
+    font-size: inherit;
     text-decoration-line: underline;
   }
 
@@ -101,5 +145,25 @@
 
   .hx-sc-footer-logo .site-name-link {
     text-decoration: none;
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
+    }
   }
 }

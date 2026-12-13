@@ -11,6 +11,12 @@
  */
 
 @layer apex.subtheme {
+  /* Header row at least 72px as the mockup .head (min-height 72px, 8px above and below). */
+  .apex-header__inner {
+    min-block-size: calc(var(--apex-px48) + var(--apex-px24));
+    padding-block: var(--apex-px8);
+  }
+
   /* Logo 40px on a 48px tile with 4px around it and 6px corners, in the header and the footer, as in the mockup. */
   :where(.hx-sc-site-logo, .hx-sc-footer-logo) .apex-branding__logo-svg {
     padding: var(--apex-px4);

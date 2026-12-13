@@ -1,3 +1,4 @@
+/* cspell:ignore colours unlayered */
 /**
  * @file
  * APEX Events: the demo notice in the highlight region (an alert holding an accordion).
@@ -32,10 +33,13 @@
 }
 
 .apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button {
-  padding-block: 4px;
+  padding-block: 0;
+  min-block-size: 38px;
   color: var(--r-heading);
   background-color: transparent;
+  font-size: 1rem;
   font-weight: 600;
+  line-height: 1;
 }
 
 /* Hover and focus change nothing but the text. */
@@ -52,4 +56,9 @@
 
 .apex-highlight .pb-accordion__pane a:hover {
   color: var(--r-link-hover);
+}
+
+/* No space above or below the 38px row (Paragraphs Bundles pads the alert box 6px). */
+.apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
+  padding-block: 0;
 }

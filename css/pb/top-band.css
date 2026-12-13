@@ -21,6 +21,10 @@
   justify-content: space-between;
   min-block-size: 60px;
   gap: 1rem;
+}
+
+/* The hairlines run the full width of the region, as in the mockup (.apex-top border-block). */
+.apex-top {
   border-block: 1px solid var(--r-border);
 }
 
@@ -29,11 +33,11 @@
 }
 
 /* The dates line is one line of text, no paragraph spacing. */
-.apex-region--top-first .pb-simple p {
+.apex-region--top-first p {
   margin: 0;
 }
 
-.apex-region--top-first .pb-simple b {
+.apex-region--top-first p b {
   margin-inline-end: 1rem;
 }
 

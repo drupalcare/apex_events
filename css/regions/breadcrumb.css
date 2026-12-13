@@ -1,0 +1,30 @@
+/**
+ * @file
+ * APEX Events: the breadcrumb row on inner pages, layout and type only (colors: the region roles, set in the scheme file).
+ * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/e/events/_work, every inner page).
+ */
+
+@layer apex.subtheme {
+  /* The row sits on the header's dark ground; links are 44px rows, as in the mockup. */
+  .apex-breadcrumb {
+    color: var(--r-text);
+    background: var(--r-background);
+  }
+
+  .apex-breadcrumb .apex-breadcrumb__url {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+  }
+
+  /* 16px text at every width, as in the mockup. */
+  .apex-breadcrumb .apex-breadcrumb__nav {
+    --apex-breadcrumb-font-size: 1rem;
+    --apex-text-2xs: 1rem;
+  }
+
+  /* The row is as tall as its links: no padding above or below, as in the mockup. */
+  .apex-breadcrumb > .apex-container__inner {
+    padding-block: 0;
+  }
+}

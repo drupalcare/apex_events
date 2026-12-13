@@ -3,8 +3,10 @@
  * @file
  * APEX Events: color declarations of the theme's own CSS (website rule CSS-87).
  *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_events/scheme library.
+ * The scheme's own variables are read here. Round 5 (owner, 2026-12-13): the few
+ * mockup colors that are mixes in the scheme are set as the mockup's own hex on the
+ * existing role variables (--r-text, --r-border, --r-link-hover, --r-button-*),
+ * source mockups/sites/e/events/_work/home.html lines 9-11. Attached last, as the apex_events/scheme library.
  */
 
 /* The logo tile (css/regions/header.css sets its size): the scheme's light ink. */
@@ -57,6 +59,14 @@
   outline-color: var(--r-link);
 }
 
+/* The top region's button is the mockup's page accent (home.html .apex-page: #5c6d37, hover #465428, white text). The scheme sets the region roles on the slot as well, so the override sits on the region itself. */
+.apex-region--top-first {
+  --r-button-background: #5c6d37;
+  --r-button-text: #fff;
+  --r-button-background-hover: #465428;
+  --r-button-text-hover: #fff;
+}
+
 /* Tickets band in the top region (css/pb/top-band.css sets its layout): the button face, its link and its icon. */
 .apex-region--top-first .pb-icon > .pb-ui-inner > .pb-content__full {
   background-color: var(--r-button-background);
@@ -91,11 +101,11 @@
    coral bands, from the scheme's own colors: ink-dark ground with ink-light text, secondary ground. */
 :where(.node__content) :is(.hx-sc-features-two-columns-layout:has(.hx-it-content-home-hero-dates-i1), .hx-sc-prose-simple:has(+ .hx-sc-tabs-text-top), .hx-sc-tabs-text-top, .hx-sc-prose-simple:has(+ .hx-sc-band-carousel-nightstory), .hx-sc-band-carousel-nightstory) {
   --r-background: var(--apex-scheme-ink-dark);
-  --r-text: var(--apex-scheme-ink-light);
-  --r-heading: var(--apex-scheme-ink-light);
-  --r-link: var(--apex-scheme-ink-light);
-  --r-link-hover: color-mix(in sRGB, var(--apex-scheme-secondary) 25%, var(--apex-scheme-ink-light));
-  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 35%, var(--apex-scheme-ink-dark));
+  --r-text: #fff;
+  --r-heading: #fff;
+  --r-link: #fff;
+  --r-link-hover: #ffd9d5;
+  --r-border: #7a6555;
 
   color: var(--r-text);
   background-color: var(--r-background);
@@ -103,11 +113,11 @@
 
 :where(.node__content) .hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-watch-i1) {
   --r-background: var(--apex-scheme-secondary);
-  --r-text: var(--apex-scheme-ink-light);
-  --r-heading: var(--apex-scheme-ink-light);
-  --r-link: var(--apex-scheme-ink-light);
-  --r-link-hover: var(--apex-scheme-ink-light);
-  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 40%, var(--apex-scheme-secondary));
+  --r-text: #fff;
+  --r-heading: #fff;
+  --r-link: #fff;
+  --r-link-hover: #fff;
+  --r-border: #d08a8c;
 
   color: var(--r-text);
   background-color: var(--r-background);
@@ -124,4 +134,12 @@
 .paragraphs-bundles.hx-sc-rows-vvja-agenda .pb-content__full > h2.pb-content__title,
 .paragraphs-bundles.hx-sc-prose-simple h2 {
   color: var(--r-heading);
+}
+
+/* Home page buttons: the mockup's accent ground (home.html line 9: #5c6d37, hover #465428, white text). */
+.hx-pg-home {
+  --r-button-background: #5c6d37;
+  --r-button-text: #fff;
+  --r-button-background-hover: #465428;
+  --r-button-text-hover: #fff;
 }

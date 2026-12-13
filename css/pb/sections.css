@@ -97,3 +97,29 @@
   font-weight: 400;
   line-height: 1.1;
 }
+
+/* Slideshow pictures: one height for the wide drawings (mockup home.html line 145). Scoped to the home page. */
+.hx-pg-home .pb-slideshow__slide .pb-image__wrapper img {
+  height: clamp(240px, 34vw, 480px);
+  object-fit: cover;
+}
+
+/* Footer text blocks (address, phone): 12px above and below each paragraph; links as 36px rows with a 21px icon 8px before the words, as in the mockup. Outside any layer because Paragraphs Bundles sets paragraph margins, link display and a 1rem icon size outside the layers. */
+.apex-footer .hx-sc-footer-block .field p {
+  margin-block: var(--apex-px12);
+}
+
+.apex-footer .hx-sc-footer-block .field a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--apex-px8);
+  min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+}
+
+.apex-footer .hx-sc-footer-block .pb-icon .icon-wrapper span,
+.apex-footer .hx-sc-footer-block .pb-icon .pb-svg,
+.apex-footer .hx-sc-footer-block .pb-icon .pb-svg svg {
+  inline-size: 1.3125rem;
+  block-size: 1.3125rem;
+  font-size: 1.3125rem;
+}

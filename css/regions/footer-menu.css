@@ -14,7 +14,7 @@
   }
 
   /* Plain links as in the mockup: no padding, 36px rows, normal weight, 8px between the icon and the label. */
-  .hx-sc-menu-block-footer-menu .apex-menu {
+  .hx-sc-menu-block-footer-menu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
   }
@@ -24,5 +24,13 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
     font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
+  }
+
+  /* Icons 1.25em (21px) and only the link's 8px gap before the label, as in the mockup. Each icon carries its own inline
+   * 16px width from the menu link, so the box is sized here. */
+  .hx-sc-menu-block-footer-menu .apex-menu__icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
+    margin-inline-end: 0;
   }
 }

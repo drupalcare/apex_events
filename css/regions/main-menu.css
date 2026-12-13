@@ -19,9 +19,15 @@
   }
 
   /* Rows 48px high with no vertical padding and about 10px each side of a label (mockup .6rem = 9.6px), 2px between items (mockup .15rem). */
-  .hx-sc-main-menu .apex-menu {
+  .hx-sc-main-menu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: var(--apex-px10);
+  }
+
+  /* Icons 1.25em of the 17px label, as the mockup's .ic. Each link's icon carries its own inline width (16px, from the menu link), so the box size is set here directly. */
+  .hx-sc-main-menu .apex-menu__icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
   }
 
   .hx-sc-main-menu .apex-menu__responsive {
@@ -29,6 +35,7 @@
   }
 
   .hx-sc-main-menu .apex-menu__link {
+    box-sizing: border-box;
     min-block-size: var(--apex-px48);
   }
 
