@@ -27,9 +27,41 @@
     gap: 0;
   }
 
+  :where(.hx-sc-menu-block-nav-attend, .hx-sc-menu-block-nav-take-part) .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
   :where(.hx-sc-menu-block-nav-attend, .hx-sc-menu-block-nav-take-part) .apex-menu__link {
+    gap: var(--apex-px8);
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
+  }
+
+  /* The text block (address line, phone): 12px above and below each paragraph, links as 36px rows with the icon 8px before the words, as in the mockup. */
+  .hx-sc-footer-block p {
+    margin-block: var(--apex-px12);
+  }
+
+  .hx-sc-footer-block a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--apex-px8);
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+  }
+
+  /* The legal line: the base text size, links in the line (mockup 17px, inline-flex). */
+  .hx-sc-copyright,
+  .hx-sc-copyright a {
+    font-size: var(--apex-text-base);
+  }
+
+  .hx-sc-copyright a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--apex-px8);
+    vertical-align: bottom;
   }
 
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */

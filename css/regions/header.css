@@ -22,11 +22,12 @@
     block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
 
-  .hx-sc-footer-logo .apex-branding__logo-svg {
+  :where(.hx-sc-site-logo, .hx-sc-footer-logo) .apex-branding__logo-svg {
     display: inline-flex;
   }
 
   .hx-sc-site-logo .apex-branding__wrapper {
+    display: flex;
     align-items: center;
     gap: var(--apex-px12);
   }
@@ -34,6 +35,12 @@
   /* The name is drawn in the heading font; APEX's site-name list holds display faces only. */
   .hx-sc-site-logo .site-name {
     margin: 0;
+    font-family: var(--apex-font-heading, inherit);
+    line-height: var(--apex-leading-none);
+  }
+
+  .hx-sc-site-logo .site-name-link {
+    text-decoration: none;
     font-family: var(--apex-font-heading, inherit);
   }
 }

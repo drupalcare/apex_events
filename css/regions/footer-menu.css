@@ -10,10 +10,19 @@
   /* One row from the left, 24px between links, labels underlined, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
-    gap: 0 var(--apex-px24);
+    gap: var(--apex-px4) var(--apex-px24);
+  }
+
+  /* Plain links as in the mockup: no padding, 36px rows, normal weight, 8px between the icon and the label. */
+  .hx-sc-menu-block-footer-menu .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
   }
 
   .hx-sc-menu-block-footer-menu .apex-menu__link {
+    gap: var(--apex-px8);
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    font-weight: var(--apex-font-normal);
     text-decoration-line: underline;
   }
 }

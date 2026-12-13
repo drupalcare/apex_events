@@ -78,3 +78,10 @@
 .apex-region--top-first .pb-icon :where(p) a[href]:focus-visible {
   outline-color: var(--apex-focus-ring-color);
 }
+
+/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
+@media (max-width: 74.9988rem) {
+  .hx-sc-main-menu .apex-menu__responsive {
+    background-color: var(--r-background);
+  }
+}
