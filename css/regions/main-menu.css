@@ -44,6 +44,11 @@
    * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
    * (apex_theme css/base/apex-svg-toggle.css:21). */
   @media (max-width: 74.9988rem) {
+    /* The open list's links are 17px on every screen below the fold, as in the mockup (APEX's fluid base gives 14 to 15px). */
+    .hx-sc-main-menu.apex-menu {
+      --apex-menu-font-size: 1.0625rem;
+    }
+
     .apex-header__inner {
       position: relative;
       z-index: var(--apex-z-dropdown);
