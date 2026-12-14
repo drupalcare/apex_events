@@ -77,3 +77,9 @@
   outline-style: solid;
   outline-offset: var(--apex-focus-ring-offset);
 }
+
+/* The ticket icon is a 20px glyph inside the button, as in the mockup (.btn .ic); the icon bundle draws it 80px by default. */
+.apex-region--top-first .pb-icon .pb-svg.pb-svg--icon {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+}

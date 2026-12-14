@@ -8,8 +8,10 @@ global:
       css/regions/footer.css: {}
       css/regions/footer-menu.css: {}
       css/regions/breadcrumb.css: {}
+      css/regions/search-page.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/top-band.css: {}
+      css/pb/footer.css: {}
       css/pb/sections.css: {}
       css/pb/page-title.css: {}
   dependencies:

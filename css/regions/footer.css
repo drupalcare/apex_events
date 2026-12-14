@@ -125,17 +125,17 @@
   }
 
   /* Footer brand: the logo and the site name in one row, the name 26px heading font, 12px after the tile, 12px above the text below, as in the mockup (name color: the scheme file). */
-  .hx-sc-footer-logo {
+  .hx-sc-site-logo-footer {
     margin-block-end: var(--apex-px12);
   }
 
-  .hx-sc-footer-logo .apex-branding__wrapper {
+  .hx-sc-site-logo-footer .apex-branding__wrapper {
     display: flex;
     align-items: center;
     gap: var(--apex-px12);
   }
 
-  .hx-sc-footer-logo .site-name {
+  .hx-sc-site-logo-footer .site-name {
     margin: 0;
     font-family: var(--apex-font-heading, inherit);
     font-size: var(--apex-text-xl);
@@ -143,7 +143,7 @@
     line-height: var(--apex-leading-none);
   }
 
-  .hx-sc-footer-logo .site-name-link {
+  .hx-sc-site-logo-footer .site-name-link {
     text-decoration: none;
   }
 

@@ -1,0 +1,92 @@
+/**
+ * @file
+ * APEX Events: the brand line and the phone line in the first footer column.
+ *
+ * Source: the approved mockup, mockups/view/events/v001/home.html (.brand, .brand img, .foot li a).
+ * In css/pb/ because Paragraphs Bundles sizes its paragraphs outside any layer (website rule CSS-88);
+ * every selector names the footer block class. Colors come from the region's --r-* variables (CSS-98).
+ */
+
+/* The logo chip and the brand name share the first row: 48px chip, the name 12px past it (mockup .brand gap .75rem). */
+.apex-footer .hx-sc-footer-block {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image,
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image {
+  align-self: start;
+  margin: 0;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image .pb-image__inner {
+  justify-content: flex-start;
+  margin: 0;
+  padding: 0;
+}
+
+/* The chip: 48x48, 4px inside, 6px corners, the light form ground (mockup .brand img). */
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image .pb-svg--art {
+  inline-size: 48px;
+  block-size: 48px;
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--r-form-background);
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image svg {
+  display: block;
+  inline-size: 40px;
+  block-size: 40px;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles :is(.pb-simple__inner, .pb-content__full) {
+  margin: 0;
+  padding: 0;
+}
+
+/* The brand name: heading font, 25.6px, line 1, on the chip's 48px row (mockup .brand font 400 1.6rem/1). */
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:first-child {
+  display: flex;
+  align-items: center;
+  min-block-size: 48px;
+  margin: 0 0 0 60px;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:first-child a {
+  text-decoration: none;
+  color: var(--r-heading);
+}
+
+/* The phone line: icon then number on one row at the column's start (Paragraphs Bundles centers icon paragraphs). */
+.apex-footer .hx-sc-footer-block .pb-icon .pb-icon__inner {
+  justify-content: flex-start;
+  margin: 0;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-footer-block .pb-icon .pb-content__full {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  inline-size: 100%;
+}
+
+.apex-footer .hx-sc-footer-block .pb-icon .pb-content__full p {
+  margin: 0;
+}
+
+/* The line under the brand starts 20px below the 48px row (mockup .foot__brand p at y68). */
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:not(:first-child) {
+  margin: 20px 0 0;
+}

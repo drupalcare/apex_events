@@ -49,6 +49,12 @@
       --apex-menu-font-size: 1.0625rem;
     }
 
+    /* Below the fold no APEX rule reads that variable on the link (measured 14.18px at 390, the body size), so the link
+     * reads it here. */
+    .hx-sc-main-menu .apex-menu__link {
+      font-size: var(--apex-menu-font-size);
+    }
+
     .apex-header__inner {
       position: relative;
       z-index: var(--apex-z-dropdown);

@@ -10,7 +10,7 @@
  */
 
 /* The logo tile (css/regions/header.css sets its size): the scheme's light ink. */
-:where(.hx-sc-site-logo, .hx-sc-footer-logo) .apex-branding__logo-svg {
+:where(.hx-sc-site-logo, .hx-sc-site-logo-footer) .apex-branding__logo-svg {
   background-color: var(--apex-scheme-ink-light);
 }
 
@@ -26,7 +26,7 @@
 }
 
 /* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
-.hx-sc-footer-logo .site-name-link {
+.hx-sc-site-logo-footer .site-name-link {
   color: var(--r-heading);
 }
 
