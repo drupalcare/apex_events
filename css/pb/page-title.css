@@ -1,0 +1,35 @@
+/**
+ * @file
+ * APEX Events: the page heading (h1) of inner pages that sit in a Paragraphs Bundles section, drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/events/v001/*.html: `h1 { font-size: clamp(2.6rem, 1.6rem + 4vw, 4.4rem) }`
+ * on the `h1,h2` rule (400 weight, 1.1 line, 0.02em tracking), `.pb-sl-two-col h1 { margin-bottom: 1rem }`, and the four
+ * system pages' `.sys h1.sys__title { font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem); line-height: 1.1 }`.
+ * Outside any cascade layer: apex_patterns css/pb-sl-two-col.css sets the two-column title at 0,5,0 (text-xl, bold) and
+ * css/pb-sl-base.css the text pattern title at 0,3,0, both outside any layer. The selectors here are one step stronger
+ * and name `.paragraphs-bundles` (CSS-88 exception for css/pb/). Hero patterns carry their own title size.
+ */
+
+/* Page heads built as a two-column section (contact, questions, call for speakers, speakers, program, recording). */
+.paragraphs-bundles.pb-sl-two-col .paragraphs-bundles .pb-simple__inner h1.pb-content__title {
+  margin-block-end: 1rem;
+  letter-spacing: 0.02em;
+  font-size: clamp(2.6rem, 1.6rem + 4vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* Page heads built as a text intro (code of conduct and other plain pages). */
+.paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  letter-spacing: 0.02em;
+  font-size: clamp(2.6rem, 1.6rem + 4vw, 4.4rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* The system pages (page not found, site map) use the smaller system title of the mockup. */
+:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  letter-spacing: normal;
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+  font-weight: 700;
+}
