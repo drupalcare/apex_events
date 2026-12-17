@@ -123,3 +123,2904 @@
   block-size: 1.3125rem;
   font-size: 1.3125rem;
 }
+
+/* Call for Speakers tabs: each panel is text beside a picture, the picture 280px high (mockup form-call.html .side). */
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-sl-tabs .pb-tabs__panel:not([aria-hidden="true"]) {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .paragraphs-bundles.pb-sl-tabs .pb-tabs__panel > .paragraph {
+    flex: 1 1 0;
+    min-inline-size: 0;
+  }
+
+  .paragraphs-bundles.pb-sl-tabs .pb-tabs__panel .pb-image__wrapper,
+  .paragraphs-bundles.pb-sl-tabs .pb-tabs__panel .pb-svg--art {
+    block-size: 280px;
+    overflow: hidden;
+  }
+}
+
+/* Type scale: the mockup's own --apex-text-* values (module-css apex-tokens.css plus its .apex-page override of 2xs, xs and base to 1rem), so the built home page sets text at the mockup's size. */
+.hx-pg-home main {
+  --apex-text-2xs: 1rem;
+  --apex-text-xs: 1rem;
+  --apex-text-sm: 1.0625rem;
+  --apex-text-base: 1rem;
+  --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+  --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
+  --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
+  --apex-text-3xl: clamp(1.6589rem, 1.427rem + 1.1593vw, 2.4414rem);
+  --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
+}
+
+/* Dates (vvja agenda): the view has no picture for these rows, so the empty picture box is dropped and the text takes the whole pane, set as the mockup's .vvj-summary. */
+.hx-pg-home.hx-pg-home .vvja-pane-inner > .vvj-media:not(:has(img)) {
+  display: none;
+}
+
+.hx-pg-home.hx-pg-home .vvja-pane-inner > .vvj-body {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-home.hx-pg-home .vvja-pane-inner .vvj-body > .vvj-summary > p {
+  max-inline-size: 60ch;
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+
+/* Costs (two columns l4-l8): the mockup has no gutter inside the band's content and a 32px gap between the columns; the grid sets 16px. The second 48px gutter on .pb-content__full is still open (padding-inline rule at 0,6,0 did not win). */
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns--l4-l8 {
+  gap: 32px;
+}
+
+/* Costs right column: the mockup's two tier grids sit flush (no band padding, 24px between). pb-sl-base gives each grid padding-block var(--pb-sl-band) at 0,2,0 (first) and zero top at 0,4,0 (second), so the grids ran 102px and 51px tall beyond their cards. */
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-two-columns .paragraphs-bundles.pb-sl.pb-sl-grid.pb-grid {
+  padding-block: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-two-columns .paragraphs-bundles.pb-sl.pb-sl-grid.pb-grid + .paragraphs-bundles.pb-sl.pb-sl-grid.pb-grid {
+  margin-block-start: 24px;
+}
+
+/* FAQ band (image + accordion): pb-sl-base gives the accordion padding-block var(--pb-sl-band) (51px) at 0,2,0; the mockup's accordion sits flush with the picture, so the band ran 102px taller. */
+.hx-pg-home.hx-pg-home .pb-two-columns .pb-col-right > .pb-layout-col__content > .paragraphs-bundles.pb-sl.pb-sl-accordion {
+  padding-block: 0;
+}
+
+/* FAQ image (home): the art SVG scales with column width (440x480) and made the row 442 tall; the mockup image is 436x318. */
+.hx-pg-home.hx-pg-home .pb-two-columns .pb-col-left > .pb-layout-col__content > .paragraphs-bundles.pb-image.hx-it-content-home-faq-access-i1 .pb-image__wrapper > .pb-svg--art {
+  aspect-ratio: 436 / 318;
+}
+
+.hx-pg-home.hx-pg-home .pb-two-columns .pb-col-left > .pb-layout-col__content > .paragraphs-bundles.pb-image.hx-it-content-home-faq-access-i1 .pb-svg--art > svg {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+/* Round 10 (home). The band keeps its inline gutter on .pb-content__full (paragraph-bundle-content-apex.css:60), so the section's own padding-inline made the content 96px narrower than the mockup's .wrap (1233 against 1329 at 1440). The section keeps its ground edge to edge. */
+.hx-pg-home.hx-pg-home .paragraphs-bundles:is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-band-carousel-nightstory, .hx-sc-rows-vvja-agenda, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup, .hx-sc-prose-simple) {
+  padding-inline: 0;
+}
+
+/* Program announcements (mockup .cols: 2rem gap, no card padding, heading then text, the form row beside its button). */
+.hx-pg-home.hx-pg-home .pb-two-columns:has(.hx-it-content-home-form-news-i1) {
+  gap: 32px;
+}
+
+/* The two-column signup pattern draws a bordered card round each column (:where(.pb-sl-two-col .pb-simple__inner), --pb-sl-card-border); the mockup has none. */
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i1 > .pb-ui-inner,
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 > .pb-ui-inner {
+  padding: 0;
+  border: 0;
+}
+
+/* The mockup caps the intro paragraph at 541px (measured 540.7), so it breaks after "and the". */
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i1 .apex-field--text-formatted > p {
+  margin-block-start: 0;
+  max-inline-size: 541px;
+}
+
+/* The mockup form: the label over one row, the input (514x48) and the button (122x48) side by side 12px apart, the status line 8px under. The email item is dissolved so its label and input take their own grid cells. */
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: center;
+  gap: 8px 12px;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form > * {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form > .webform-type-email {
+  display: contents;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form label {
+  grid-row: 1;
+  grid-column: 1 / -1;
+  margin: 0;
+  font-weight: 700;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form input.form-email {
+  grid-row: 2;
+  grid-column: 1;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 8px 12px;
+  color: inherit;
+  border: 2px solid var(--r-heading);
+  border-radius: 3px;
+  background-color: var(--r-form-background);
+  box-shadow: none;
+  font: inherit;
+  inline-size: 100%;
+  block-size: 48px;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form > .webform-type-webform-markup {
+  grid-row: 3;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form > .webform-actions {
+  display: flex;
+  grid-row: 2;
+  grid-column: 2;
+  padding: 0;
+  border: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 form.webform-submission-form .webform-actions input.form-submit {
+  box-sizing: border-box;
+  min-block-size: 48px;
+  margin: 0;
+  padding: 8px 24px;
+  border: 0;
+  border-radius: 3px;
+  box-shadow: none;
+  font: inherit;
+  font-weight: 700;
+}
+
+/* Sponsors: each card is as tall as the mockup's logo card (306px at 1440). */
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon {
+  min-block-size: 306px;
+}
+
+/* "What is on" legend (mockup .legend: a flex row that wraps, 8px 32px gap, 16px above). */
+.hx-pg-home.hx-pg-home .hx-sc-tabs-text-top + .hx-sc-prose-simple ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Signup: the status line has no paragraph margin (the mockup's p#em-e sits 8px under the row). */
+.hx-pg-home.hx-pg-home .hx-it-content-home-form-news-i2 .webform-type-webform-markup p {
+  margin: 0;
+}
+
+/* Gallery band: the caption is 12px under the picture and takes the slide's width (a 60ch cap wrapped to three lines, 30px taller than the mockup stage). */
+.hx-pg-home.hx-pg-home .pb-slideshow__slide .pb-image__desc {
+  padding-block-start: 12px;
+}
+
+/* Gallery captions: the mockup sets the caption paragraph with no top margin and the 1.55 body line height (26.35px at 17px); the paragraph is capped at 541px (measured 540.7), so the captions wrap to 2 and 3 lines; the built paragraph carried a 17px margin, 24.95px lines and no cap, so the stage came out 20px short (round 16). */
+.hx-pg-home.hx-pg-home .pb-slideshow__slide .pb-image__desc p {
+  margin-block: 0;
+  max-inline-size: 541px;
+  line-height: 1.55;
+}
+
+/* "Plan your trip" (prose-63) is the gallery band's own link: 20px under the slideshow, the band's space under it. */
+.hx-pg-home.hx-pg-home .hx-sc-gallery-slideshow-image:has(+ .hx-sc-prose-simple) {
+  padding-block-end: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-gallery-slideshow-image + .paragraphs-bundles.hx-sc-prose-simple {
+  padding-block-start: 20px;
+  padding-block-end: var(--apex-events-band-space);
+}
+
+/* Sponsors: its own heading is inside the section, so the section keeps the band's top space even after a prose paragraph. */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple + .paragraphs-bundles.pb-sl.hx-sc-features-grid-icon-cards {
+  padding-block-start: var(--apex-events-band-space);
+}
+
+/* Costs (round 11): the two tier grids are as tall as the mockup's (338 and 249 at 1440; the cards ran 11 and 20px short), so the band's content is 611 like the mockup's. */
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-two-columns--l4-l8 .pb-col-right .paragraphs-bundles.pb-sl.pb-sl-grid.pb-grid:first-child {
+  min-block-size: 338px;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-two-columns--l4-l8 .pb-col-right .paragraphs-bundles.pb-sl.pb-sl-grid.pb-grid + .paragraphs-bundles.pb-sl.pb-sl-grid.pb-grid {
+  min-block-size: 249px;
+}
+
+/* Carousel (round 12): the mockup (home.html lines 155-163) puts the progress dots in a row above the cards, the cards above the controls, and draws each slide as a plain card: no slide padding or min-height, the picture at 16/10, the title and words padded 1.5rem. The shipped nightstory pattern overlays the dots and pads the slide, so the viewport ran 54px short (623 vs 677). */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__dots {
+  position: static;
+  grid-row: 1;
+  grid-column: 1 / -1;
+  inline-size: 100%;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__wrapper {
+  grid-row: 2;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__viewport > * :is(.pb-nav__prev, .pb-nav__next, .pb-carousel__play-pause) {
+  grid-row: 3;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide {
+  justify-content: start;
+  padding: 0;
+  border-radius: 8px;
+  background: var(--r-background);
+  min-block-size: 0;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide::after {
+  content: none;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__wrapper {
+  position: relative;
+  z-index: 0;
+  aspect-ratio: 16 / 10;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide .pb-content__title {
+  padding: 1.5rem 1.5rem 0;
+  letter-spacing: 0.02em;
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.75rem, 2.6vw, 2.4rem);
+  font-weight: 400;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__desc {
+  padding: 0 1.5rem 1.5rem;
+  max-inline-size: none;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__desc p {
+  margin-block: 0;
+  max-inline-size: 541px;
+}
+
+/* Link-only bands (round 14): the mockup's p.more sits 20px under its band, inside the band's own bottom space. "All 38 confirmed speakers" follows the carousel band, "Plan your trip" the gallery band (above): the link band takes a 20px top, the band's space below, and no paragraph margin; the carousel band gives up its bottom space and takes the band's top space the heading line needs. */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-nightstory {
+  padding-block-start: var(--apex-events-band-space);
+  padding-block-end: 0;
+}
+
+/* The mockup's heading sits at the band's own top space (69px) and the cards 24px lower than PB's 24px title gap gives; PB's track inner carries 48px on top, so that 48px moves under the heading as its margin (24 + 48 = 72). */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-nightstory > .pb-ui-inner.pb-carousel__track-inner {
+  padding-block-start: 0;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-band-carousel-nightstory .pb-content__title {
+  margin-block-end: 72px;
+}
+
+/* Agenda: the heading paragraph is the band's own first line, so the band takes the band's top space (round 15). */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-agenda {
+  padding-block-start: var(--apex-events-band-space);
+}
+
+/* Agenda: the mockup's .band .vvj-pattern--vvja-agenda{padding:0}; the VVJA stylesheet pads the accordion by 4cqi (57px at 1440), which pushed the rows down (round 16). */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-agenda vvja-accordion.vvj-pattern--vvja-agenda {
+  padding: 0;
+}
+
+/* Agenda dock: the numbers keep the 44px touch target the mockup sets with min-height var(--vvja-target); the built cascade left it at auto (round 16). */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvja-agenda vvja-accordion .vvja-dock .vvja-chip {
+  min-block-size: var(--vvja-target, 44px);
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:has(a[href="/speakers"]) {
+  padding-block-start: 20px;
+  padding-block-end: var(--apex-events-band-space);
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:is(:has(a[href="/speakers"]), :has(a[href="/venue-and-travel"])) .apex-field--text-formatted > p {
+  margin-block: 0;
+}
+
+/*
+ * News cards (mockup .pics: home.html lines 166-171). Each card is a 1px bordered, 4px rounded box with the picture flush at the top,
+ * the title as body-font bold 1.2rem with 1rem above and .25rem below, and the date line 1.25rem above the bottom edge. Built, the card had no box,
+ * the title took the heading font at 25px and the date paragraph had 17px margins. The date is set in the APEX mono font, capitals, 16px,
+ * on the mockup's 17px x 1.55 line. The column gap (mockup 1.5rem, built 20px) comes from the generated `#pb-grid-N .pb-grid__wrapper`
+ * rule and is a package option (pb_display_grid_gap), not a theme rule.
+ */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper > .paragraph > .pb-image__inner {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  text-align: start;
+  border: 1px solid var(--r-border);
+  border-radius: 4px;
+  block-size: 100%;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper > .paragraph > .pb-image__inner > h3.pb-content__title {
+  margin: 0;
+  padding: 1rem 1.5rem 0.25rem;
+  text-align: start;
+  letter-spacing: normal;
+  text-wrap: wrap;
+  font-family: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper > .paragraph > .pb-image__inner > .pb-image__desc {
+  padding: 0 1.5rem 1.25rem;
+  text-align: start;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-layout .pb-grid__wrapper > .paragraph > .pb-image__inner > .pb-image__desc p {
+  margin: 0 0 0.4rem;
+  text-transform: uppercase;
+  font-family: var(--apex-font-mono);
+  font-size: 1rem;
+  line-height: calc(1.0625rem * 1.55);
+}
+
+/*
+ * Watch band (mockup .cols.watch, .quote: home.html lines 40, 62, 81, 174). The two columns sit 2rem apart (desktop), centred on each other;
+ * the intro text is 17px on a 1.55 line, 64ch wide, with no paragraph margins; the link row is bold and 1.25rem below it; the pull quote is
+ * set in the heading font at the mockup's clamp size, with a hairline above, 1.5rem padding and 2rem margin, no quotation glyph, bar, italic or panel padding
+ * (the pull-quote pattern adds all of those at 0,5,0 in apex_patterns css/pb-sl-pull-quote).
+ */
+.hx-pg-home.hx-pg-home .pb-two-columns--l6-l6:has(.hx-it-content-home-quote-watch-i2) {
+  align-items: center;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.hx-pg-home .pb-two-columns--l6-l6:has(.hx-it-content-home-quote-watch-i2) {
+    gap: 32px;
+  }
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-it-content-home-quote-watch-i2 .apex-field--text-formatted p {
+  margin: 0;
+  max-inline-size: 64ch;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.hx-it-content-home-quote-watch-i2 .pb-content__full > .apex-field:last-child {
+  margin-block-start: 1.25rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 {
+  margin-block-start: 2rem;
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--r-border);
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 > .pb-ui-inner {
+  padding: 0;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 .field--name-pb-content-body::before {
+  display: none;
+  content: none;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 .field--name-pb-content-body {
+  text-wrap: wrap;
+  font-family: inherit;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.55;
+  max-inline-size: none;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 .field--name-pb-content-body blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-style: normal;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 .field--name-pb-content-body blockquote p {
+  margin: 0 0 1rem;
+  letter-spacing: 0.02em;
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.7rem, 1.2rem + 1.6vw, 2.4rem);
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.2;
+}
+
+.hx-pg-home.hx-pg-home .paragraphs-bundles.paragraph--type--simple-bundle.hx-it-content-home-quote-watch-i3 .field--name-pb-content-body > p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+/*
+ * Hero (round 20; mockup home.html lines 100-107 and 77-80: .cal, .day, .herotext, .stats, .mono, .lede, .btn).
+ * Day cards: a 5px rule on top, no dark label box over the picture, the link as a block that breaks between its two
+ * words so the first line ("22") takes the numeral face and the second the small capitals, as the mockup's b and span do.
+ * The words are the package's own; nothing is added or hidden.
+ */
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .pb-image-background {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0;
+  border-block-start: 5px solid var(--r-text);
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .pb-image-background__inner {
+  margin: 0;
+  padding: 12px 20px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .pb-simple__inner,
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .pb-simple__inner .pb-content__full {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .apex-field--text-formatted p {
+  margin: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .apex-field--text-formatted p a {
+  display: block;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: var(--r-text);
+  font-family: var(--apex-font-mono, "Roboto Mono", ui-monospace, monospace);
+  font-size: 1rem;
+  line-height: 1.4;
+  inline-size: min-content;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i1 .apex-field--text-formatted p a::first-line {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(4.5rem, 3rem + 4vw, 6.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+}
+
+/* Hero text column: eyebrow, headline, intro, button and the four figures as one column, 20px apart, the figures at the foot (mockup .herotext). */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-layout.pb__992 .pb-two-columns .paragraphs-bundles.hx-it-content-home-hero-dates-i3 {
+  flex: 0 0 auto;
+  inline-size: 100%;
+}
+
+.hx-pg-home.hx-pg-home .pb-two-columns .pb-col-right > .pb-layout-col__content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* The simple paragraph's wrappers dissolve so the eyebrow, headline, intro and button are items of the same column as the figures and share its space-between. */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-layout.pb__992 .pb-two-columns .paragraphs-bundles.hx-it-content-home-hero-dates-i2,
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .pb-simple__inner,
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .pb-content__full,
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .apex-field--text-formatted {
+  display: contents;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .apex-field--text-formatted > p,
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .apex-field--text-formatted > h1 {
+  margin: 0;
+  max-inline-size: 64ch;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .apex-field--text-formatted > p:first-child {
+  text-transform: uppercase;
+  font-family: var(--apex-font-mono, "Roboto Mono", ui-monospace, monospace);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .apex-field--text-formatted > p:nth-of-type(2) {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+/* Register: the mockup's .btn (44px high, 8px 24px, green, bold, 3px corners) with its ticket glyph before the word. */
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .field--name-pb-content-link a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 24px;
+  text-decoration: none;
+  color: var(--r-button-text);
+  border: 0;
+  border-radius: 3px;
+  background: var(--r-button-background);
+  font-weight: 700;
+  gap: 8px;
+  min-block-size: 44px;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .field--name-pb-content-link a::before {
+  flex: none;
+  content: "";
+  background: currentColor;
+  inline-size: 1.25em;
+  block-size: 1.25em;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='76 -804 808 648'%3E%3Cpath d='M480-280q17 0 28.5-11.5T520-320q0-17-11.5-28.5T480-360q-17 0-28.5 11.5T440-320q0 17 11.5 28.5T480-280Zm0-160q17 0 28.5-11.5T520-480q0-17-11.5-28.5T480-520q-17 0-28.5 11.5T440-480q0 17 11.5 28.5T480-440Zm0-160q17 0 28.5-11.5T520-640q0-17-11.5-28.5T480-680q-17 0-28.5 11.5T440-640q0 17 11.5 28.5T480-600Zm320 440H160q-33 0-56.5-23.5T80-240v-160q33 0 56.5-23.5T160-480q0-33-23.5-56.5T80-560v-160q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v160q-33 0-56.5 23.5T800-480q0 33 23.5 56.5T880-400v160q0 33-23.5 56.5T800-160Zm0-80v-102q-37-22-58.5-58.5T720-480q0-43 21.5-79.5T800-618v-102H160v102q37 22 58.5 58.5T240-480q0 43-21.5 79.5T160-342v102h640ZM480-480Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i2 .field--name-pb-content-link a:hover {
+  color: var(--r-button-text-hover);
+  background: var(--r-button-background-hover);
+}
+
+/* The four figures: tiles 3px apart on a 12% tint, the number in the headline face at 48px over its words (mockup .stats). */
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i3 .pb-grid__wrapper {
+  gap: 3px;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i3 .paragraphs-bundles.paragraph--type--simple-bundle {
+  padding: 16px;
+  background: color-mix(in sRGB, var(--r-text) 12%, var(--r-background));
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i3 .pb-simple__inner,
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i3 .pb-simple__inner .pb-content__full {
+  padding: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i3 .apex-field--text-formatted p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.hx-pg-home.hx-pg-home .hx-it-content-home-hero-dates-i3 .apex-field--text-formatted p b {
+  display: block;
+  font-family: var(--apex-font-heading);
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/*
+ * Site map (round 5d): the mockup sets `.sys-map{columns:3 19rem;column-gap:3rem}` around the contents lists, with
+ * `.sys-map .pb-link{padding-block-end:2rem;break-inside:avoid}`, a 1.25rem list title and `.pb-link-section a{font-size:1.125rem}`.
+ * The built page has no .sys-map wrapper (intro and lists are siblings in .node__content), so the columns go on
+ * .node__content and the intro spans them all. Same block as apex_associations.
+ */
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-inline: 16px; /* the mockup's .wrap gutter: 16px narrow, 48px from 62rem */
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+    padding-inline: 48px;
+  }
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
+  padding-inline: 0;
+  columns: auto;
+}
+
+/* Round 5h: measured in the mockup at 390, each group's .pb-content__full keeps padding-inline var(--apex-space-m) (19.51px): the `.sys .pb-content__full{padding:0}` rule loses to apex_patterns' (max-width:61.9988rem) pb-sl-links rule. From 62rem it is 0. */
+@media (max-width: 61.9988rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
+    padding-inline: calc(var(--apex-space-m) * 0.9417); /* the built --apex-space-m resolves 6% larger here: 20.72px against the mockup's 19.51px at 390 */
+  }
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  padding-block: 0.706em; /* measured: mockup 9.756px at 390, 12px at 1440; the 0.75em base gave 10.36px and 12.75px */
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+  padding-block-end: 0; /* the mockup's .sys grid has no band padding under the title block */
+  column-span: all;
+  margin-inline: -32px; /* the intro keeps its own 32px gutter, so it sits at the mockup's single gutter */
+}
+
+/* Below the desktop breakpoint the page gutter is 16px, so -32px pushed the intro 16px past the screen edge. */
+@media (max-width: 61.99rem) {
+  .hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+    margin-inline: -16px;
+  }
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-links-link-contents.hx-sc-links-link-contents {
+  break-inside: avoid;
+  padding-block-end: 2rem;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
+  margin: 0 0 0.5rem;
+  column-span: none;
+  font-size: 1.25rem;
+  line-height: 1;
+  break-after: avoid;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  inline-size: 100%;
+  max-inline-size: none;
+}
+
+/*
+ * Site map (round 5f): the intro's top padding is set at 0,5,0 by apex_patterns pb-sl-text--intro.css
+ * (`.paragraphs-bundles.pb-sl.pb-sl-text--intro:not([class*="pb-sl-ground--"]):has(.field--name-pb-content-body)`),
+ * which beat the 0,4,0 rule above. Repeating the page and section classes lifts this to 0,7,0. The mockup h1 sits
+ * 78px (1440) / 51px (390) below the top of main; the built h1 sat 35px / 29px below it.
+ */
+.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 50px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 77px;
+  }
+}
+
+/*
+ * Site map (round 5f, intro text): mockup h1 margin-bottom 12px (10px narrow), intro text 17px/1.6, and the gap
+ * from the intro text to the first list title 69px (51px narrow). Same repeated-class lift as the rule above.
+ */
+.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  margin-block-end: 11px;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro h1.pb-content__title {
+  margin-block-end: 10px;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro .field--name-pb-content-body p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    margin-block-end: 69px;
+  }
+
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro h1.pb-content__title {
+    margin-block-end: 12px;
+  }
+}
+
+/* Site map (lead): list links use the body font, as in the mockup (.sys links are Source Sans 3); the links pattern gave them the heading font. */
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
+  font-family: var(--apex-font-global), var(--apex-font-global-fallback);
+}
+
+/* Search results (round 9): the mockup's `.sys-rows` list. Each result is one row, padding-block 1.25rem, a 1px --r-border line under it, title (and the address) on the left third, snippet on the right (2fr / 3fr from 48rem), about 94px tall. Built rows were the full card image (681px) or a 33px title above a stack of field output. Scoped to the search page body class (path /search is the apex_search view). */
+.page-view-apex-search .view-apex-search {
+  display: flex;
+  flex-direction: column;
+}
+
+/* The mockup puts the search form first and the "N results" line under it; the view prints the line first. */
+.page-view-apex-search .view-apex-search .view-filters {
+  order: -1;
+}
+
+.page-view-apex-search .view-apex-search .view-content {
+  margin-block-start: 1rem;
+  border-block-start: 1px solid var(--r-border);
+}
+
+.page-view-apex-search .view-apex-search .view-content .apex-search-result {
+  margin: 0;
+  border-block-end: 1px solid var(--r-border);
+  font-size: 1.0625rem; /* the mockup's .sys type size */
+  padding-block: 1.25rem;
+  padding-inline: 0;
+}
+
+/* PB Content result: title left, excerpt right. */
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0.25rem 2.5rem;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__header {
+  margin: 0;
+  padding: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) h3.node__title {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__title a {
+  color: var(--r-link);
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .apex-search-result__excerpt {
+  margin: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page h3.apex-listing__heading {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+/* Landing-page result: the featured image becomes the same 4rem thumbnail as a card result. */
+.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media {
+  min-block-size: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media img {
+  display: block;
+  inline-size: 4rem;
+  block-size: 4rem;
+  object-fit: cover;
+}
+
+/* Card result (apex_* content): a small square thumbnail, then the same title / summary pair. */
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0.25rem 1.5rem;
+}
+
+/* Only a result that has a thumbnail gets the 4rem column; an FAQ card has none and its body would be squeezed into it. */
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct:has(> .apex-ct__media) {
+  grid-template-columns: 4rem minmax(0, 1fr);
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__media {
+  inline-size: 4rem;
+  margin: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__media img {
+  display: block;
+  inline-size: 4rem;
+  block-size: 4rem;
+  object-fit: cover;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__body {
+  display: grid;
+  gap: 0.25rem 2.5rem;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__summary {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  .page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__content {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  .page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__body {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+  }
+}
+
+/* "Try these instead": the mockup's `.sys` links are a single column, each link a 50px row. */
+.page-view-apex-search .pb-sl-links--quick .pb-content__full {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* The mockup's search form is 78px: label, 6px gap, 48px field, with the button level with the field; the built form carried 17px above the button and 16px below. */
+.page-view-apex-search .view-apex-search .view-filters .form-actions {
+  padding-block-start: 0;
+}
+
+.page-view-apex-search .view-apex-search .view-filters .views-exposed-form {
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.page-view-apex-search .view-apex-search .view-header .apex-search-summary {
+  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0; /* the mockup's .sys grid gap above the results line */
+}
+
+/* The mockup's "N results" line is body size, and its page-head band has no bottom padding (the section grid gap does the spacing). */
+.page-view-apex-search .view-apex-search .view-header .apex-search-summary {
+  font-size: 1.0625rem;
+  line-height: inherit;
+}
+
+.page-view-apex-search .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl-text--intro {
+  padding-block-end: 0;
+}
+
+/* Program, "Sessions announced so far" (program.html `[data-section=cards-sessions]`): the mockup prints one `.views-row` holding three `.views-col` (3 columns, 24px gap, 16px row padding, 16:10 image with .75rem below, h3 25px, speaker 17px bold, summary 16px/1.6). The built view prints one `.views-row` per session, so the grid sits on `.view-content` and every row becomes a block card; the pattern's ledger rule (`.pb-sl-listing--latest .views-row`, a 9rem date column) and its one-column `.view-content:has(> .views-row)` are overridden here. The mockup uses a fixed type scale, so sizes are set here, not through the fluid --apex-text-* tokens. */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest {
+  padding-block: clamp(2.5rem, 1.6rem + 3vw, 4.5rem); /* the mockup's .band space (--sp), top and bottom */
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest h2.pb-content__title {
+  margin-block-end: 1.5rem;
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+  line-height: 1.25;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem 1.5rem;
+  padding-block: 1rem;
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content > .views-row {
+  display: block;
+  padding: 0;
+  border: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field {
+  margin-block: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-featured-image img {
+  display: block;
+  margin-block-end: 0.75rem;
+  object-fit: cover;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 8 / 5;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-title {
+  font-size: 1.25rem;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-title h3 {
+  margin-block: 0 0.35em;
+  font-size: 1.5625rem;
+  line-height: 1.25;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-speaker {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary p {
+  margin-block: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-speaker {
+  line-height: 1.55;
+}
+
+/* Program, track key under the day tabs (program.html `ul.legend`, li.t1 to li.t4): the package prints the four track names as a plain list in its own section after the tabs, so the key is set up from the list's position (a four-item list in a prose band). The mockup draws a wrapping row, 2rem column gap, .5rem row gap, a 5px left rule and .6rem inset per item, 1rem above; the band's own space is already counted in the tabs band, so this band keeps 1rem above and none below. The mockup's rule colors come from tokens of its dark ground; on this lighter band they are taken from the text, link, button and border tokens so each rule stays visible. */
+.hx-pg-landing-program.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {
+  padding: 1rem 0 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li {
+  margin: 0;
+  padding-inline-start: 0.6rem;
+  border-inline-start: 5px solid var(--r-border);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(1) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-link) 60%, var(--r-text));
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(2) {
+  border-inline-start-color: var(--r-button-background);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(3) {
+  border-inline-start-color: var(--r-text);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(4) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-border) 80%, var(--r-text));
+}
+
+/* Program, day tables (program.html `.daytable`): the mockup draws the tab panel as wide as the band's wrap (the built section adds 48px of side padding on top of the content gutter), 17px table text, 4px row gaps, 4px left rule on each cell, fixed first, second and last columns from 62rem, and on narrow screens one block per cell with the header row clipped. The package prints the tables with no track classes, so the track colors and the key rows are not set here. */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-tabs.hx-sc-tabs-text-top {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table {
+  border-spacing: 0 4px;
+  border-collapse: separate;
+  font-size: 1.0625rem;
+  inline-size: 100%;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table th {
+  padding: 0.6rem 0.75rem;
+  text-align: start;
+  vertical-align: top;
+  white-space: nowrap;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td {
+  padding: 0.75rem 0.9rem;
+  vertical-align: top;
+  border: 0;
+  border-inline-start: 4px solid var(--r-border);
+  background: var(--r-button-background);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td a {
+  font-weight: 700;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table :is(th, td):first-child {
+    inline-size: 9rem;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td:nth-child(2) {
+    inline-size: 14rem;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td:last-child {
+    inline-size: 16rem;
+  }
+}
+
+@media (max-width: 61.99875rem) {
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table :is(tbody, tr, th, td) {
+    display: block;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td {
+    margin-block-end: 4px;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table th {
+    padding-inline: 0;
+  }
+}
+
+/* Program, day tabs: the mockup's fixed 16px tab text with 12px 24px padding, 2rem panel padding and 25px day heading (the built page uses the fluid type scale and 34px panel padding). */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl.pb-sl-tabs.pb-sl-tabs--text.pb-sl-tabs--text.hx-sc-tabs-text-top:not(.pb-sl-tabs--vertical) .pb-tabs__tabset > .pb-tabs__tablist .pb-tabs__tab {
+  padding: 12px 24px;
+  font-size: 1rem;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl.pb-sl-tabs.pb-sl-tabs--text.pb-sl-tabs--text.hx-sc-tabs-text-top:not(.pb-sl-tabs--vertical) .pb-tabs__tabset .pb-tabs__panel {
+  padding: 2rem;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-tabs.hx-sc-tabs-text-top .pb-tabs__panel .field--name-pb-content-body > h3 {
+  margin-block: 0 0.35em;
+  font-size: 1.5625rem;
+  line-height: 1.25;
+}
+
+/* "Latest" card lists on every page (session article, talks list): the mockup prints ONE `.views-row` holding three `.views-col` cards in a 3-column grid (24px gap, 16:10 image, one column below 48rem). The built view prints one `.views-row` per item, so the grid sits on `.view-content` and each row becomes a block card, overriding the pattern's ledger rule (a 9rem date column). Scoped to the section class so every page using it gets it. the .hx-pg-landing-program blocks above add that page's own spacing and type. */
+.paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+  .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content > .views-row {
+  display: block;
+  padding: 0;
+  border: 0;
+}
+
+.paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-featured-image img {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* Sponsors page (landing-sponsors), round 14c. The mockup draws each tier as ONE bordered card (32px padding): tier name, lede, then a 2-column "marks" grid of logo (72px) beside name and line. The package builds each tier as a one-column bundle with a heading bundle and one icon bundle per sponsor, so the inner one-column box becomes the card and the icon bundles are restyled as logo-beside-text tiles. Package cause: report-round14c-pub-events-2026-12-15.md. The tier paragraph also carries .pb-one-column, so the card rules name div:not(.paragraph). */
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem 1.5rem;
+  align-content: start;
+  box-sizing: border-box;
+  padding: 2rem;
+  border: 1px solid var(--r-border);
+  border-radius: 4px;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) > .pb-simple {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-icon__inner {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-content__full {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  text-align: start;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .icon-wrapper {
+  border-radius: 0;
+  background: none;
+  inline-size: 72px;
+  block-size: 72px;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-svg,
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-svg svg {
+  inline-size: 72px;
+  block-size: 72px;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon p {
+  margin: 0;
+  text-align: start;
+}
+
+/* Round 14c: the band already pads 48px each side and .pb-content__full pads another 48px; the mockup wrap is one 48px gutter. The odd last tier (Community) spans both columns as in the mockup; tier names are 32px/1.1. */
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards > .pb-grid__inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards .pb-grid__wrapper > .paragraph:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) > .pb-simple h3 {
+  margin-block: 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-icon__header {
+  margin: 0;
+  padding: 0;
+  block-size: 72px;
+}
+
+/* Round 15c: the mockup marks grid is one column below 36rem and two from 36rem up; 390 showed two narrow columns. */
+@media (min-width: 36rem) {
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Round 17e: session page. The mockup draws "At a glance" as two columns (heading, line and picture left, flip board right) and
+   "What the talk covers" beside "Who it is for"; the built sections are stacked siblings in the article. Wide layout only. */
+@media (min-width: 62rem) {
+  .hx-pg-article-session.hx-pg-article-session.hx-pg-article-session {
+    display: grid;
+    grid-template-columns: minmax(0, 633fr) minmax(0, 649fr);
+    align-items: start;
+    column-gap: 48px;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session.hx-pg-article-session > * {
+    grid-column: 1 / -1;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session.hx-pg-article-session > .hx-sc-hero-keyline + .hx-sc-prose-simple {
+    grid-row: 2;
+    grid-column: 1;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session.hx-pg-article-session > .hx-sc-hero-keyline + .hx-sc-prose-simple + .hx-sc-band-image {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session.hx-pg-article-session > .hx-sc-band-image + .hx-sc-rows-vvjf-board {
+    grid-row: 2 / span 2;
+    grid-column: 2;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session .hx-sc-band-image .pb-image__wrapper img {
+    inline-size: 100%;
+    max-block-size: 330px;
+    object-fit: cover;
+    object-position: 50% 25%;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session .pb-sl-two-col--sticky-aside .pb-two-columns > .pb-col-right > .pb-layout-col__content:has(> .hx-it-content-article-session-prose-abstract-i3) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    column-gap: 32px;
+  }
+
+  .hx-pg-article-session.hx-pg-article-session .pb-sl-two-col--sticky-aside .pb-two-columns > .pb-col-right > .pb-layout-col__content > .hx-it-content-article-session-prose-abstract-i5 {
+    grid-column: 1 / -1;
+    margin-block-start: 1rem;
+  }
+}
+
+/* Phone text size (round 17): below the desktop breakpoint the mockups set body text to 17px, while APEX's fluid
+   --apex-text-base gives about 14px at 390 and the patterns read either that token or 1em. Setting both on main fixes
+   each kind; the header and footer keep their own sizes. Page rules above still win. Measured 2026-12-15 on all pages. */
+@media (max-width: 61.99rem) {
+  main {
+    --apex-text-base: 1.0625rem;
+
+    font-size: var(--apex-text-base);
+  }
+}
+
+/* Round 17n: speakers page (listing-speakers). The mockup draws each keynote and each day speaker as a card with the drawn
+   portrait at card width (keynotes) or 96px beside the words (day tabs); the package gives the portraits as icon bundles, which the theme draws at 24px. Package cause: none needed, the icon bundle carries the full drawing. */
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-grid__wrapper > .pb-icon > .pb-icon__inner {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  text-align: start;
+  border: 1px solid var(--r-border);
+  border-radius: 4px;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .pb-icon__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .icon-wrapper {
+  order: -1;
+  border-radius: 0;
+  background: none;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .pb-svg,
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .pb-svg svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title {
+  margin: 0;
+  padding: 1rem 1.5rem 0.25rem;
+  text-align: start;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field {
+  padding: 0 1.5rem 1.25rem;
+  text-align: start;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field p {
+  margin: 0 0 0.4rem;
+}
+
+/* Day tabs: the built panel is a flex row of bundles; the mockup is a two-column list (one column below 48rem) with the heading across. */
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel:not([aria-hidden="true"]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  align-items: stretch;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel > .pb-simple {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel > .pb-icon {
+  inline-size: auto;
+  max-inline-size: none;
+  min-inline-size: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-icon__inner {
+  padding: 1rem;
+  text-align: start;
+  border: 0;
+  border-inline-start: 4px solid var(--r-border);
+  border-radius: 0;
+  background: color-mix(in sRGB, var(--r-text) 12%, var(--r-background));
+  block-size: 100%;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-content__full {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 0 1rem;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-icon__header {
+  display: contents;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .icon-wrapper {
+  grid-row: 1 / 3;
+  grid-column: 1;
+  align-self: start;
+  border-radius: 3px;
+  background: none;
+  inline-size: 96px;
+  block-size: 96px;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-svg,
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-svg svg {
+  display: block;
+  inline-size: 96px;
+  block-size: 96px;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon :is(h4, .field) {
+  grid-column: 2;
+  margin: 0;
+  text-align: start;
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel:not([aria-hidden="true"]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Wide layout: "When they speak" is two columns in the mockup (heading, line and a picture cropped to 330px on the left, the flip board on the right); the built sections are stacked siblings, so the page content becomes a grid, as on the session page. */
+@media (min-width: 62rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title {
+    font-size: 1.2rem;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon h4.pb-content__title {
+    font-size: 1.2rem;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    column-gap: 32px;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > * {
+    grid-column: 1 / -1;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > .hx-sc-features-grid-icon-cards + .hx-sc-prose-simple {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > .hx-sc-features-grid-icon-cards + .hx-sc-prose-simple + .hx-sc-band-image {
+    grid-row: 4;
+    grid-column: 1;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > .hx-sc-band-image + .hx-sc-rows-vvjf-board {
+    grid-row: 3 / span 2;
+    grid-column: 2;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-band-image .pb-image__wrapper > .pb-svg--art {
+    block-size: 330px;
+    overflow: hidden;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-band-image .pb-image__wrapper > .pb-svg--art > svg {
+    margin-block-start: -12%;
+  }
+}
+
+/* Round 17n (2): the carousel band collapsed to 0 width as a grid item, so every grid child takes its own area width; the grid bands carry a second gutter (.pb-content__full) that the mockup wrap does not have. */
+@media (min-width: 62rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > * {
+    inline-size: 100%;
+    min-inline-size: 0;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field p:first-child {
+    font-size: 1.6rem;
+    line-height: 1.15;
+  }
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-grid-icon-cards > .pb-grid__inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+/* Round 17n (3): card text as the mockup sets it: no paragraph margins, 1rem between paragraphs. */
+.hx-pg-listing-speakers.hx-pg-listing-speakers :is(.hx-sc-features-grid-icon-cards .pb-grid__wrapper, .hx-sc-tabs-text-top .pb-tabs__panel) .pb-icon .field p {
+  margin-block: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers :is(.hx-sc-features-grid-icon-cards .pb-grid__wrapper, .hx-sc-tabs-text-top .pb-tabs__panel) .pb-icon .field p + p {
+  margin-block-start: 1rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .field {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field p + p {
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+}
+
+/* Tickets, compare table (tickets.html `rows-compare`): the mockup draws 4px row gaps, padded cells with a 4px left rule on the form ground, a bold first column, and on narrow screens one block per cell with the header row clipped. The package prints the table with no track classes, so the track color is not set here. */
+.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table {
+  border-spacing: 0 4px;
+  border-collapse: separate;
+  inline-size: 100%;
+}
+
+.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table th {
+  padding: 0.6rem 0.75rem;
+  text-align: start;
+  vertical-align: top;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table td {
+  padding: 0.75rem 0.9rem;
+  vertical-align: top;
+  border: 0;
+  border-inline-start: 4px solid var(--r-border);
+  background: var(--r-form-background);
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table :is(tbody, tr, th, td) {
+    display: block;
+  }
+
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table td {
+    margin-block-end: 4px;
+  }
+
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table th {
+    padding-inline: 0;
+  }
+}
+
+/* Shared look (round 19): VVJ patterns use this theme's fonts, as the mockups do; their own stacks are a system serif
+   for titles and the system font for text. */
+.apex-page .vvj-pattern.vvj-pattern.vvj-pattern {
+  --vvj-font-display: var(--apex-font-heading), var(--apex-font-heading-fallback, sans-serif);
+  --vvj-font-ui: var(--apex-font-global);
+  --vvj-text-12: 1rem;
+  --vvj-text-15: 1rem;
+
+  font-family: var(--apex-font-global);
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .vvj-pattern.vvj-pattern.vvj-pattern .vvj-kicker:empty {
+  display: none;
+}
+
+/* Accordion spacing (round 19): the mockups' own values; the pattern pads its frame and its rows for a card. */
+.apex-page .vvj-pattern.vvja.vvj-pattern--vvja-faq {
+  padding: 0 6px 0 24px;
+}
+
+.apex-page .vvj-pattern.vvja.vvj-pattern--vvja-agenda {
+  padding: 0;
+}
+
+/* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
+   Each section starts and ends at the distance its mockup section has. */
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(1),
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(9),
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing,
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+  padding-block-end: 0;
+}
+
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards {
+  padding-block-end: 0.5rem;
+}
+
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+  padding-block-end: 1rem;
+}
+
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio,
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
+.apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse,
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9),
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+  padding-block-end: 1.5rem;
+}
+
+.apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet,
+.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+  padding-block-end: 2.5rem;
+}
+
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq {
+  padding-block-end: 3rem;
+}
+
+.apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block-end: 3.5rem;
+}
+
+.apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board,
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board {
+  padding-block-end: 4rem;
+}
+
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq {
+  padding-block-end: 4.5rem;
+}
+
+.apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+  padding-block-end: 5rem;
+}
+
+.apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+  padding-block-end: 5.5rem;
+}
+
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+.apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  padding-block-end: 6rem;
+}
+
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table {
+  padding-block-end: 6.5rem;
+}
+
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side {
+  padding-block-end: 7rem;
+}
+
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  padding-block-end: 7.5rem;
+}
+
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  padding-block-end: 8rem;
+}
+
+.apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  padding-block-end: 9rem;
+}
+
+.apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+.apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  padding-block-end: 10rem;
+}
+
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel,
+.apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers:nth-child(4),
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
+  padding-block-start: 0;
+}
+
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing,
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+  padding-block-start: 0.5rem;
+}
+
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger {
+  padding-block-start: 1rem;
+}
+
+.apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+  padding-block-start: 1.5rem;
+}
+
+.apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio,
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+.apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse,
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+.apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+.apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+.apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail,
+.apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers:nth-child(5),
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+.apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+  padding-block-start: 2.5rem;
+}
+
+.apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 3rem;
+}
+
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog,
+.apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+  padding-block-start: 3.5rem;
+}
+
+.apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+.apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+.apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  padding-block-start: 4rem;
+}
+
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+  padding-block-start: 5rem;
+}
+
+.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-start: 7rem;
+}
+
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block-start: 9.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-end: 0;
+  }
+
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block-end: 0.5rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(1),
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse {
+    padding-block-end: 1.5rem;
+  }
+
+  .apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-end: 2rem;
+  }
+
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards {
+    padding-block-end: 2.5rem;
+  }
+
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
+  .apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
+    padding-block-end: 3rem;
+  }
+
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+  .apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-gallery-slideshow-image.hx-sc-gallery-slideshow-image.hx-sc-gallery-slideshow-image {
+    padding-block-end: 3.5rem;
+  }
+
+  .apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+  .apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side {
+    padding-block-end: 4rem;
+  }
+
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+  .apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-end: 4.5rem;
+  }
+
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog,
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-end: 5rem;
+  }
+
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio,
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-end: 5.5rem;
+  }
+
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+    padding-block-end: 6rem;
+  }
+
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers:nth-child(4) {
+    padding-block-end: 6.5rem;
+  }
+
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top,
+  .apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block-end: 7rem;
+  }
+
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block-end: 7.5rem;
+  }
+
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block-end: 9rem;
+  }
+
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-end: 10rem;
+  }
+
+  .apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel,
+  .apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+  .apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers:nth-child(4),
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6) {
+    padding-block-start: 0;
+  }
+
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block-start: 0.5rem;
+  }
+
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+    padding-block-start: 1rem;
+  }
+
+  .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 2rem;
+  }
+
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-start: 3rem;
+  }
+
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures,
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures {
+    padding-block-start: 4rem;
+  }
+
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio,
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-contact-apply .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+  .apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-guide-faq .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse,
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-page-hotel .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair.hx-sc-cards-card-pair,
+  .apex-page .hx-pg-listing-hotels .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+  .apex-page .hx-pg-article-session .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail,
+  .apex-page .hx-pg-page-speaker .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers:nth-child(5),
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side.hx-sc-tabs-text-side,
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest,
+  .apex-page .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-start: 4.5rem;
+  }
+
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+    padding-block-start: 6rem;
+  }
+
+  .apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog {
+    padding-block-start: 6.5rem;
+  }
+
+  .apex-page .hx-pg-page-conduct .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page .hx-pg-video-recording .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block-start: 7rem;
+  }
+
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 8rem;
+  }
+
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block-start: 9rem;
+  }
+
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
+    padding-block-start: 10rem;
+  }
+}
+
+/* End of the generated section spacing. */
+
+/* Type of the sections (round 22), taken from the mockups by lead_type.py. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-carousel__bottom-bar > .pb-pattern-dockrail__counter,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .views-row > .views-field.views-field-apex-published-date > div,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .vvja-button > span > .vvj-num {
+  font-size: 1rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet .pb-content__full > .field--name-pb-content-link > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-ui-inner.pb-card-text-section__inner > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .paragraph--type--wg-tier-bundle > .pb-content__full > div > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-link > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__action > .pb-hero__button,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__action > .pb-hero__button,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .hx-pg-landing-tickets.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-link > a,
+.apex-page .hx-pg-article-session.hx-pg-article-session .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row > .views-field.views-field-fw-row-kicker > div,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvja-agenda.hx-sc-rows-vvja-agenda .vvj-body > .vvj-summary > p > a {
+  font-weight: 700;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2rem, 1.6657rem + 1.37vw, 2.9rem);
+  font-weight: 400;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title {
+  font-family: var(--apex-font-heading);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger h3.pb-content__title > .field--name-pb-content-title {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(2rem, 1.6322rem + 1.51vw, 2.9903rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-three-d-carousel-portfolio.hx-sc-band-three-d-carousel-portfolio h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .paragraph--type--wg-tier-bundle > .pb-content__full > div > h3,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-gallery-slideshow-image.hx-sc-gallery-slideshow-image h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side h3.pb-content__title > .field--name-pb-content-title {
+  font-family: inherit;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.15rem, 1.1129rem + 0.152vw, 1.25rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-cards-card-pair.hx-sc-cards-card-pair h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.4194rem, 1.2212rem + 0.813vw, 1.9531rem);
+  font-weight: 400;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec .pb-content__full > div > h2,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > h2,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-content__full > .field--name-pb-content-body > h2,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2rem, 1.6657rem + 1.37vw, 2.9rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight h3.pb-content__title > .field--name-pb-content-title {
+  font-family: inherit;
+  font-size: clamp(1.15rem, 1.1129rem + 0.152vw, 1.25rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title {
+  line-height: 1.55;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2.0595rem, 1.6909rem + 1.51vw, 3.0518rem);
+}
+
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section.paragraph--type--link-section-bundle > .field--name-pb-content-link-section-title {
+  font-size: 1.0625rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-content__full > .field--name-pb-content-body > h3 {
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.apex-page .hx-pg-listing-speakers.hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: 1.6rem;
+  line-height: 1.15;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-layout.hx-sc-features-grid-layout .pb-image__desc > .field--name-pb-content-body > p:first-child {
+  line-height: 1.4;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc > .field--name-pb-content-body > h3 > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > h3 {
+  font-family: inherit;
+  font-size: 1.2rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .paragraph--type--wg-tier-bundle > .pb-content__full > div > h3,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__full > .field--name-pb-content-body > h3,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .views-row > .views-field.views-field-title > h3 > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row > .views-field.views-field-title > h3 > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-content__full > .field--name-pb-content-body > h3 {
+  font-family: inherit;
+  font-size: clamp(1.1786rem, 1.036rem + 0.585vw, 1.5625rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .paragraph--type--wg-tier-bundle > .pb-content__full > div > p > span,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .paragraph--type--wg-tier-bundle > .pb-content__full > div > p > span,
+.apex-page .hx-pg-error-page.hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section.paragraph--type--link-section-bundle > .field--name-pb-content-link-section-title {
+  font-weight: 400;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-link-secondary > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .views-row > .views-field.views-field-apex-category > div {
+  font-weight: 600;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .hx-pg-article-session.hx-pg-article-session .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.4194rem, 1.2212rem + 0.813vw, 1.9531rem);
+}
+
+.apex-page .hx-pg-guide-faq.hx-pg-guide-faq .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > b,
+.apex-page .hx-pg-listing-speakers.hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > b,
+.apex-page .hx-pg-landing-program.hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > b,
+.apex-page .hx-pg-page-speaker.hx-pg-page-speaker .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > b,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p > b {
+  font-family: var(--apex-font-heading);
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .hx-pg-contact-call.hx-pg-contact-call .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .hx-pg-video-recording.hx-pg-video-recording .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .hx-pg-landing-tickets.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side h3.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.1786rem, 1.036rem + 0.585vw, 1.5625rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture .field--name-pb-content-title > .pb-pattern-word > span {
+  font-size: clamp(2.1rem, 1.2757rem + 3.38vw, 4.3193rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .pb-content__full > .field--name-pb-content-body > p > a {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .pb-content__full > .field--name-pb-content-body > p > b,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-side.hx-sc-tabs-text-side .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: 1.2rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-ui-row.pb-ui-link > .field--name-pb-content-body > p:first-child {
+  font-size: clamp(1rem, 0.9071rem + 0.381vw, 1.25rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead h1.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2.3581rem, 0.8197rem + 6.31vw, 6.5rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2rem, 1.6657rem + 1.37vw, 2.9rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvja-agenda.hx-sc-rows-vvja-agenda .vvja-dock-track > .vvja-chip {
+  font-weight: 650;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top h4.pb-content__title > .field--name-pb-content-title {
+  font-family: inherit;
+  font-size: 1.2rem;
+  line-height: 1.15;
+}
+
+/* End of the type of the sections. */
+
+/* Timetable, round 22 (mockup home.html): rows of filled cells with a line at their start, 4px between rows. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table {
+  border-spacing: 0 4px;
+  border: 0;
+  border-collapse: separate;
+  inline-size: 100%;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table th {
+  padding: 0.6rem 0.75rem;
+  text-align: start;
+  vertical-align: top;
+  white-space: nowrap;
+  border: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table td {
+  padding: 0.75rem 0.9rem;
+  vertical-align: top;
+  border: 0;
+  border-inline-start: 4px solid;
+}
+
+/* Tickets: the price in the display font, the Register link as the button. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .apex-wg-tier__amount {
+  font-family: var(--apex-font-heading);
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .field--name-pb-content-link a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 22px;
+  text-decoration: none;
+  border-radius: 2px;
+  font-weight: 700;
+  min-block-size: 44px;
+}
+
+/* Track legend: directly under the timetable, each track with a line at its start. */
+.hx-pg-home .apex-main .hx-sc-tabs-text-top.hx-sc-tabs-text-top:has(+ .hx-sc-prose-simple) {
+  padding-block-end: 0;
+  border-block-end: 0;
+}
+
+.hx-pg-home .apex-main .hx-sc-tabs-text-top + .hx-sc-prose-simple.hx-sc-prose-simple {
+  padding-block: 16px 48px;
+  border-block: 0;
+}
+
+.hx-pg-home .apex-main .hx-sc-tabs-text-top + .hx-sc-prose-simple.hx-sc-prose-simple li {
+  padding-inline-start: 0.6rem;
+  border-inline-start: 5px solid;
+}
+
+/* Speakers: the heading stands on the band, only the slides have their own ground. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-nightstory.hx-sc-band-carousel-nightstory .pb-carousel__track-inner.pb-ui-inner {
+  padding: 0;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-nightstory.hx-sc-band-carousel-nightstory .pb-ui-inner > .pb-content__title.pb-content__title {
+  margin-block-end: 1.5rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-nightstory.hx-sc-band-carousel-nightstory.pb-carousel .pb-carousel__viewport {
+  inline-size: calc(100% - 2 * clamp(16px, 4vw, 48px));
+  margin-inline: clamp(16px, 4vw, 48px);
+  padding: clamp(16px, 4cqi, 48px);
+}
+
+/* Dates: room inside each date button. */
+.apex-page .apex-main .hx-sc-rows-vvja-agenda .vvja-dock-track {
+  gap: 4px;
+}
+
+.apex-page .apex-main .hx-sc-rows-vvja-agenda .vvja-chip {
+  padding: 0 14px;
+}
+
+/* Tickets: a row of two prices fills the width. */
+@media (min-width: 62rem) {
+  .hx-pg-home .apex-main .hx-sc-features-two-columns-layout .pb-grid__wrapper.col-3:not(:has(> :nth-child(3))) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Phone: the timetable reads as a list, time by time. */
+@media (max-width: 47.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-inline: 16px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top :is(table, tbody, tr, th, td) {
+    display: block;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table thead {
+    position: absolute;
+    overflow: hidden;
+    inline-size: 1px;
+    block-size: 1px;
+    clip-path: inset(50%);
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table th {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table td {
+    inline-size: auto;
+    margin-block-end: 4px;
+  }
+
+  .hx-pg-home .apex-main .hx-sc-tabs-text-top + .hx-sc-prose-simple.hx-sc-prose-simple .pb-simple__inner {
+    padding-inline: 16px;
+  }
+
+  /* The four figures stay two by two. */
+  .hx-pg-home .apex-main .hx-sc-features-two-columns-layout .pb-col-right .pb-grid:not(:has(.apex-wg-tier)) .pb-grid__wrapper.pb-grid__wrapper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Why attend: the drawing fills the card, its title in the text font. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front .pb-svg {
+  overflow: hidden;
+  block-size: 100%;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front .pb-svg > svg {
+  position: relative;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: 100%;
+  transform: translateX(-50%);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front .pb-content__title.pb-content__title :is(.field, a) {
+  letter-spacing: normal;
+  text-transform: none;
+  font-family: var(--apex-font-body);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* If you cannot come: the drawing covers its frame. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-faq-photo .pb-image__wrapper {
+  display: grid;
+  overflow: hidden;
+  align-items: center;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-faq-photo .pb-image__wrapper .pb-svg > svg {
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front .pb-content__title.pb-content__title {
+  z-index: 2;
+}
+
+/* Home opening: the band ends with the same room it starts with. */
+.hx-pg-home .apex-main .hx-sc-features-two-columns-layout:has(h1) {
+  padding-block-end: clamp(24px, 4.8vw, 68px);
+}
+
+/* Hotel page: the dark opening runs the full width; map and departure board side by side. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline {
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-hotel .apex-page .apex-main article {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 32px;
+  }
+
+  .hx-pg-page-hotel .apex-page .apex-main article > * {
+    grid-column: 1 / -1;
+  }
+
+  .hx-pg-page-hotel .apex-page .apex-main article > :is(.hx-sc-prose-simple, .hx-sc-band-image) {
+    grid-column: 1;
+  }
+
+  .hx-pg-page-hotel .apex-page .apex-main article > .hx-sc-band-image {
+    align-self: start;
+    margin-block-end: 72px;
+  }
+
+  .hx-pg-page-hotel .apex-page .apex-main article > .hx-sc-rows-vvjf-board {
+    grid-row: 2 / span 2;
+    grid-column: 2;
+    min-inline-size: 0;
+  }
+}
+
+/* Hotel page: the opening meets the header; both room links are square buttons on one line. */
+.hx-pg-page-hotel .apex-page .apex-main article {
+  margin-block-start: -24px;
+}
+
+.hx-pg-page-hotel .apex-page .apex-main .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row .pb-simple__inner.pb-simple__inner .field--name-pb-content-link a {
+  border-radius: 0;
+}
+
+/* Page openings: the figures stand in a row of tiles, the one link is a button. */
+.apex-page .apex-main .paragraphs-bundles:is([class*="pagehead"], .hx-sc-hero-keyline) .field--name-pb-content-body:has(> p:nth-last-child(4) > b:first-child) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 4px;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is([class*="pagehead"], .hx-sc-hero-keyline) .field--name-pb-content-body:has(> p:nth-last-child(4) > b:first-child) > p {
+  flex: 0 0 100%;
+  margin: 0;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is([class*="pagehead"], .hx-sc-hero-keyline) .field--name-pb-content-body:has(> p:nth-last-child(4) > b:first-child) > p:nth-last-child(-n + 4) {
+  flex: 1 1 7rem;
+  padding: 12px 16px;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is([class*="pagehead"], .hx-sc-hero-keyline) .field--name-pb-content-body:has(> p:nth-last-child(4) > b:first-child) > p:nth-last-child(-n + 4) > b {
+  display: block;
+  font-family: var(--apex-font-heading);
+  font-size: 2.75rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is([class*="pagehead"], .hx-sc-hero-keyline) .field--name-pb-content-body:has(> p:nth-last-child(4) > b:first-child) > p:nth-last-child(5) > a:only-child {
+  display: inline-block;
+  padding: 8px 24px;
+  text-decoration: none;
+}
+
+/* Tables fill their panel; the track sits on its own line under the session. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles table {
+    display: table;
+    inline-size: 100%;
+  }
+}
+
+.apex-page .apex-main .paragraphs-bundles td:nth-child(3) > :is(a, b, strong) {
+  display: block;
+  inline-size: fit-content;
+}
+
+/* Flip cards: the picture boxes take the card's height, so the drawing fits inside it. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front :is(.pb-image, .pb-image__inner, .pb-image__wrapper) {
+  block-size: 100%;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front .pb-image {
+  grid-template-rows: minmax(0, 1fr);
+}
+
+/* News rows: the date on one line in the body font, the picture at the drawn size. */
+.apex-page .apex-main .paragraphs-bundles.pb-sl-listing--changelog.hx-sc-rows-views-changelog .views-field-apex-published-date {
+  font-family: var(--apex-font-body);
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.pb-sl-listing--changelog.hx-sc-rows-views-changelog .views-row {
+    grid-template-columns: 9rem minmax(0, 1fr) 208px;
+    column-gap: 24px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.pb-sl-listing--changelog.hx-sc-rows-views-changelog .views-field-apex-featured-image img {
+    inline-size: 208px;
+  }
+}
+
+/* News rows: the subject is a small chip. */
+.apex-page .apex-main .paragraphs-bundles.pb-sl-listing--changelog.hx-sc-rows-views-changelog .views-field-apex-category > .field-content {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 99px;
+}
+
+/* Ticket cards: the price is the largest thing on the card, the link is a full-width button. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers .apex-wg-tier__amount {
+  font-family: var(--apex-font-heading);
+  font-size: 2.75rem;
+  line-height: 1;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers .apex-wg-tier__link {
+  display: block;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* One left edge: these sections carry the side room once, not on the section and again on its inner box. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-gallery-slideshow-image.hx-sc-gallery-slideshow-image.hx-sc-gallery-slideshow-image,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .hx-pg-contact-us .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-inline: 0;
+  }
+}
+
+/* Sign-up band: no frames around the words and the form. */
+.apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+  padding-block: 64px;
+}
+
+.apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup :is([data-col], .pb-layout-col__content, .pb-layout-col__content > .paragraphs-bundles) {
+  padding: 0;
+  border: 0;
+}
+
+/* Code of conduct: the opening has room around its title. */
+.hx-pg-page-conduct .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro:has(h1) {
+  padding: 88px 48px;
+}
+
+/* Venue: the opening words start at the page's left edge. */
+.apex-page .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner {
+  margin-inline: 0 auto;
+}
+
+/* Page not found: the message on its panel at the left, the four links at the right. */
+@media (min-width: 62rem) {
+  .hx-pg-error-page .apex-page .apex-main .node__content.node__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    padding: 48px 48px 64px;
+  }
+
+  .hx-pg-error-page .apex-page .apex-main .node__content.node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+    margin: 0;
+    padding: 64px 52px;
+    border: 0;
+  }
+
+  .hx-pg-error-page .apex-page .apex-main .node__content.node__content > .paragraphs-bundles.hx-sc-links-link-quick-links {
+    padding: 48px 0;
+    border: 1px solid var(--r-border);
+  }
+
+  .hx-pg-error-page .apex-page .apex-main .node__content.node__content > .paragraphs-bundles.hx-sc-links-link-quick-links .pb-content__full {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-flip-boxes .pb-3d-flip-box__front .pb-content__title.pb-content__title {
+  letter-spacing: normal;
+  text-transform: none;
+  font-family: var(--apex-font-body);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Forms: short fields two to a row; a form that is alone in its band keeps the page's side room. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-form-panel, .hx-sc-form-webform) form.webform-submission-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-form-panel, .hx-sc-form-webform) form.webform-submission-form > * {
+    grid-column: 1 / -1;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-form-panel, .hx-sc-form-webform) form.webform-submission-form > :is(.webform-type-textfield:has(+ .webform-type-email), .webform-type-email, .webform-type-textarea:has(+ .webform-type-textarea), .webform-type-textarea + .webform-type-textarea) {
+    grid-column: auto;
+  }
+}
+
+.apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+  margin-inline: 48px;
+}
+
+@media (max-width: 47.99rem) {
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    margin-inline: 16px;
+  }
+}
+
+/* Openings that close with one link on its own line: the link is a button. */
+.apex-page .apex-main .hx-sc-features-two-columns-picture-text:has(h1) .field--name-pb-content-body > p:last-child > a:only-child {
+  display: inline-block;
+  padding: 8px 24px;
+  text-decoration: none;
+}
+
+/* Phones and tablets: the same sections keep the page's side room, once. */
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple > .pb-ui-inner > .pb-content__full,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes > .pb-ui-inner > .pb-content__full,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq > .pb-ui-inner > .pb-content__full,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup > .pb-ui-inner > .pb-content__full,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo.hx-sc-features-two-columns-faq-photo > .pb-ui-inner > .pb-content__full,
+  .apex-page .apex-main :is(.node__content, article) > .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top > .pb-ui-inner > .pb-content__full {
+    padding-inline: max(16px, 3.4vw);
+  }
+}
+
+/* Dates strip: each date stays on one line; on a phone the strip scrolls sideways. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvja-agenda .vvja-dock-track > .vvja-chip {
+  flex: none;
+  min-block-size: 44px;
+  padding-inline: 14px;
+  white-space: nowrap;
+}
+
+/* Sponsors, round 27: the opening keeps the page gutter, tiers put their words above the logos. */
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+  padding: 48px clamp(1.25rem, 4vw, 48px);
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline > .hero-bundle-inner {
+  padding: 0;
+  background-position:
+    0 0,
+    0 100%;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper > * :is(.pb-content__title, .field__item, p) {
+  inline-size: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards {
+  padding-block-end: 64px;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * {
+  align-self: stretch;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-one-column > :first-child {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 62rem) {
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > [class*="tiers-diamond"] .pb-content__full > .pb-one-column {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > [class*="tiers-i4"] .pb-content__full > .pb-one-column {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > [class*="tiers-i5"] .pb-content__full > .pb-one-column {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner {
+  border-radius: 10px;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+/* Log in, round 32: the words in a full panel at the left, the form at the right, the other account page under it. */
+.path-user-login.path-user-login {
+  --apex-auth-max-width: none;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner {
+  box-shadow: none;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner.apex-main__slot-inner {
+  padding-inline: 0;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 22px 0;
+  padding: 0;
+  border: 1px solid;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content .paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro::before,
+body.page-view-apex-search .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro::before {
+  content: none;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content .hx-sc-intro-simple-intro + .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles {
+  margin-block-start: 32px;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .user-login-form > .form-item {
+  margin-block: 0 16px;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-local-tasks-block {
+  grid-column: auto;
+  order: 5;
+  margin: 0;
+  padding: 0 clamp(1.5rem, 3.6vw, 52px) clamp(1.5rem, 3.6vw, 52px);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-system-main-block {
+  display: grid;
+  align-content: end;
+  margin: 0;
+  padding: clamp(1.5rem, 3.6vw, 52px) clamp(1.5rem, 3.6vw, 52px) 16px;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) {
+  display: grid;
+  align-content: center;
+  margin: 0;
+  padding: clamp(1.5rem, 3.6vw, 52px);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles,
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) .paragraphs-bundles.paragraphs-bundles > .pb-ui-inner {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .user-login-form .form-actions {
+  padding: 0;
+  border: 0;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .user-login-form .form-actions input.form-submit {
+  padding: 10px 26px;
+  border: 0;
+  border-radius: 3px;
+  font-weight: 700;
+  min-block-size: 48px;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary {
+  flex-flow: row wrap;
+  gap: 8px 24px;
+  margin: 0;
+  border: 0;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+  align-items: center;
+  inline-size: auto;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > svg {
+  position: static;
+  order: -1;
+  inline-size: 18px;
+  block-size: 18px;
+  margin: 0;
+  translate: none;
+  transform: none;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > a {
+  padding: 4px 0;
+  text-decoration: underline;
+  border: 0;
+  border-radius: 0;
+  text-underline-offset: 0.2em;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local.is-active > a {
+  text-decoration: none;
+  font-weight: 700;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > a::before {
+  content: none;
+}
+
+@media (min-width: 62rem) {
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
+    grid-template-rows: 1fr auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-block-size: 25rem;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-system-main-block {
+    grid-area: 1 / 2;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-local-tasks-block {
+    grid-area: 2 / 2;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) {
+    grid-column: 1;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block):only-of-type,
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content:not(:has(> section:nth-of-type(4))) > section:not(.block-local-tasks-block, .block-system-main-block) {
+    grid-row: 1 / span 2;
+  }
+}
+
+/* Search results: plain rows, every title at the left, every summary at the right, a card's picture at the end. */
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-search-result__excerpt,
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .node__content {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result.apex-search-result {
+  border-inline: 0;
+  border-radius: 0;
+  background: none;
+}
+
+@media (min-width: 48rem) {
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct.apex-ct {
+    border: 0;
+    background: none;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct.apex-ct:has(> .apex-ct__media) {
+    grid-template-columns: minmax(0, 1fr) 4rem;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__media.apex-ct__media {
+    grid-area: 1 / 2;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body {
+    display: grid;
+    grid-area: 1 / 1;
+    grid-template-columns: calc(40% + 2.25rem) minmax(0, 1fr);
+    align-content: start;
+    padding: 0;
+    gap: 0 1.5rem;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct:not(:has(> .apex-ct__media)) .apex-ct__body.apex-ct__body {
+    grid-template-columns: calc(40% - 0.6rem) minmax(0, 1fr);
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body > * {
+    grid-column: 1;
+    margin: 0;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body > .apex-ct__summary {
+    grid-row: 1 / span 5;
+    grid-column: 2;
+  }
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* End of log in. */
+
+/* Last details, round 37. */
+/* Session: the picture beside the board is a wide one, and both start together. */
+body .apex-page .apex-main .hx-pg-article-session .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image :is(.pb-image__wrapper, .pb-svg) {
+  overflow: hidden;
+  inline-size: 100%;
+  aspect-ratio: 2 / 1;
+}
+
+body .apex-page .apex-main .hx-pg-article-session .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image :is(svg, img) {
+  inline-size: 100%;
+  block-size: auto;
+  margin-block-start: -12%;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-article-session .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board.hx-sc-rows-vvjf-board {
+    padding-block-start: 72px;
+  }
+}
+
+/* Contact: the form has its frame, with name and email side by side. */
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px 24px;
+  padding: clamp(16px, 2vw, 32px);
+  border: 1px solid var(--r-border);
+}
+
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form > .form-item {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form > :not(.form-item-your-name, .form-item-email) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Long text starts with a plain first letter and line, as drawn. */
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p::first-letter {
+  /* stylelint-disable-next-line property-disallowed-list -- undoes a float set by Paragraphs Bundles */
+  float: none;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+}
+
+body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p::first-line {
+  letter-spacing: normal;
+  text-transform: none;
+  font: inherit;
+  font-variant-caps: normal;
+}
+
+/* Speakers: a link inside a sentence stays a link. */
+body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .field--name-pb-content-body.field--name-pb-content-body.field--name-pb-content-body > p:nth-last-child(5) > a:only-child {
+  display: inline;
+  padding: 0;
+  text-decoration: underline;
+}
+
+/* About: the four figures stand in the middle on phones. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures :is(.pb-ui-inner, .pb-content__title, .pb-content__title *, p) {
+    text-align: center;
+  }
+}

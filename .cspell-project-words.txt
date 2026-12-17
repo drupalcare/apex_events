@@ -11,8 +11,22 @@
 # so a British spelling is a word to correct, not one to allow. WHAT DOES NOT: a
 # misspelling. A dictionary that hides a real typo is worse than no dictionary at
 # all. Four were found and FIXED IN THE SOURCE while this file was built.
+daytable
+dockrail
+flipbox
+hatchout
+herotext
+keyline
+lede
 loginoverlay
 mainnavigation
+nightstory
+pagehead
 searchoverlay
 socialicons
 useraccountmenu
+vvjf
+vvjt
+webform
+offcanvas
+robotstxt

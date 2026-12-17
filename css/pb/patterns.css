@@ -1,0 +1,302 @@
+/* cspell:ignore vvja vvjb vvjf vvjh vvjl vvjp vvjr vvjs vvjt */
+/**
+ * @file
+ * APEX Events: how the approved mockups set the Paragraphs Bundles and VVJ patterns.
+ *
+ * Ported from the mockup pages' own style rules on 2026-12-15 (round 21): the mockup wrapper classes are left out, the
+ * mockup variables are written as values, fonts stay the site's font settings. Each rule was kept only when it brought
+ * the built pages nearer to their mockups at 1440 and 390 pixels. Colors are in css/scheme. Loaded before
+ * sections.css, which holds the site's own sections and wins where both speak.
+ */
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjf-board {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-ledger {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-faq {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-faq-photo {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-essay {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple {
+    --apex-region-padding-inline: 0px;
+  }
+
+  .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top {
+    --apex-region-padding-inline: 0px;
+  }
+}
+
+.apex-page .apex-main .pb-slideshow__slide .pb-image__desc {
+  padding-top: 0.75rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles :is(.pb-sl-grid, .pb-sl-two-col, .pb-ui-inner) :is(.pb-ui-btn__title, h3.pb-content__title) {
+  font-size: max(16px, 1.1rem);
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .paragraphs-bundles.pb-sl-two-col .pb-simple__inner {
+    display: grid;
+    align-content: center;
+  }
+}
+
+.apex-page .apex-main .vvj-pattern.vvj-pattern--vvjf-board :is(.vvj-kicker, .vvj-summary) {
+  font-size: 1rem;
+}
+
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio > .pb-3d-carousel__inner.pb-3d-carousel__inner {
+  overflow: hidden;
+  max-width: 1180px;
+  height: 410px;
+  margin-inline: auto;
+  padding-inline: 0;
+  perspective-origin: 50% 50%;
+}
+
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio .pb-3d-carousel__ring {
+  translate: 0 -85px;
+}
+
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio .pb-3d-carousel__options.pb-3d-carousel__options {
+  justify-content: center;
+  inline-size: auto;
+  block-size: 60px;
+  inset: auto 0 0;
+  padding: 0;
+}
+
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio .pb-3d-carousel__options.pb-3d-carousel__options > .pb-3d-carousel__options-inner {
+  flex-direction: row;
+  justify-content: center;
+  width: auto;
+  gap: 1rem;
+}
+
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-home, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-sl-grid:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *, .hx-sc-features-grid-layout, .hx-sc-features-grid-layout *) h3.pb-content__title {
+  margin: 0;
+  padding: 1rem 1.5rem 0.25rem;
+  text-align: start;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is(.hx-sc-tabs-text-top, .hx-sc-tabs-text-top *) .pb-icon.pb-icon .pb-icon__inner .pb-content__full {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 0 1rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is(.hx-sc-tabs-text-top, .hx-sc-tabs-text-top *) .pb-icon.pb-icon .pb-icon__header {
+  display: contents;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is(.hx-sc-tabs-text-top, .hx-sc-tabs-text-top *) .pb-icon.pb-icon .pb-icon__header h4.pb-content__title {
+  font-size: 1.2rem;
+}
+
+.apex-page .apex-main .pb-3d-flip-box__back:is(.hx-sc-features-grid-flip-boxes, .hx-sc-features-grid-flip-boxes *) .pb-content__full {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.apex-page .apex-main .paragraphs-bundles:is(.hx-sc-features-grid-flip-boxes, .hx-sc-features-grid-flip-boxes *) .pb-3d-flip-box__back h3.pb-content__title.pb-content__title {
+  margin: 0 0 0.5rem;
+}
+
+.apex-page .apex-main .pb-3d-flip-box__back:is(.hx-sc-features-grid-flip-boxes, .hx-sc-features-grid-flip-boxes *) p {
+  font-size: 1.2rem;
+  margin-inline: auto;
+}
+
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-guide-faq, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-pattern--simple-action-band :is(.field--name-pb-content-link, .field--name-pb-content-link-secondary) a {
+  border-radius: 3px;
+}
+
+body:is(.hx-pg-contact-apply, .hx-pg-contact-call, .hx-pg-contact-us, .hx-pg-error-page, .hx-pg-listing-speakers, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger :is(.pb-slideshow__slide-inner > .pb-slideshow__title, .pb-slideshow__nav, .pb-slideshow__nav-btn)::before,
+body:is(.hx-pg-contact-apply, .hx-pg-contact-call, .hx-pg-contact-us, .hx-pg-error-page, .hx-pg-listing-speakers, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger .pb-slideshow__slide-inner > .pb-slideshow__title,
+body:is(.hx-pg-contact-apply, .hx-pg-contact-call, .hx-pg-contact-us, .hx-pg-error-page, .hx-pg-listing-speakers, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger .pb-slideshow__stage > .pb-slideshow__nav.pb-slideshow__number::after {
+  font-size: 1rem;
+}
+
+body:is(.hx-pg-contact-apply, .hx-pg-contact-call, .hx-pg-contact-us, .hx-pg-error-page, .hx-pg-listing-speakers, .hx-pg-page-sitemap) .apex-main .paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger .pb-slideshow__slide-inner::before {
+  line-height: 1;
+}
+
+body.hx-pg-contact-apply .apex-main .pb-pattern--slideshow-ledger .pb-slideshow__stage {
+  max-width: none;
+}
+
+@media (max-width: 61.99875rem) {
+  body.hx-pg-contact-apply .apex-main .pb-pattern--slideshow-ledger .pb-slideshow__slide-inner.pb-slideshow__slide-inner::before {
+    margin-top: 1.25rem;
+  }
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-text:is(.hx-sc-intro-simple-intro, .hx-sc-intro-simple-intro *)::before {
+  content: none;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-link-section:is(.hx-sc-links-link-contents, .hx-sc-links-link-contents *, .hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) a {
+  font-size: 1.125rem;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .pb-link-section {
+  display: flex;
+  flex-direction: column;
+}
+
+body:is(.hx-pg-error-page, .hx-pg-page-sitemap) .apex-main .pb-sl-links--quick:is(.hx-sc-links-link-quick-links, .hx-sc-links-link-quick-links *) .field--name-pb-content-link-section-title {
+  order: 1;
+  padding-block-end: 0.75rem;
+  letter-spacing: normal;
+  text-transform: none;
+  font-size: 1.0625rem;
+}
+
+body:is(.hx-pg-article-news, .hx-pg-article-session, .hx-pg-guide-faq, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-talks, .hx-pg-page-conduct, .hx-pg-page-hotel, .hx-pg-video-recording) .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-hero__text-inner p a {
+  display: inline-flex;
+  padding: 0.5rem 1.5rem;
+  text-decoration: none;
+}
+
+@media (max-width: 47.99875rem) {
+  body:is(.hx-pg-guide-faq, .hx-pg-landing-tickets, .hx-pg-listing-talks, .hx-pg-page-conduct, .hx-pg-page-speaker, .hx-pg-video-recording) .apex-main .paragraphs-bundles.pb-sl :is(.pb-card, .pb-alert__content) .pb-content__title.pb-content__title {
+    font-size: 1.15rem;
+  }
+}
+
+body.hx-pg-home .apex-main .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__dots {
+  position: static;
+  grid-row: 1;
+  grid-column: 1/-1;
+  width: 100%;
+}
+
+body.hx-pg-home .apex-main .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide {
+  justify-content: start;
+  min-height: 0;
+  padding: 0;
+  border-radius: 8px;
+}
+
+body.hx-pg-home .apex-main .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide::after {
+  content: none;
+}
+
+body.hx-pg-home .apex-main .paragraphs-bundles.pb-carousel.pb-pattern--carousel-nightstory.pb-u-horizontal-carousel .pb-carousel__slide .pb-image__wrapper {
+  position: relative;
+  z-index: 0;
+  aspect-ratio: 16/10;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-page-hotel .apex-main .pb-sl-two-col--media-row .pb-col-right {
+    align-self: center;
+    padding-inline-start: 2rem;
+  }
+}
+
+@container pb-pattern-region (min-width: 48rem) {
+  body:is(.hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-page-hotel) .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline.pb-hero .hero-bundle-inner {
+    grid-template-columns: 1fr 1fr;
+    padding-inline-end: 0;
+    min-block-size: 0;
+  }
+}
+
+body:is(.hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-page-hotel) .apex-main .pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner > p {
+  font-size: 1.2rem;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-listing-news .apex-main .paragraphs-bundles.pb-sl-listing--changelog .pb-content__full {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  body.hx-pg-listing-news .apex-main .paragraphs-bundles.pb-sl-listing--changelog .pb-content__title {
+    position: relative;
+    inset-block-start: auto;
+  }
+}
+
+body.hx-pg-page-conduct .apex-main .paragraphs-bundles.pb-sl.pb-sl-text--intro.pb-sl-text--intro:has(p):is(.hx-sc-intro-simple-intro, .hx-sc-intro-simple-intro *) {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body:is(.hx-pg-page-conduct, .hx-pg-video-recording) .apex-main .paragraphs-bundles.pb-sl-text :is(p, .field--name-pb-content-link a) {
+  font-size: max(1rem, 1.0625rem);
+  max-inline-size: none;
+}
+
+body:is(.hx-pg-page-conduct, .hx-pg-video-recording) .apex-main .paragraphs-bundles.pb-sl-text--essay .pb-content__full > * {
+  max-inline-size: none;
+  margin-inline: 0;
+}
+
+body:is(.hx-pg-page-conduct, .hx-pg-video-recording) .apex-main .paragraphs-bundles.pb-sl-text--essay h2.pb-content__title.pb-content__title {
+  letter-spacing: 0.02em;
+}
+
+body:is(.hx-pg-landing-program, .hx-pg-listing-talks) .apex-main .pb-sl-listing--latest h2.pb-content__title.pb-content__title {
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+}
+
+body.hx-pg-landing-sponsors .apex-main .pb-icon:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) .pb-icon__inner.pb-icon__inner,
+body.hx-pg-landing-sponsors .apex-main .pb-icon:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *) :is(.pb-content__full, .pb-icon__header, h3, p) {
+  align-items: start;
+  justify-content: start;
+  text-align: start;
+}
+
+body.hx-pg-landing-tickets .apex-main .pb-grid .pb-ui-inner .apex-wg-tier {
+  position: relative;
+}
+
+body.hx-pg-landing-tickets .apex-main .pb-grid .pb-ui-inner p.apex-wg-tier__badge {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 1rem;
+  translate: 0 -50%;
+  padding: 4px 10px;
+  line-height: 1.3;
+}
+
+body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .hx-sc-hero-aperture *) .pb-hero__text-inner p a {
+  display: inline-flex;
+  padding: 0.5rem 1.5rem;
+}
