@@ -3024,3 +3024,214 @@ body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.paragraph
     text-align: center;
   }
 }
+
+/* Round 38, pages by their mockups */
+/* Call for speakers: key dates run side by side, each led by a line on top. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol {
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0.75rem 1rem 0 0;
+    border-block-start: 2px solid var(--r-border);
+    font-size: 0.9rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(1) {
+    border-block-start-style: dashed;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(2) {
+    border-block-start-color: var(--r-link);
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li > p {
+    margin: 0;
+    font-weight: 400;
+  }
+}
+
+/* Call for speakers: the form card sits close under its heading. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 1.5rem;
+  }
+}
+
+/* News list: tighter rows, and the sign-up pair sits flat, without cards. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog {
+    padding-block: 4.3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .views-row {
+    padding: 1rem 2rem 1rem 1.5rem;
+  }
+}
+
+body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup :is(.pb-simple__inner, .pb-default__inner) {
+  padding: 0;
+  border: 0;
+}
+
+/* News list: the hero picture keeps a margin on its outer side. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full {
+    margin-inline-end: 3rem;
+  }
+}
+
+/* Call for speakers on phones: key dates share one line along the start edge. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin: 0;
+    padding: 0 0 1rem 1rem;
+    border-inline-start: 2px solid var(--r-border);
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(1) {
+    border-inline-start-style: dashed;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(2) {
+    border-inline-start-color: var(--r-link);
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li > p {
+    margin: 0;
+    font-weight: 400;
+  }
+}
+
+/* Round 38b */
+/* Program: day panel sits snug around the schedule table, as in the mockup. */
+body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-tabs__panel > .pb-sl {
+  padding-block: 0;
+  margin-block-end: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper {
+  margin-block-end: 0;
+}
+
+/* Program: the opening and sessions bands close with the same space as the mockup. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-start: 4.3rem;
+    padding-block-end: 4.3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+    padding-block-end: 4.3rem;
+  }
+}
+
+/* Watch list: the two starter talks fill the row in two columns, as in the mockup. */
+@media (min-width: 48rem) {
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+  }
+}
+
+/* Watch list: wide 16:9 pictures and a tight line under each talk title. */
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row .views-field-apex-featured-image img {
+  aspect-ratio: 16 / 9;
+}
+
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary {
+  margin-block-start: 0;
+  line-height: 1.5;
+}
+
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  padding-block-end: 4.3rem;
+}
+
+/* Watch list: the library picture is cropped to a 4:3 frame, as in the mockup. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns__middle .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns__middle .pb-svg {
+    display: block;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns__middle .pb-svg svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+/* Watch list: the sign-up pair sits flat, without cards. */
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup :is(.pb-simple__inner, .pb-default__inner) {
+  padding: 0;
+  border: 0;
+}
+
+/* Round 38c, phone */
+@media (max-width: 47.9375rem) {
+  /* Session cards: rows sit close together, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    row-gap: 0;
+  }
+
+  /* Starter talks: rows sit close together, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    row-gap: 0;
+  }
+
+  /* Whole-year picture: cropped to 4:3 like the mockup. */
+  body .apex-page .apex-main .hx-pg-listing-talks .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-image__wrapper.pb-card__image {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-image__wrapper.pb-card__image .pb-svg {
+    display: block;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-image__wrapper.pb-card__image svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}

@@ -523,3 +523,33 @@ body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.paragraph
     color: var(--r-background);
   }
 }
+
+/* Round 38, pages by their mockups */
+/* Call for speakers: the heading above the form sits on the page ground, as in the mockup. */
+body .apex-page .apex-main .hx-pg-contact-call .node__content > .hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
+  --r-background: inherit;
+  --r-text: inherit;
+  --r-heading: inherit;
+  --r-link: inherit;
+  --r-link-hover: inherit;
+  --r-border: inherit;
+
+  background-color: transparent;
+  box-shadow: none;
+  clip-path: none;
+}
+
+/* Round 38b */
+/* Program: the sessions band sits on the light page ground, as in the mockup. */
+body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  --r-background: inherit;
+  --r-text: inherit;
+  --r-heading: inherit;
+  --r-link: inherit;
+  --r-link-hover: inherit;
+  --r-border: inherit;
+
+  background-color: transparent;
+  box-shadow: none;
+  clip-path: none;
+}
