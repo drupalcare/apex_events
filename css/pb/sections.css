@@ -3497,3 +3497,141 @@ body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-featur
     padding-block: 69px;
   }
 }
+
+/* Round 42, speakers listing: the day heading spans both columns of the tab panel, and the track key joins the tabs band as in the mockup. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel:not([aria-hidden="true"]) > :not(.pb-icon) {
+    grid-column: 1 / -1;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-block-end: 1rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {
+    padding-block: 0 69px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li {
+    margin: 0;
+    padding-inline-start: 0.6rem;
+    border-inline-start: 5px solid var(--r-border);
+  }
+}
+
+/* Round 42b, news entry */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-layout-col__content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--apex-space-m);
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-layout-col__content > :nth-child(n + 3) {
+    grid-column: 1 / -1;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-simple__inner {
+    align-content: start;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner .pb-content__title {
+    font-size: 1.5625rem;
+    line-height: 1.15;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner :is(p, li) {
+    margin-block: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner p + p {
+    margin-block-start: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner li {
+    margin-block-end: 0.5rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner ul {
+    margin-block-start: 0.8rem;
+  }
+
+  .apex-page .apex-main article.hx-pg-article-news.hx-pg-article-news.apex-ct-sections {
+    margin-block: calc(-1 * var(--apex-region-padding-block));
+  }
+}
+
+/* Round 42c, news entry on the phone */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block: 2.5rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 343 / 214;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left .pb-image__wrapper svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner {
+    align-content: start;
+    padding: 1.625rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner .pb-content__title {
+    font-size: 1.18rem;
+    line-height: 1.15;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner :is(p, li) {
+    margin-block: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner p + p {
+    margin-block-start: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner li {
+    margin-block-end: 0.5rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner ul {
+    margin-block-start: 0.8rem;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .pb-pattern--hero-keyline .pb-hero__text-inner p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-article-news .pb-pattern--hero-keyline .pb-hero__text-inner p.pb-hero__action {
+    margin-block-start: 1.25rem;
+  }
+}

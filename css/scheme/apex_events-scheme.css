@@ -553,3 +553,30 @@ body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-b
   box-shadow: none;
   clip-path: none;
 }
+
+/* Round 42, speakers listing: the track key sits on the tabs band's dark ground, its rules use the mockup's four track colors. */
+.apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {
+  --r-background: var(--apex-scheme-ink-dark);
+  --r-text: #fff;
+  --r-border: #7a6555;
+  --r-link-hover: #ffd9d5;
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(1) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-link-hover) 60%, var(--r-menu-background-hover));
+}
+
+.apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(2) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-button-background) 60%, var(--r-text));
+}
+
+.apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(3) {
+  border-inline-start-color: var(--r-text);
+}
+
+.apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(4) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-border) 80%, var(--r-text));
+}
