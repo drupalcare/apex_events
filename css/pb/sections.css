@@ -3792,3 +3792,29 @@ body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-featur
     padding-block: 2.5rem;
   }
 }
+
+/* Round 63, pages by their mockups */
+@media (min-width: 62rem) {
+  /* Hotel: crop the map to the mockup height, centered. */
+  body .apex-page .apex-main .hx-pg-page-hotel .hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-image__inner {
+    position: relative;
+    overflow: hidden;
+    block-size: 20.6rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-hotel .hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-image__inner svg {
+    position: absolute;
+    inset-block-start: 40%;
+    inset-inline: 0;
+    inline-size: 100%;
+    block-size: auto;
+    max-inline-size: none;
+    translate: 0 -40%;
+  }
+
+  /* Call for speakers: heading to panel 24px, room below the panel. */
+  body .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 0;
+    padding-block-end: 4.2rem;
+  }
+}
