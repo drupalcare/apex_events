@@ -583,3 +583,9 @@ body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-b
 .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(4) {
   border-inline-start-color: color-mix(in sRGB, var(--r-border) 80%, var(--r-text));
 }
+
+/* Round 68, pages by their mockups */
+.apex-page .apex-main .hx-pg-page-hotel .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
+  color: #5c6d37;
+  border-color: #5c6d37;
+}

@@ -3864,3 +3864,23 @@ body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-featur
     padding-block-end: 4.5rem;
   }
 }
+
+/* Round 68, pages by their mockups */
+.apex-page .apex-main .hx-pg-page-hotel .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
+  display: flex;
+  align-items: center;
+  inline-size: fit-content;
+  min-block-size: 3rem;
+  margin-block-start: 0.75rem;
+  padding-block: 0;
+  padding-inline: 1.5rem;
+  text-decoration: none;
+  border: 2px solid;
+  border-radius: 3px;
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-page-hotel .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
+    padding-inline: 1.2rem;
+  }
+}
