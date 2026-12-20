@@ -509,19 +509,22 @@ body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.paragraph
   background: none;
 }
 
-/* On phones the opening keeps its dark ground under the picture. */
-@media (max-width: 61.99rem) {
-  body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
-  body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
+/* The opening keeps the mockup's dark ground (#3d2410) at every width; the inner wrappers take it on phones only, so the desktop picture shows (round 61). */
+body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
+body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+  background: #3d2410;
+}
+
+@media (max-width: 47.9375rem) {
   body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-hero__text-inner),
   body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-hero__text-inner) {
-    background: var(--r-heading);
+    background: #3d2410;
   }
+}
 
-  body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead :is(h1, h1 *, p),
-  body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(h1, h1 *, p) {
-    color: var(--r-background);
-  }
+body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead :is(h1, h1 *, p),
+body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(h1, h1 *, p) {
+  color: var(--r-background);
 }
 
 /* Round 38, pages by their mockups */
