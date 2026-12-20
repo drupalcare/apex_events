@@ -3635,3 +3635,31 @@ body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-featur
     margin-block-start: 1.25rem;
   }
 }
+
+/* Round 48, pages by their mockups */
+/* Sponsors: the Diamond sponsor mark is 96px in the mockup, the other marks stay 72px. */
+@media (min-width: 62rem) {
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-content__full {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .icon-wrapper,
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-svg,
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-svg svg {
+    inline-size: 96px;
+    block-size: 96px;
+  }
+
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-icon__header {
+    block-size: 96px;
+  }
+}
+
+/* Round 53: on a phone the pricing column grows with its tier cards,
+   so a card never runs under the next one. */
+@media (max-width: 47.9375rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns .pb-col-right > .pb-layout-col__content > .paragraphs-bundles {
+    flex: 0 0 auto;
+    block-size: auto;
+  }
+}
