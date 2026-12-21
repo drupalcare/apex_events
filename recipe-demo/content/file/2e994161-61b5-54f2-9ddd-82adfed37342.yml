@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2e994161-61b5-54f2-9ddd-82adfed37342
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-hotel-oosterhaven-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-hotel-oosterhaven-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 19106
+  status:
+    -
+      value: true

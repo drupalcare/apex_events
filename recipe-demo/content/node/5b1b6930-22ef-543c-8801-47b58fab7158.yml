@@ -1,0 +1,475 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5b1b6930-22ef-543c-8801-47b58fab7158
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    112045b6-b1c9-5b79-8c02-3aae92c6ce63: file
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    31eaa9e5-6f05-51ac-a1dd-8f2628e1578e: node
+    0b70d356-9216-54af-94d2-6096d6d2f1e3: node
+    669dc571-e738-583a-a70e-6e8f6bc2ef56: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Hotel Kadepoort'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-hotel-kadepoort
+  path:
+    -
+      alias: /accommodation/hotel-kadepoort
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A hotel built over a gate, with a metro train in the arch'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 112045b6-b1c9-5b79-8c02-3aae92c6ce63
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 370e9a4a-a962-50a8-82d3-6c0820ba8739
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Beside Wilhelminaplein metro station, so you can drop your bags on the way in from Rotterdam Centraal. Het Baken is four minutes away on foot.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Ask about a room'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-hotel-kadepoort-ce8fde'
+          pb_content_title:
+            -
+              value: 'Hotel Kadepoort'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6094eb4b-b988-5768-8cd9-79908aa590e6
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a row for the detail.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'At a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 69b729f0-7b51-5f85-9ed4-026e9ef1bf85
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_events:events-hotel-walk-8cc560'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe01ddbf-fba8-55f4-beaf-52ea4cf8d43a
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_facts_accommodation_hotel_kadepoort
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-board
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 93f0bc97-4536-5ce2-8cc5-1f3569b4ed63
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f80ec28-9b82-520b-9d59-92cef515131c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-room-530019'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-hotel-kadepoort-rooms-beside-a-picture-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 26e7897e-9279-539c-9bf2-b917b49b22e4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>From Rotterdam Centraal, take metro line D or E to Wilhelminaplein. The hotel is beside the station, and Het Baken is a 4-minute walk from it.</p><p>Every room has a desk by the window. If you land late, you will not have far to carry your bags.</p><p>Say that you are coming to APEX Events when you book. The block closes on August 20, 2027.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Ask about a room'
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  pb_content_link_secondary:
+                    -
+                      title: 'All four hotels'
+                      options: {  }
+                      target_uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+                      uri: 'internal:/accommodation'
+                  pb_content_title:
+                    -
+                      value: 'The nearest bed to the metro'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-hotel-kadepoort-rooms-beside-a-picture-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 83545412-a2dd-53d4-93cc-cc5777d360ad
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7d7d44d9-dced-5854-8326-d144c038da21
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 0b70d356-9216-54af-94d2-6096d6d2f1e3
+                      uri: 'internal:/accommodation/hotel-oosterhaven'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_events:events-hotel-oosterhaven-c1f129'
+                  pb_content_title:
+                    -
+                      value: 'Hotel Oosterhaven: an old warehouse, an 8-minute walk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ec1f6a88-e427-521f-89f5-9bd9a1de2613
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 669dc571-e738-583a-a70e-6e8f6bc2ef56
+                      uri: 'internal:/accommodation/hotel-zuiderlicht'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_events:events-hotel-zuiderlicht-4fc101'
+                  pb_content_title:
+                    -
+                      value: 'Hotel Zuiderlicht: the quiet one, on a tree-lined street, a 12-minute walk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Other partner hotels'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+  apex_summary:
+    -
+      value: 'Beside Wilhelminaplein metro station, so you can drop your bags on the way in from Rotterdam Centraal. Het Baken is four minutes away on foot.'
+  field_meta_tags:
+    -
+      value: '{"description":"Hotel Kadepoort is built over a gate beside Wilhelminaplein metro station, a 4-minute walk from Het Baken, the venue of APEX Events 2027."}'

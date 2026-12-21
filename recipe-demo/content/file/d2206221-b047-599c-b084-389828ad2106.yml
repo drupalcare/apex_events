@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d2206221-b047-599c-b084-389828ad2106
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-hotel-zuiderlicht-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-hotel-zuiderlicht-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13458
+  status:
+    -
+      value: true

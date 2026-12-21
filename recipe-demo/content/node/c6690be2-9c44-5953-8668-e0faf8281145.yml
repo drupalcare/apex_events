@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c6690be2-9c44-5953-8668-e0faf8281145
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ac9d4bf1-4c66-52d0-acd9-7fedbe24b51e: node
+    4a18d92c-f1d0-561b-b501-b16b08315cb5: file
+    29cd62bd-c0f8-59d1-9ef0-e0f46ca01b24: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Cache That Lied'
+  created:
+    -
+      value: 1795978800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-cache-that-lied
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The Cache That Lied'
+      options: {  }
+      target_uuid: ac9d4bf1-4c66-52d0-acd9-7fedbe24b51e
+      uri: 'internal:/watch/last-year-recording-two'
+  fw_row_image:
+    -
+      alt: 'Oliver Brandt at a lectern beside a screen of two data stores that disagree'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 4a18d92c-f1d0-561b-b501-b16b08315cb5
+  fw_row_kicker:
+    -
+      value: 'Oliver Brandt, 31 minutes'
+  fw_row_list:
+    -
+      entity: 29cd62bd-c0f8-59d1-9ef0-e0f46ca01b24
+  fw_row_text:
+    -
+      value: '<p>Two stores, two answers and one very confident dashboard: how a team found out which number was real.</p>'
+      format: fw_basic

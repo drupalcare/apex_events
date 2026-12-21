@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a08ab366-26f8-56af-a4a4-ee8ee7f0256c
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-talk-component-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-talk-component-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 29056
+  status:
+    -
+      value: true

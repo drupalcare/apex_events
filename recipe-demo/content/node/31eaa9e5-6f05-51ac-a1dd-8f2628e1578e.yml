@@ -1,0 +1,636 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    6d28391c-087e-5cab-b480-bd8871f3117e: node
+    0b70d356-9216-54af-94d2-6096d6d2f1e3: node
+    669dc571-e738-583a-a70e-6e8f6bc2ef56: node
+    5b1b6930-22ef-543c-8801-47b58fab7158: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Hotels
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-hotels
+  path:
+    -
+      alias: /accommodation
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Four partner hotels near Het Baken in Rotterdam, 4 to 12 minutes on foot. The block for attendees is open until August 20, 2027."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2418e8e9-4670-5c64-ba07-bdcaf4b719e7
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Four partner hotels, all within a 12-minute walk of Het Baken. The hotel block for attendees is open until Friday, August 20, 2027.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#hotels'
+              title: 'See the four hotels'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-hotel-night-c5ddfd'
+          pb_content_title:
+            -
+              value: 'Where to sleep'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a82993b-4f32-58c7-9655-b127056c9f92
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="hotels">Four partner hotels</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8410ee99-fa23-51fd-bdf5-85fdb8dba9d3
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 517895c0-dad5-54f4-a61f-b2a8fc3c6c23
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/accommodation/hotel-waterkant">Hotel Waterkant</a></h3><p><b>5-minute walk</b></p><p>On the quay, facing the river. From the front rooms you can see the boats go by and the roof of Het Baken.</p>'
+                      format: fw_full
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 6d28391c-087e-5cab-b480-bd8871f3117e
+                      uri: 'internal:/accommodation/hotel-waterkant'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-waterkant-c4d942'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-hotels-cards-hotels-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a1ac617-d274-50d3-af07-bf4269b8e30b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/accommodation/hotel-oosterhaven">Hotel Oosterhaven</a></h3><p><b>8-minute walk</b></p><p>A harbor warehouse turned into a small hotel, with arched doors, thick walls and a courtyard out of the wind.</p>'
+                      format: fw_full
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 0b70d356-9216-54af-94d2-6096d6d2f1e3
+                      uri: 'internal:/accommodation/hotel-oosterhaven'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-oosterhaven-c1f129'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-hotels-cards-hotels-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6a2c2f13-40d3-56cb-b057-14dc57747e0c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/accommodation/hotel-zuiderlicht">Hotel Zuiderlicht</a></h3><p><b>12-minute walk</b></p><p>The quiet one, on a street with trees. It has bicycles at the door and rooms for two, three or four people.</p>'
+                      format: fw_full
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 669dc571-e738-583a-a70e-6e8f6bc2ef56
+                      uri: 'internal:/accommodation/hotel-zuiderlicht'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-zuiderlicht-4fc101'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-hotels-cards-hotels-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 91813cd8-485a-5625-9448-d1c68b1c4997
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/accommodation/hotel-kadepoort">Hotel Kadepoort</a></h3><p><b>4-minute walk</b></p><p>Beside Wilhelminaplein metro station, so you can drop your bags on the way in from Rotterdam Centraal.</p>'
+                      format: fw_full
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5b1b6930-22ef-543c-8801-47b58fab7158
+                      uri: 'internal:/accommodation/hotel-kadepoort'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-kadepoort-ce8fde'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-hotels-cards-hotels-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 933a97ba-0704-54ff-925a-30e4b2ab00e4
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 87e838e5-0e0e-51dc-821e-9fc21d105678
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1db9ca81-e856-5d48-908a-febb22e479bb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Open until August 20, 2027</b></p><p>The block for attendees runs at all four hotels and closes on that Friday. Ask for the APEX Events block when you book.</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'The hotel block'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-hotels-tabs-block-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2af85026-97f0-57a9-8d6b-c0d9b1d406a3
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-venue-hotel-abd55c'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-hotels-tabs-block-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'The hotel block'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3933d964-bc1d-5f2f-ac3e-a601e880ada7
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b52f8a4f-55cb-5969-be7a-4e586c8c3517
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>4 to 12 minutes</b></p><ul><li>Hotel Kadepoort, 4 minutes</li><li>Hotel Waterkant, 5 minutes</li><li>Hotel Oosterhaven, 8 minutes</li><li>Hotel Zuiderlicht, 12 minutes</li></ul>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'On foot'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-hotels-tabs-block-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 558f62fe-ee13-50bd-8a4c-f6e04392de37
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-hotel-walk-8cc560'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-hotels-tabs-block-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'On foot'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 887c979b-2187-5060-bb8d-da0b235cda9e
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 29d0eb8f-61cf-515a-b294-65d3ef9440c4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>7 minutes by metro</b></p><p>At Rotterdam Centraal take metro line D or E to Wilhelminaplein. All four hotels and Het Baken are on that side of the river. <a href="/venue-and-travel">See every route</a>.</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'From the station'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-hotels-tabs-block-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0170efad-ab10-5fc8-b2cb-8a5b5fea28a3
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-route-metro-400cb3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-hotels-tabs-block-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'From the station'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'How it works'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

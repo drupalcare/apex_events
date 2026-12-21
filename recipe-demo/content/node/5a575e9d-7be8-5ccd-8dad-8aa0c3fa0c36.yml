@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5a575e9d-7be8-5ccd-8dad-8aa0c3fa0c36
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How long is lunch?'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-long-is-lunch
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Ninety minutes, in the Expo Hall. The speakers keep an open table there every afternoon.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How long is lunch?'

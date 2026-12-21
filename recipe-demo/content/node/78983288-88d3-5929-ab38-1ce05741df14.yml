@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 78983288-88d3-5929-ab38-1ce05741df14
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    829de797-23c2-5ff1-adcd-5b7d1c91bbf7: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'On foot'
+  created:
+    -
+      value: 1795892400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-on-foot-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 829de797-23c2-5ff1-adcd-5b7d1c91bbf7
+  fw_row_text:
+    -
+      value: '<p>12 minutes</p><p>Along the tree-lined street, then on toward Het Baken. It is the longest walk of the four hotels.</p>'
+      format: fw_basic

@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 524ec3ee-680f-5f5a-8280-f9c6fa7ad32f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    119168cd-2864-5a3e-bbed-dade65838a40: node
+    47c9768d-97a8-57cc-b227-5d56133f6a4d: file
+    546d4538-2e03-5805-bffc-a398b2ad460c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Estimates Are a Conversation'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-estimates-are-a-conversation-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Estimates Are a Conversation'
+      options: {  }
+      target_uuid: 119168cd-2864-5a3e-bbed-dade65838a40
+      uri: 'internal:/program/estimates-are-a-conversation'
+  fw_row_image:
+    -
+      alt: 'Two colleagues talking, one with a chart and one with a list'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 47c9768d-97a8-57cc-b227-5d56133f6a4d
+  fw_row_kicker:
+    -
+      value: 'Nora Lindqvist, 11:00 am, Kop Room'
+  fw_row_label:
+    -
+      value: 'A number on its own starts an argument. Here is how to agree on what it stands for.'
+  fw_row_list:
+    -
+      entity: 546d4538-2e03-5805-bffc-a398b2ad460c

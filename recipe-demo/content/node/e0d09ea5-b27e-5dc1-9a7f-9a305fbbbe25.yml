@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e0d09ea5-b27e-5dc1-9a7f-9a305fbbbe25
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    adbb33c2-2cab-57e6-a2ca-181de164138d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Track
+  created:
+    -
+      value: 1795953600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-track-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: adbb33c2-2cab-57e6-a2ca-181de164138d
+  fw_row_text:
+    -
+      value: '<p>Interface and Accessibility</p><p>Design systems, component APIs and forms, with access built in from the start.</p>'
+      format: fw_basic

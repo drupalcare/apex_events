@@ -1,0 +1,575 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3b474ab4-2ded-5f62-9ce8-29b0c9457f18
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    9afd342b-02b9-5d8d-b529-ffbbc499a5aa: file
+    f8d85c12-f918-577b-88db-3b38f2f1f107: node
+    7346cf71-94df-52d2-98fa-6e6b67fc19bd: node
+    9a0d4bc9-65f7-52a7-ac1f-76b23d347615: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Rolling Back at 3am'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-rolling-back-at-3am
+  path:
+    -
+      alias: /program/rolling-back-at-3am
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_start:
+    -
+      value: '2027-09-22T16:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: conference
+  apex_featured_image:
+    -
+      alt: 'A laptop at night showing a clock hand turning back'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 9afd342b-02b9-5d8d-b529-ffbbc499a5aa
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e099bcdb-627d-5dbd-ad7e-1fa9296e635a
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>How to undo a bad release at the worst hour of the night, and how to need it less often. Fatima Benali gives the talk on Wednesday morning.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Register
+              options: {  }
+              target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+              uri: 'internal:/tickets-register'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-talk-rollback-37b8ae'
+          pb_content_title:
+            -
+              value: 'Rolling Back at 3am'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fac346fd-7dfb-53cf-ac60-602c4eaf68ed
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a row for the detail.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'At a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d5e78541-7361-55ec-9d1e-0f5d6c8b8404
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_events:events-keynote-hall-1c26da'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 57c673fe-147e-53e9-8a57-9c619b83a95a
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_facts_day_time_room_and_track
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-board
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 55804780-256e-524b-8f45-e68d2aba91bf
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 492dfea3-f61a-5229-8cf4-539a96502bd8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-speaker-benali-469ec6'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-rolling-back-at-3am-abstract-beside-the-speaker-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6ed4238c-1088-590d-a344-5048936be3ec
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Staff site reliability engineer at a freight company in Casablanca. She has spent nine years on call.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'More about the speaker'
+                      options: {  }
+                      target_uuid: 7346cf71-94df-52d2-98fa-6e6b67fc19bd
+                      uri: 'internal:/speakers/fatima-benali'
+                  pb_content_title:
+                    -
+                      value: 'Fatima Benali'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-rolling-back-at-3am-abstract-beside-the-speaker-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a381c0fc-0e2e-5042-905a-daf15ab788ee
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Most teams practice shipping a release. Few practice taking one back. Fatima Benali starts from the worst moment, a failed release at 3 am with one person awake, and works backward to what that person needed in hand.</p><p>She shows how her team writes the way back before the way forward, and how they test it in daylight. She also shows what they stopped doing because it made rollbacks harder than the release.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What the talk covers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-rolling-back-at-3am-abstract-beside-the-speaker-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8a6effec-6675-575d-a3a2-45ff9d1c0ab2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Anyone who ships software or is called when it breaks. You need not run servers yourself.</p><p>On-call engineers will recognize the night. Managers will see what a team needs in place before it can promise to undo a change.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who it is for'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-rolling-back-at-3am-abstract-beside-the-speaker-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 424cb391-396b-5976-b599-4f84719085a4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>A short checklist for a release you can undo</li><li>Three questions to ask before any change that cannot be paused</li><li>One way to practice a rollback without breaking anything</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What you take home'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-rolling-back-at-3am-abstract-beside-the-speaker-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6fb0259a-b317-5da4-9d47-886718479c4d
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'More on Wednesday'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_rows_more_on_the_same_day
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b495c6c-fc64-5b44-ba88-06bb55d6599f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/program">See the full program</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d5835afd-4968-56bf-8e10-17d981f98237
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Early bird tickets cost 340 euros until March 5, 2027, excluding VAT.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Register
+              options: {  }
+              target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+              uri: 'internal:/tickets-register'
+          pb_content_link_secondary:
+            -
+              title: 'Meet the speakers'
+              options: {  }
+              target_uuid: 9a0d4bc9-65f7-52a7-ac1f-76b23d347615
+              uri: 'internal:/speakers'
+          pb_content_title:
+            -
+              value: 'Hear it in the room'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'How to undo a bad release at the worst hour of the night, and how to need it less often. Fatima Benali gives the talk on Wednesday morning.'
+  field_meta_tags:
+    -
+      value: '{"description":"Fatima Benali on how to undo a bad release at the worst hour of the night, and how to need it less often. Wednesday, September 22, 2027, 11:00 am."}'

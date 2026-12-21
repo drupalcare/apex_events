@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ce462520-00ac-530e-8af5-4807f3d23a50
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    11f8d6b6-5155-54fa-a327-40ad4bd08e3a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Every one'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-every-one
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Track
+  fw_row_list:
+    -
+      entity: 11f8d6b6-5155-54fa-a327-40ad4bd08e3a
+  fw_row_text:
+    -
+      value: '<p><b>The keynotes stand alone.</b> Nothing else runs at the same time.</p>'
+      format: fw_full

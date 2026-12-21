@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:c706111e-6fa4-5fc1-9175-05028279f2c5'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_events
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-band
+id: apex_events_top_first_1
+theme: apex_events
+region: top_first
+weight: 0
+provider: null
+plugin: 'block_content:c706111e-6fa4-5fc1-9175-05028279f2c5'
+settings:
+  id: 'block_content:c706111e-6fa4-5fc1-9175-05028279f2c5'
+  label: 'Top first text'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

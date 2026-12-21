@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a895330c-dc9f-5301-a606-96d3a4d60bbb
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-news-sessions-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-news-sessions-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13440
+  status:
+    -
+      value: true

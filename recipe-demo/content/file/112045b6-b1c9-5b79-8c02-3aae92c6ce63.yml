@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 112045b6-b1c9-5b79-8c02-3aae92c6ce63
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-hotel-kadepoort-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-hotel-kadepoort-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23074
+  status:
+    -
+      value: true

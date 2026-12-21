@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3cf572b5-e2d5-5d28-8793-2ed2c0a77abd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    b48430e6-103b-54e3-854d-033107d00586: node
+    c2c7ada2-0fcf-5b90-8fd7-a796b0c82afc: file
+    24963ad2-502f-55f1-9dc9-eceb5fb2bd0f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Your Warehouse Is a Queue'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-your-warehouse-is-a-queue
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Your Warehouse Is a Queue'
+      options: {  }
+      target_uuid: b48430e6-103b-54e3-854d-033107d00586
+      uri: 'internal:/program/your-warehouse-is-a-queue'
+  fw_row_image:
+    -
+      alt: 'Boxes waiting in line on a belt outside a warehouse'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: c2c7ada2-0fcf-5b90-8fd7-a796b0c82afc
+  fw_row_kicker:
+    -
+      value: 'Petr Novak, Wednesday 11:00 am'
+  fw_row_list:
+    -
+      entity: 24963ad2-502f-55f1-9dc9-eceb5fb2bd0f
+  fw_row_text:
+    -
+      value: '<p>Treat the data warehouse as a line of waiting work, and its late reports start to make sense.</p>'
+      format: fw_basic

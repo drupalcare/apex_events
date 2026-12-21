@@ -1,0 +1,1559 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e54b0dff-4eff-50eb-a9ea-cd6099db674f
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    e6ee7f32-830e-5846-a705-87060042a444: node
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Sponsors
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-sponsors
+  path:
+    -
+      alias: /sponsors
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Meet the thirteen sponsors and four community partners of APEX Events 2027, in the Expo Hall at Het Baken in Rotterdam."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4b041b61-3578-5ba5-96aa-e2e9456676a2
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Thirteen companies and four local groups stand behind APEX Events 2027. Meet them in the Expo Hall at Het Baken, all three days.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Sponsor or exhibit'
+              options: {  }
+              target_uuid: e6ee7f32-830e-5846-a705-87060042a444
+              uri: 'internal:/become-a-sponsor'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-sponsors-hall-4393f9'
+          pb_content_title:
+            -
+              value: Sponsors
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7f0f9fdb-8c76-57b3-a0f9-5ec12b66e37a
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ad6952e4-2a41-58f5-b53f-61bd05f003f0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>people who build and run software</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '1,200'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-stats-sponsors-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: acac24d2-0f0f-532b-ac2a-cd0dff91bfe6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>countries they come from</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '31'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-stats-sponsors-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cffc3bee-e18b-5219-be04-b35c8d35468e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>sessions to fill their days</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '60'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-stats-sponsors-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 92d5f6f8-2bfa-58db-ac96-0f1c2c9ea5dd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>days under one roof</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: '3'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-stats-sponsors-i4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c85a1cf1-e205-5d4a-a103-1b2a15731db0
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ebac508f-eb6c-51b7-ac98-14478896f38e
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d51f7ae4-1f1f-59af-bd1c-ed54957e144b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Diamond</h3><p>Velmarrow Cloud is the lead sponsor of APEX Events 2027.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-diamond-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1d85d9d3-2b73-5859-84f8-81f7624786f5
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Velmarrow Cloud</b><br>Cloud hosting from Lagos, at the stand by the main doors all three days</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-velmarrow-cloud'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-diamond-i2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-logos-tiers-diamond
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e39908fb-a32f-5078-a8fc-8985ca72e71b
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6a8d4894-f833-5969-ad35-ae87b172da16
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Platinum</h3><p>You will meet both of them in the Expo Hall on all three days.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f3c18b43-21b1-5cf8-b373-8824beda5eb7
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Norrvind Systems</b><br>Load testing and monitoring from Hamburg</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-norrvind-systems'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6860cdae-f17c-5a44-bb19-92112649f60d
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Quillhaven AI</b><br>Machine learning tools from Vancouver</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-quillhaven-ai'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i2-i3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-logos-tiers-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b72d978a-7df0-5566-9219-17c9d5015f1e
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c3514fcd-3bfe-5c98-912e-3ecf3e937643
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Gold</h3><p>From research to payments, these four work on very different problems.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 284583db-d6ac-5a85-a9bd-3c21ff1578fa
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Kestrawick Data</b><br>Data pipelines</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-kestrawick-data'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 81338b7f-9eba-57db-ae4d-9f1a8ecfcda4
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Brackwater Security</b><br>Software supply chain checks, Warsaw</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-brackwater-security'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 53994b4a-c0ed-5baa-9716-ac95dd39a425
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Ordivane Labs</b><br>Research on plain language, Beirut</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-ordivane-labs'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i3-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3094e9e7-1d28-5fd8-916a-ba42993d34e8
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Paywenlow</b><br>Online payments, Stockholm</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-paywenlow'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i3-i5
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-logos-tiers-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3d0b6692-2d7d-5c4f-86aa-2ca4b8e6982a
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b498d584-05f9-5ece-bd25-4d247011ad4f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Silver</h3><p>Small companies with a lot to show. Find them around the edge of the Expo Hall.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d582ecbf-1f5e-5d72-a9ec-b1b2a53b8e55
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Tallowmere</b><br>Night-time alerting</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-tallowmere'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4eda07c8-cf8f-5020-950d-ec77833b81a9
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Marrowfen Analytics</b><br>Reports and charts</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-marrowfen-analytics'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 20f6cc6c-3c3d-5ec1-84db-760839a62aa7
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Dunevrick</b><br>Maps and places</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-dunevrick'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8f7ed9e6-fe65-5deb-81e0-5250625fd8e5
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Kadevolt</b><br>Power for data centers</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-kadevolt'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i5
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 113d108a-9c44-5250-ab1d-90168d3cb4f7
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Formelune</b><br>Web forms</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-formelune'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i6
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1428fbb8-085c-5b97-bbd0-33b02137919b
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Fernquoit</b><br>Greener hosting</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-fernquoit'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i4-i7
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-logos-tiers-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5226a54b-5397-5e70-8e05-9796fdc2be89
+                  bundle: one_column_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_one_column:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6ed51967-15a8-5ea4-b23a-f4e5c45379aa
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Community</h3><p>These Rotterdam groups run meetups all year and help us run three days in September.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i5-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c85d2726-813f-5035-9c48-a12ee0fec560
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Kranenkade Coders</b><br>A weekly code evening</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-kranenkade-coders'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i5-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 24814ec3-97f2-5532-b952-5bd9e6a259f4
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Rivierkant Python Club</b><br>Python for everyone</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-rivierkant-python-club'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i5-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3079dabb-6877-5ea3-a839-a60bab9305a1
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Zuidoever Devs</b><br>Developers south of the river</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-zuidoever-devs'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i5-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 53f357b1-d9a8-5159-a6fb-98b8ebb4dfee
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Open Kade</b><br>Open source projects</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-mark-open-kade'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-sponsors-logos-tiers-i5-i5
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-sponsors-logos-tiers-i5
+          pb_content_title:
+            -
+              value: 'Our sponsors'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 47fe7cb7-525b-52cd-9267-b923df4a9cd5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Stand in the Expo Hall and meet 1,200 people who build software.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Sponsor or exhibit'
+              options: {  }
+              target_uuid: e6ee7f32-830e-5846-a705-87060042a444
+              uri: 'internal:/become-a-sponsor'
+          pb_content_link_secondary:
+            -
+              title: 'See the program'
+              options: {  }
+              target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+              uri: 'internal:/program'
+          pb_content_title:
+            -
+              value: 'Your name here'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

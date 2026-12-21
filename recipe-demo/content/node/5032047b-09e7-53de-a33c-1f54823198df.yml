@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5032047b-09e7-53de-a33c-1f54823198df
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2440755b-7858-57a3-a6eb-68da92b6acf3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'On foot'
+  created:
+    -
+      value: 1795881600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-on-foot-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2440755b-7858-57a3-a6eb-68da92b6acf3
+  fw_row_text:
+    -
+      value: '<p>4 minutes</p><p>Leave the station and follow the signs to Het Baken. It is the shortest walk of the four hotels.</p>'
+      format: fw_basic

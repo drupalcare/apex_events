@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 61ec4235-8a06-55f4-a978-a06e66dcadee
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    adbb33c2-2cab-57e6-a2ca-181de164138d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Room
+  created:
+    -
+      value: 1795957200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-room-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: adbb33c2-2cab-57e6-a2ca-181de164138d
+  fw_row_text:
+    -
+      value: '<p>Delta Room</p><p>The Delta Room is one of the four halls in the same building as Maas Hall. Every room is on the step-free route from the metro platform. Doors open at 8:00 am.</p>'
+      format: fw_basic

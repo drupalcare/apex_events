@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: adbb33c2-2cab-57e6-a2ca-181de164138d
+  bundle: fw_lists
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'List: facts day time room and track 3'
+  weight:
+    -
+      value: 11
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 1415fc3a-1d24-5df2-b0de-0150e5083011
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-talk-access-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-talk-access-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27802
+  status:
+    -
+      value: true

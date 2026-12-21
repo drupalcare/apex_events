@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 80f12580-dbb5-447a-b0b4-849dda642a9e
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_news/confirmation
+  alias:
+    -
+      value: /form/fw-news/confirmation
+  status:
+    -
+      value: true

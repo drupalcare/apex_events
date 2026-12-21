@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0afb564d-b27d-5d1a-8798-62a341d8e192
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    03f4439d-1879-50f4-a017-3675911a2b75: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Standard tickets end'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-standard-tickets-end
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Sep 3'
+  fw_row_kicker:
+    -
+      value: Tickets
+  fw_row_list:
+    -
+      entity: 03f4439d-1879-50f4-a017-3675911a2b75
+  fw_row_text:
+    -
+      value: '<p>The 480 euro ticket is on sale until the end of the day. From September 4 a late ticket costs 590 euros.</p>'
+      format: fw_basic

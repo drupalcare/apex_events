@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 546edac9-007d-501d-bae6-c8e9c0308a4a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2440755b-7858-57a3-a6eb-68da92b6acf3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Size
+  created:
+    -
+      value: 1795878000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-size-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 2440755b-7858-57a3-a6eb-68da92b6acf3
+  fw_row_text:
+    -
+      value: '<p>71 rooms</p><p>The rooms over the gate look down on the trains. Those at the back are quieter.</p>'
+      format: fw_basic

@@ -1,0 +1,705 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 39165c99-7ce2-5548-b123-8bb45fcfac1c
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    a9a14c54-6718-5591-84db-6740403d6f6b: file
+    ac9d4bf1-4c66-52d0-acd9-7fedbe24b51e: node
+    87a9be81-2b5f-52af-b6a4-bfa80b4c3956: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Deploy That Took Four Days'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-video-recording
+  path:
+    -
+      alias: /watch/the-deploy-that-took-four-days
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Fatima Benali at a lectern beside a screen of four failed releases'
+      title: ''
+      width: 1600
+      height: 900
+      entity: a9a14c54-6718-5591-84db-6740403d6f6b
+  apex_resource_type:
+    -
+      value: video
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f86de0b3-2de2-50a3-bd7e-f7a863420080
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72df6815-e404-51ac-817e-1fdd43ccede1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-watch-deploy-5cd841'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-video-recording-pagehead-talk-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5107dc19-d22b-5a21-a3fb-ffe995702c4e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Fatima Benali, 38 minutes. Given at APEX Events 2026.</p><p><a href="#transcript">Read the transcript</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Deploy That Took Four Days'
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-video-recording-pagehead-talk-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 37ffd30a-fd13-54d3-93a3-1774f675956f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p id="transcript">Good morning. This is a talk about a deploy. It was planned for ten minutes on a Monday, and it ended on Thursday at a quarter past four.</p><p>We had done it two hundred times. That is the first thing I want you to hold on to. Nobody was careless. Nobody was new.</p><p>The change was one column in one table. The migration copied every row, and the copy was slower than the writes coming in behind it. So it never caught up.</p><p>By noon we had two choices, stop it or wait, and we did not know what stopping it would do. So we waited. That was the mistake, and it took us three more days to admit it.</p><p>On Thursday we did the thing we could have done on Monday. We stopped, we put the old version back, and we wrote the copy again so that it could be paused.</p>'
+              format: fw_full
+          pb_content_title:
+            -
+              value: Transcript
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 72805595-e18e-5028-8772-c01376b45963
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4988121d-03f6-5ef5-b1db-e81063223376
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f9d3a351-0595-5590-bd21-8e334816ecbf
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A release planned for ten minutes ran from Monday morning to Thursday afternoon. Fatima Benali goes through it hour by hour: what the team saw, what they believed, and why waiting felt safer than stopping.</p><p>You will leave with one rule for long migrations: if you cannot pause it, do not start it.</p><p>In 2027 she is back with Rolling Back at 3am, on Wednesday, September 22. <a href="/program">See the program</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What went wrong, in order'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e6ea5400-b8a0-5970-8e8b-d90adc5ced6e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-talk-rollback-37b8ae'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Summary
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5f6a131a-b214-5ce3-bc3a-35679cc00306
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6c6db430-900b-5954-8c69-a0c136924225
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Where each part starts</h3>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2f99649a-c5fb-5829-a096-b17e95bd59db
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<table><tbody><tr><th scope="row">0:00</th><td>The plan: one column, ten minutes</td></tr><tr><th scope="row">6:30</th><td>Monday: a copy that never catches up</td></tr><tr><th scope="row">14:10</th><td>Tuesday and Wednesday: reasons to wait</td></tr><tr><th scope="row">24:45</th><td>Thursday: stopping, and going back</td></tr><tr><th scope="row">32:00</th><td>Questions from the hall</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: accb1c4a-c134-53e8-ae1b-5a56ebd2b41e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-podium-380688'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i2-i3
+                  pb_content_tab_name:
+                    -
+                      value: 'Minute by minute'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93358df8-8260-5ed5-87c4-831fabfd9774
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0c81ee90-aed8-582e-9d0a-1cfe767c8340
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The slides hold the four timelines, the query that started it and the checklist the team uses now.</p><p>They are easier to follow with the talk, because most of them are a single graph. To ask for a copy in another format, <a href="/contact">write to us</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Twenty-six slides'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 834bae9f-eb6c-5e34-b68b-18cd8788cedd
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-keynote-hall-1c26da'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-video-recording-tabs-talk-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Slides
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'About this talk'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a5c9937-4e28-5c33-804f-1f759c846c5e
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8663a742-edbd-5974-9b59-7918f124e551
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/watch/last-year-recording-two">The Cache That Lied</a></h3><p><b>Oliver Brandt, 31 minutes</b></p><p>Two stores, two answers and one very confident dashboard: how a team found out which number was real.</p>'
+                      format: fw_full
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ac9d4bf1-4c66-52d0-acd9-7fedbe24b51e
+                      uri: 'internal:/watch/last-year-recording-two'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-watch-cache-f76c39'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-video-recording-cards-talks-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fba7d575-57b9-5303-865a-22de9e6bec0f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/watch/last-year-recording-three">Forms for People in a Hurry</a></h3><p><b>Aisha Rahman, 27 minutes</b></p><p>What happened when a city office watched forty people fill in the same form, then threw half of it away.</p>'
+                      format: fw_full
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 87a9be81-2b5f-52af-b6a4-bfa80b4c3956
+                      uri: 'internal:/watch/last-year-recording-three'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-watch-forms-02a031'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-video-recording-cards-talks-i2
+          pb_content_title:
+            -
+              value: 'More talks from 2026'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b6685274-1a6f-59e5-9e86-598d9a8c3f76
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/watch">All talks from 2026</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+  apex_summary:
+    -
+      value: 'Fatima Benali, 38 minutes. Given at APEX Events 2026.'
+  field_meta_tags:
+    -
+      value: '{"description":"Fatima Benali tells how a ten-minute release ran from Monday to Thursday, and what her team now does before any long migration. 38 minutes, captioned."}'

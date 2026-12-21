@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c6ba4604-bded-5e5f-aebf-3abec62c415b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    03f4439d-1879-50f4-a017-3675911a2b75: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Call for speakers closes'
+  created:
+    -
+      value: 1796079600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-call-for-speakers-closes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Mar 7'
+  fw_row_kicker:
+    -
+      value: Speakers
+  fw_row_list:
+    -
+      entity: 03f4439d-1879-50f4-a017-3675911a2b75
+  fw_row_text:
+    -
+      value: '<p>Send your proposal by the end of the day. <a href="/call-for-speakers">Read the call for speakers</a>.</p>'
+      format: fw_basic

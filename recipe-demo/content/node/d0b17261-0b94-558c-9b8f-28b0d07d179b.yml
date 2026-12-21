@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d0b17261-0b94-558c-9b8f-28b0d07d179b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    867f2e8f-c6a6-507c-857d-13adac3b0aac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '5 minutes'
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-5-minutes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'On foot'
+  fw_row_list:
+    -
+      entity: 867f2e8f-c6a6-507c-857d-13adac3b0aac
+  fw_row_text:
+    -
+      value: '<p><b>Along the quay.</b> Turn left at the door and follow the river to Het Baken.</p>'
+      format: fw_full

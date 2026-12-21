@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6a85a613-58af-56d1-af88-391762ff4b8a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ae7c94ef-1d58-5cd2-8321-55c96a602d51: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Size
+  created:
+    -
+      value: 1795899600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-size
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: ae7c94ef-1d58-5cd2-8321-55c96a602d51
+  fw_row_text:
+    -
+      value: '<p>38 rooms</p><p>Thick walls keep them quiet. Some rooms open onto the courtyard.</p>'
+      format: fw_basic

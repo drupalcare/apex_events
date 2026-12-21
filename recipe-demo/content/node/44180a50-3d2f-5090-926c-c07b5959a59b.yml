@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 44180a50-3d2f-5090-926c-c07b5959a59b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    70dfe1d5-78bd-586c-9831-cd217c0edc7c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '4:45 pm'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-4-45-pm
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Wednesday
+  fw_row_list:
+    -
+      entity: 70dfe1d5-78bd-586c-9831-cd217c0edc7c
+  fw_row_text:
+    -
+      value: '<p><b>Lucia Marchetti</b> in Maas Hall: Accessible by Default, Not by Audit.</p>'
+      format: fw_full

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c6895b76-0495-5f34-a5b3-5592a21af5d6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    11f8d6b6-5155-54fa-a327-40ad4bd08e3a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Keynote
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-keynote
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Format
+  fw_row_list:
+    -
+      entity: 11f8d6b6-5155-54fa-a327-40ad4bd08e3a
+  fw_row_text:
+    -
+      value: '<p><b>The opening talk.</b> It goes on video afterward, like every other talk.</p>'
+      format: fw_full

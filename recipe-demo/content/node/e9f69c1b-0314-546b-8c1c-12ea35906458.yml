@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e9f69c1b-0314-546b-8c1c-12ea35906458
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do the prices include tax?'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-the-prices-include-tax
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. Every price on the <a href="/tickets-register">tickets page</a> excludes 21 percent VAT.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do the prices include tax?'

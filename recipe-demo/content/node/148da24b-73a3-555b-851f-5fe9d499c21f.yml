@@ -1,0 +1,951 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    f8d85c12-f918-577b-88db-3b38f2f1f107: node
+    6e80c822-0c76-5ab5-ad42-fb7d25a6e0e5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Program
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-program
+  path:
+    -
+      alias: /program
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"All announced sessions of APEX Events 2027 by day, time and room: four tracks in four halls in Rotterdam, September 22 to 24."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6ee8af14-4519-5700-b467-e88f56a89f37
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dbad7584-d0a1-512b-ad91-f329f40316c5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-floor-plan-63ea29'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-program-pagehead-program-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d331cedb-ee49-5fa4-aad7-438188b241ee
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sixty sessions in four tracks over three days, all in one building. The talks run side by side in Maas Hall, Willems Hall, the Delta Room and the Kop Room, and your ticket opens every door.</p><p>The first sessions are below. The full schedule, with a day, a time and a room for all 60, is published on May 4, 2027.</p><p><a href="/tickets-register">Register</a></p><p><b>60</b> sessions</p><p><b>4</b> tracks</p><p><b>3</b> days</p><p><b>4</b> halls</p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: Program
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-program-pagehead-program-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ea14b76c-2ce5-5dd9-a304-8fbfc800b6e9
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 96ada523-3249-5128-931b-7e2d925ecf48
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3c76066f-0ea3-5999-9151-8dfbd1aa81b7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Day 1, Wednesday, September 22</h3><table><thead><tr><th scope="col">Time</th><th scope="col">Room</th><th scope="col">Session</th><th scope="col">Speaker</th></tr></thead><tbody><tr><th scope="row">9:30 am</th><td>Maas Hall</td><td>Keynote <a href="/program/the-cost-of-everything">The Cost of Everything</a></td><td>Dr. Ngozi Adeleke</td></tr><tr><th scope="row">11:00 am</th><td>Maas Hall</td><td><a href="/program/rolling-back-at-3am">Rolling Back at 3am</a> Platform and Infrastructure</td><td>Fatima Benali</td></tr><tr><th scope="row">11:00 am</th><td>Willems Hall</td><td><a href="/program/your-warehouse-is-a-queue">Your Warehouse Is a Queue</a> Data and Machine Learning</td><td>Petr Novak</td></tr><tr><th scope="row">11:00 am</th><td>Delta Room</td><td><a href="/program/the-component-nobody-uses">The Component Nobody Uses</a> Interface and Accessibility</td><td>Rafael Duarte</td></tr><tr><th scope="row">11:00 am</th><td>Kop Room</td><td><a href="/program/estimates-are-a-conversation">Estimates Are a Conversation</a> Practice and Craft</td><td>Nora Lindqvist</td></tr><tr><th scope="row">11:55 am</th><td>Maas Hall</td><td><b>Boring Kubernetes</b> Platform and Infrastructure</td><td>Marcus Vogel</td></tr><tr><th scope="row">2:05 pm</th><td>Kop Room</td><td><b>The On-call Rota Nobody Dreads</b> Practice and Craft</td><td>Grace Mbeki</td></tr><tr><th scope="row">4:45 pm</th><td>Maas Hall</td><td>Keynote <a href="/program/accessible-by-default">Accessible by Default, Not by Audit</a></td><td>Lucia Marchetti</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-landing-program-tabs-program-i1-i1 pb-sl-text pb-sl-text--table'
+                  pb_content_tab_name:
+                    -
+                      value: 'Day 1 Wednesday'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4e0262b1-0668-5b76-9ed6-9335a4e3b570
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d8906bdf-437d-5720-9260-b5d5dc3ded09
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Day 2, Thursday, September 23</h3><table><thead><tr><th scope="col">Time</th><th scope="col">Room</th><th scope="col">Session</th><th scope="col">Speaker</th></tr></thead><tbody><tr><th scope="row">9:00 am</th><td>Maas Hall</td><td>Keynote <b>Small Models, Sharp Edges</b></td><td>Kenji Nakamura</td></tr><tr><th scope="row">10:15 am</th><td>Willems Hall</td><td><b>Feature Stores Without the Store</b> Data and Machine Learning</td><td>Mei Chen</td></tr><tr><th scope="row">11:15 am</th><td>Delta Room</td><td><b>Two Hundred Forms, One Error Summary</b> Interface and Accessibility</td><td>Aisha Rahman</td></tr><tr><th scope="row">1:45 pm</th><td>Maas Hall</td><td><b>Cutting the Bill in Half Without Cutting the Service</b> Platform and Infrastructure</td><td>Yusuf Demir</td></tr><tr><th scope="row">2:40 pm</th><td>Kop Room</td><td><b>Writing the Postmortem Nobody Skips</b> Practice and Craft</td><td>Oliver Brandt</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-landing-program-tabs-program-i2-i1 pb-sl-text pb-sl-text--table'
+                  pb_content_tab_name:
+                    -
+                      value: 'Day 2 Thursday'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12e5414e-7f03-51e3-bb00-a10d8766e6bb
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b0fc9b5c-63ff-503c-a994-6ea41aec729f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Day 3, Friday, September 24</h3><table><thead><tr><th scope="col">Time</th><th scope="col">Room</th><th scope="col">Session</th><th scope="col">Speaker</th></tr></thead><tbody><tr><th scope="row">9:00 am</th><td>Willems Hall</td><td><b>Ten Years of One Database</b> Data and Machine Learning</td><td>Sanne de Vries</td></tr><tr><th scope="row">10:15 am</th><td>Maas Hall</td><td><b>Supply Chain Attacks Are Boring Now</b> Platform and Infrastructure</td><td>Tomasz Wozniak</td></tr><tr><th scope="row">11:15 am</th><td>Delta Room</td><td><b>Plain Language Is an Engineering Problem</b> Interface and Accessibility</td><td>Leila Nassar</td></tr><tr><th scope="row">1:30 pm</th><td>Studio 1</td><td><b>Workshop: Load Testing You Will Repeat</b> Platform and Infrastructure</td><td>Marcus Vogel</td></tr><tr><th scope="row">3:45 pm</th><td>Maas Hall</td><td>Keynote <b>Twelve Years of One Monolith</b></td><td>Ingrid Halvorsen</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: 'hx-it-content-landing-program-tabs-program-i3-i1 pb-sl-text pb-sl-text--table'
+                  pb_content_tab_name:
+                    -
+                      value: 'Day 3 Friday'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Day by day'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4aedc613-825b-5efa-b0c6-b971d1dfd640
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ul><li>Platform and Infrastructure</li><li>Data and Machine Learning</li><li>Interface and Accessibility</li><li>Practice and Craft</li></ul>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 629a0d01-2f9f-5097-9325-1d077721b985
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d8238021-1490-5f32-883f-ec68e02eaf35
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 24f1177c-4a90-548f-92ee-8e7eaea8fa0d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Kubernetes, databases, networks, security, and what it costs to keep them all running.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Platform and Infrastructure'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i1-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 867ac452-1c58-5b91-998d-67f896d7195d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-track-platform-08e65e'
+                          pb_content_title:
+                            -
+                              value: 'Platform and Infrastructure'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i1-i1
+                  pb_display_3d_height:
+                    -
+                      value: 320
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-program-features-tracks-i1
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 863446c0-7b03-586e-a422-cd866d31f4da
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ac19a689-5c22-5dfc-9877-e474ec0765dd
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Pipelines, warehouses, feature stores, and the daily work of keeping the numbers true.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Data and Machine Learning'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i2-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cbeea313-3b6a-524c-a610-f00f3834255c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-track-data-ad30aa'
+                          pb_content_title:
+                            -
+                              value: 'Data and Machine Learning'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i2-i1
+                  pb_display_3d_height:
+                    -
+                      value: 320
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-program-features-tracks-i2
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f6566fde-2338-535f-afde-56ad7583ffd2
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9a5575b9-5480-5e3e-8e2f-34f00d909201
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Design systems, forms and speed, with accessibility built in from the very first line.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Interface and Accessibility'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i3-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5f04efe1-c168-5d09-97fe-c96813e8ecca
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-track-interface-b2a857'
+                          pb_content_title:
+                            -
+                              value: 'Interface and Accessibility'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i3-i1
+                  pb_display_3d_height:
+                    -
+                      value: 320
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-program-features-tracks-i3
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9c0a160f-c0be-5a74-b96a-f9041a4602f0
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3e1a6c2a-b7d8-5dd9-b2b4-5a9250d77b59
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Incident review, on-call, hiring, and the parts of the job that no framework can fix.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Practice and Craft'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i4-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03edc2c9-36c5-53a5-b856-c84c70021bc9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-track-practice-010016'
+                          pb_content_title:
+                            -
+                              value: 'Practice and Craft'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-program-features-tracks-i4-i1
+                  pb_display_3d_height:
+                    -
+                      value: 320
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-program-features-tracks-i4
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_content_title:
+            -
+              value: 'Four tracks, side by side'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--flip hx-sc-features-grid-flip-boxes'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b4cc76c5-2338-521b-a79a-cace078fac64
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Sessions announced so far'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_content_views:
+            -
+              target_id: fw_cards_sessions
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 89625dca-670a-511d-9c52-480f3970c1a4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Early bird tickets cost 340 euros until March 5, 2027, excluding VAT.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Register
+              options: {  }
+              target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+              uri: 'internal:/tickets-register'
+          pb_content_link_secondary:
+            -
+              title: 'Propose a talk'
+              options: {  }
+              target_uuid: 6e80c822-0c76-5ab5-ad42-fb7d25a6e0e5
+              uri: 'internal:/call-for-speakers'
+          pb_content_title:
+            -
+              value: 'Come and choose your own three days'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

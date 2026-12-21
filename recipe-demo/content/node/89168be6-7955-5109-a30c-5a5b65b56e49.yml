@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 89168be6-7955-5109-a30c-5a5b65b56e49
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    70dfe1d5-78bd-586c-9831-cd217c0edc7c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '9:30 am'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-9-30-am
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Wednesday
+  fw_row_list:
+    -
+      entity: 70dfe1d5-78bd-586c-9831-cd217c0edc7c
+  fw_row_text:
+    -
+      value: '<p><b>Dr. Ngozi Adeleke</b> in Maas Hall: The Cost of Everything.</p>'
+      format: fw_full

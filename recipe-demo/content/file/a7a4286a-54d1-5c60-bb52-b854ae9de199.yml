@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a7a4286a-54d1-5c60-bb52-b854ae9de199
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-speaker-halvorsen-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-speaker-halvorsen-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 19988
+  status:
+    -
+      value: true

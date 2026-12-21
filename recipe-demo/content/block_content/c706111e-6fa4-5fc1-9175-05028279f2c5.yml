@@ -1,0 +1,103 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: c706111e-6fa4-5fc1-9175-05028279f2c5
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Top first text'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 48119801-8e24-5da8-a283-dac8c88e2042
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><b>September 22 to 24, 2027</b> Rotterdam, Netherlands</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c69ce576-3a0b-52e2-b698-35a17ce992f7
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/tickets-register">Register</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 5
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_events:material/confirmation_number-987c71dc'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-icon

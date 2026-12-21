@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: cf2cd0fc-19e4-57c7-a9e5-d88f670492d2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-watch-forms-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-watch-forms-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 10267
+  status:
+    -
+      value: true

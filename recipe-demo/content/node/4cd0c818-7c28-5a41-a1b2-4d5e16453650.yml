@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4cd0c818-7c28-5a41-a1b2-4d5e16453650
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Where should I stay?'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-where-should-i-stay
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>At one of four <a href="/accommodation">partner hotels</a>, all within a 12-minute walk. The hotel block is open until August 20, 2027.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Where should I stay?'

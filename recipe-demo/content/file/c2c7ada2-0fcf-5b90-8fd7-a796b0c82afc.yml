@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c2c7ada2-0fcf-5b90-8fd7-a796b0c82afc
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-talk-queue-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-talk-queue-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21869
+  status:
+    -
+      value: true

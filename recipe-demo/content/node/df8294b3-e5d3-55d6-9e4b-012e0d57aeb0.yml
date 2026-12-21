@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: df8294b3-e5d3-55d6-9e4b-012e0d57aeb0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    03f4439d-1879-50f4-a017-3675911a2b75: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Early bird tickets end'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-early-bird-tickets-end
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Mar 5'
+  fw_row_kicker:
+    -
+      value: Tickets
+  fw_row_list:
+    -
+      entity: 03f4439d-1879-50f4-a017-3675911a2b75
+  fw_row_text:
+    -
+      value: '<p>The 340 euro ticket is on sale until the end of the day. From March 6 the standard ticket costs 480 euros.</p>'
+      format: fw_basic

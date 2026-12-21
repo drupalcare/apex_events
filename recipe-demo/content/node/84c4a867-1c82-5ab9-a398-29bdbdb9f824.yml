@@ -1,0 +1,412 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 84c4a867-1c82-5ab9-a398-29bdbdb9f824
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    224efcda-016e-5ba3-bffd-2e9756b42998: taxonomy_term
+    ead34724-d792-504d-9f17-6368eebc1de3: file
+    f8d85c12-f918-577b-88db-3b38f2f1f107: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    7e6defa4-b2d8-55f6-8738-06379537233f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Early bird tickets end March 5'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-early-bird-5
+  path:
+    -
+      alias: /news/early-bird-tickets-end-march-5
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>November 3, 2026. The early bird ticket costs 340 euros, excluding VAT, until the end of that day. Then the standard price starts.</p><h2>The three prices</h2><p>An early bird ticket costs 340 euros until March 5, 2027. From March 6 to September 3 the standard ticket costs 480 euros. From September 4 a ticket costs 590 euros. Every price excludes 21 percent VAT.</p><p>All three cover the three days in Rotterdam, all four tracks and every talk on video afterward.</p><h2>Other tickets</h2><p>A student ticket costs 95 euros and covers all three days in Rotterdam. The online ticket costs 120 euros, and you watch all four tracks live and ask questions from your desk.</p><h2>If the price keeps you away</h2><p>There are thirty scholarships, and each one includes travel. Applications close on May 28, 2027.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 224efcda-016e-5ba3-bffd-2e9756b42998
+  apex_featured_image:
+    -
+      alt: 'Three conference tickets fanned out'
+      title: ''
+      width: 1600
+      height: 1309
+      entity: ead34724-d792-504d-9f17-6368eebc1de3
+  apex_published_date:
+    -
+      value: '2026-11-03T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 56436431-ed53-555b-8989-ae329c019ead
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>November 3, 2026. The early bird ticket costs 340 euros, excluding VAT, until the end of that day. Then the standard price starts.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Nov 3, 2026'
+          pb_content_link:
+            -
+              title: 'See the tickets'
+              options: {  }
+              target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+              uri: 'internal:/tickets-register'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-tickets-acbbfc'
+          pb_content_title:
+            -
+              value: 'Early bird tickets end March 5'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e7d06df7-1775-5e00-afbf-95368c0d3834
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2df2ead0-fd75-596b-855e-809d5902be14
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-tickets-acbbfc'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-early-bird-5-story-beside-the-facts-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 41d0ef08-0b22-52b4-85df-14cfeb36ddaa
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Published</strong><br>November 3, 2026</p><p><strong>Who it concerns</strong><br>Anyone who plans to come to Rotterdam in September</p><p><a href="/tickets-register">See the tickets</a></p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-early-bird-5-story-beside-the-facts-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dd8e88b4-91a1-527e-986e-a9e87edd0531
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>An early bird ticket costs 340 euros until March 5, 2027. From March 6 to September 3 the standard ticket costs 480 euros. From September 4 a ticket costs 590 euros. Every price excludes 21 percent VAT.</p><p>All three cover the three days in Rotterdam, all four tracks and every talk on video afterward.</p><ul><li><a href="/tickets-register">The tickets</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The three prices'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-early-bird-5-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 52e813c1-047b-57fa-889c-b78e9e3fb4b5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A student ticket costs 95 euros and covers all three days in Rotterdam. The online ticket costs 120 euros, and you watch all four tracks live and ask questions from your desk.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Other tickets'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-early-bird-5-story-beside-the-facts-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3b77e1c3-56f1-5525-879c-1a931b850b2d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>There are thirty scholarships, and each one includes travel. Applications close on May 28, 2027.</p><ul><li><a href="/scholarships">scholarships</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'If the price keeps you away'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-early-bird-5-story-beside-the-facts-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 99bc159d-c202-54ab-b931-c9f4efc77e9c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write to the people who put the program together.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'More news'
+              options: {  }
+              target_uuid: 7e6defa4-b2d8-55f6-8738-06379537233f
+              uri: 'internal:/news'
+          pb_content_title:
+            -
+              value: 'Still have a question?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'The early bird ticket costs 340 euros, excluding VAT, until the end of that day. Then the standard price starts.'
+  field_meta_tags:
+    -
+      value: '{"description":"The early bird ticket for APEX Events 2027 costs 340 euros, excluding VAT, until the end of March 5, 2027. After that the standard price starts."}'

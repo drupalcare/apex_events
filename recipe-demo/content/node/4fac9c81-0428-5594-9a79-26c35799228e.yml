@@ -1,0 +1,68 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4fac9c81-0428-5594-9a79-26c35799228e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    b48430e6-103b-54e3-854d-033107d00586: node
+    c2c7ada2-0fcf-5b90-8fd7-a796b0c82afc: file
+    69006486-b32c-5732-8bf7-63a80d3c48eb: taxonomy_term
+    19a3c492-eb5e-5113-8a4f-e473bb6410a2: taxonomy_term
+    5c63c039-237e-5329-9696-0ef964e2c9da: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Your Warehouse Is a Queue'
+  created:
+    -
+      value: 1795917600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-your-warehouse-is-a-queue-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Your Warehouse Is a Queue'
+      options: {  }
+      target_uuid: b48430e6-103b-54e3-854d-033107d00586
+      uri: 'internal:/program/your-warehouse-is-a-queue'
+  fw_row_image:
+    -
+      alt: 'Boxes waiting in line on a belt outside a warehouse'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: c2c7ada2-0fcf-5b90-8fd7-a796b0c82afc
+  fw_row_kicker:
+    -
+      value: 'Petr Novak, 11:00 am, Willems Hall'
+  fw_row_list:
+    -
+      entity: 69006486-b32c-5732-8bf7-63a80d3c48eb
+    -
+      entity: 19a3c492-eb5e-5113-8a4f-e473bb6410a2
+    -
+      entity: 5c63c039-237e-5329-9696-0ef964e2c9da
+  fw_row_text:
+    -
+      value: '<p>Treat the data warehouse as a line of waiting work, and its late reports start to make sense.</p>'
+      format: fw_basic

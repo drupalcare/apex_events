@@ -1,0 +1,127 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2e2ee725-d653-517a-bffa-29f6d01a1e18
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Code of Conduct'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-conduct
+  path:
+    -
+      alias: /code-of-conduct
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The Code of Conduct for APEX Events 2027: how we ask attendees, speakers, sponsors and volunteers to treat each other, and who to tell if something is wrong."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e1bcd9eb-c5f1-588b-9c45-2c588804234f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>For everyone at APEX Events: attendees, speakers, sponsors, volunteers and the people who run it.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Code of Conduct'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 84f7649a-79d9-554d-ae59-3651c9cbd373
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Twelve hundred people from 31 countries share one building for three days. Disagree about the work as much as you like. Be kind about the person.</p><h3>Do</h3><p>Let people finish. Make room in the circle for someone standing alone. Use the name on the badge. Ask before you take a photo, and take no for an answer the first time.</p><h3>Do not</h3><p>No harassment, insults or threats. No comments on anyone’s body, accent, faith, age, gender or disability. No following people, no unwanted touch, no pressure to drink. This covers the talks, the Expo Hall, the evenings and every online channel.</p><h3>If something is wrong</h3><p>Tell a volunteer at the registration desk, or call 555-0168. If you are in danger, call 112 first. You can bring a friend, and you do not have to be certain before you speak.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Treat people as colleagues you hope to work with again'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

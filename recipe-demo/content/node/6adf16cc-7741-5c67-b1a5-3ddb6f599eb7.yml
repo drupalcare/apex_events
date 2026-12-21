@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6adf16cc-7741-5c67-b1a5-3ddb6f599eb7
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'I am flying. Which airport?'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-i-am-flying-which-airport
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Schiphol has direct trains to Rotterdam Centraal. Rotterdam The Hague Airport is closer, with a city bus to Centraal.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'I am flying. Which airport?'

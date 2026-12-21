@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a437aeea-9c20-567e-bbe1-8984a172e6a4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a1cb998f-c704-5f6b-b806-5db1d2fd565f: node
+    1415fc3a-1d24-5df2-b0de-0150e5083011: file
+    546d4538-2e03-5805-bffc-a398b2ad460c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Accessible by Default, Not by Audit'
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-accessible-by-default-not-by-audit-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Accessible by Default, Not by Audit'
+      options: {  }
+      target_uuid: a1cb998f-c704-5f6b-b806-5db1d2fd565f
+      uri: 'internal:/program/accessible-by-default'
+  fw_row_image:
+    -
+      alt: 'A wheelchair user rolling up a ramp to an open door'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 1415fc3a-1d24-5df2-b0de-0150e5083011
+  fw_row_kicker:
+    -
+      value: 'Lucia Marchetti, 4:45 pm, Maas Hall'
+  fw_row_label:
+    -
+      value: 'Building access in before anyone has to check for it, in the design system of a bank.'
+  fw_row_list:
+    -
+      entity: 546d4538-2e03-5805-bffc-a398b2ad460c

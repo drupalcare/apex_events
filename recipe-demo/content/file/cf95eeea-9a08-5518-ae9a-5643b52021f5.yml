@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: cf95eeea-9a08-5518-ae9a-5643b52021f5
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-speaker-rahman-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-speaker-rahman-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20292
+  status:
+    -
+      value: true

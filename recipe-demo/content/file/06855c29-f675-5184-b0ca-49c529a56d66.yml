@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 06855c29-f675-5184-b0ca-49c529a56d66
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-speaker-benali-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-speaker-benali-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27023
+  status:
+    -
+      value: true

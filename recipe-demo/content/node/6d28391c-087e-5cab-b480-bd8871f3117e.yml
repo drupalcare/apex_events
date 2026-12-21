@@ -1,0 +1,475 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6d28391c-087e-5cab-b480-bd8871f3117e
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    c47f0cc7-ea65-53c2-8072-1bffbacff995: file
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    31eaa9e5-6f05-51ac-a1dd-8f2628e1578e: node
+    5b1b6930-22ef-543c-8801-47b58fab7158: node
+    0b70d356-9216-54af-94d2-6096d6d2f1e3: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Hotel Waterkant'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-hotel
+  path:
+    -
+      alias: /accommodation/hotel-waterkant
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A red brick hotel under a gable roof, on a quay with a boat'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: c47f0cc7-ea65-53c2-8072-1bffbacff995
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0996d6cf-1ef5-5b30-b56c-a545802345b8
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A 64-room hotel on the quay, five minutes along the river from the conference. You can see the roof of Het Baken from the breakfast table.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Ask about a room'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-hotel-waterkant-c4d942'
+          pb_content_title:
+            -
+              value: 'Hotel Waterkant'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c09428ab-b76c-5777-ae42-9ebdc68a3df8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a row for the detail.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'At a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c7b73e5c-b9c5-58a3-b77f-f82ed674f049
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_events:events-hotel-walk-8cc560'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b436026-3514-5fb4-9ce9-61310f7c4ae1
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_hotel
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-board
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2ba79673-61b5-5285-8740-ed8b3b157ed6
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94949837-495c-57f5-b309-7bd791698aef
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-room-530019'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-hotel-features-rooms-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6561221e-32f4-5434-9979-e2963293fccd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every room has a wide bed, a desk by the window and a lamp you can read by. The river rooms look north across the Maas to the city center.</p><p>The bar on the ground floor stays open until midnight. In conference week you will find other attendees there, still discussing the last talk.</p><p>Say that you are coming to APEX Events when you book. The block closes on August 20, 2027.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Ask about a room'
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  pb_content_link_secondary:
+                    -
+                      title: 'All four hotels'
+                      options: {  }
+                      target_uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+                      uri: 'internal:/accommodation'
+                  pb_content_title:
+                    -
+                      value: 'A room to work in, and to sleep in'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-hotel-features-rooms-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 64ec5060-11cb-5087-9b57-b9624713c5ba
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fb837d83-d1f4-5545-82f4-bba5c7ee5586
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 5b1b6930-22ef-543c-8801-47b58fab7158
+                      uri: 'internal:/accommodation/hotel-kadepoort'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_events:events-hotel-kadepoort-ce8fde'
+                  pb_content_title:
+                    -
+                      value: 'Hotel Kadepoort: beside the metro, a 4-minute walk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 286e0e9b-2ad3-57dc-bcf5-54a8613e7bf2
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 0b70d356-9216-54af-94d2-6096d6d2f1e3
+                      uri: 'internal:/accommodation/hotel-oosterhaven'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_events:events-hotel-oosterhaven-c1f129'
+                  pb_content_title:
+                    -
+                      value: 'Hotel Oosterhaven: an old warehouse, an 8-minute walk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Other partner hotels'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+  apex_summary:
+    -
+      value: 'A 64-room hotel on the quay, five minutes along the river from the conference. You can see the roof of Het Baken from the breakfast table.'
+  field_meta_tags:
+    -
+      value: '{"description":"Hotel Waterkant is a 64-room hotel on the quay, a 5-minute walk along the river from Het Baken, where APEX Events 2027 is held."}'

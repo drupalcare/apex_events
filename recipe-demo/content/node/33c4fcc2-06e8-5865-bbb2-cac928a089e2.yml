@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 33c4fcc2-06e8-5865-bbb2-cac928a089e2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    9deec2a3-1647-5e0d-99ca-3ae0acae287d: node
+    a08ab366-26f8-56af-a4a4-ee8ee7f0256c: file
+    24963ad2-502f-55f1-9dc9-eceb5fb2bd0f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Component Nobody Uses'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-component-nobody-uses
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The Component Nobody Uses'
+      options: {  }
+      target_uuid: 9deec2a3-1647-5e0d-99ca-3ae0acae287d
+      uri: 'internal:/program/the-component-nobody-uses'
+  fw_row_image:
+    -
+      alt: 'A screen of interface parts with one dusty, empty place'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: a08ab366-26f8-56af-a4a4-ee8ee7f0256c
+  fw_row_kicker:
+    -
+      value: 'Rafael Duarte, Wednesday 11:00 am'
+  fw_row_list:
+    -
+      entity: 24963ad2-502f-55f1-9dc9-eceb5fb2bd0f
+  fw_row_text:
+    -
+      value: '<p>Every design system has a part no team picks. Find out why, then fix it or delete it.</p>'
+      format: fw_basic

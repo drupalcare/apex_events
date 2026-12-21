@@ -1,0 +1,418 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c2fc3d65-9dfb-5c27-bb3d-5113aec3a6b4
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    43c89146-d7e4-5d26-bc90-9e5d85196692: taxonomy_term
+    a895330c-dc9f-5301-a606-96d3a4d60bbb: file
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    7e6defa4-b2d8-55f6-8738-06379537233f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The first 24 sessions are announced'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-news
+  path:
+    -
+      alias: /news/first-24-sessions-announced
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>November 24, 2026. The program has its first 24 sessions, nine of them from first-time speakers.</p><h2>What is in the first list</h2><p>All four keynotes are in it. Dr. Ngozi Adeleke opens the conference on Wednesday morning with The Cost of Everything, and Ingrid Halvorsen closes it on Friday afternoon with Twelve Years of One Monolith. Lucia Marchetti and Kenji Nakamura give the other two.</p><p>Around them, the list reaches into all four tracks: a rollback at three in the morning, two hundred public forms with one error summary, a database that has lasted ten years, and an on-call rota nobody dreads.</p><h2>Nine first talks</h2><p>Nine of the 24 sessions come from people who have never spoken at a conference. Reviewers read each proposal without a name, a company or a photo, so a first talk is read on the same terms as a keynote.</p><p>A first-time speaker can ask for a mentor, a past APEX speaker who reads the draft and watches a run-through. The call for speakers is open until March 7, 2027.</p><h2>What happens next</h2><p>March 7, 2027: the call for speakers closes at 11:59 pm in Rotterdam</p><p>April 9: everyone who sent a proposal has heard back</p><p>May 4: the full schedule is published, with a day, a time and a room for all 60 sessions</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 43c89146-d7e4-5d26-bc90-9e5d85196692
+  apex_featured_image:
+    -
+      alt: 'A schedule of 24 session cards, nine of them in red'
+      title: ''
+      width: 1600
+      height: 1091
+      entity: a895330c-dc9f-5301-a606-96d3a4d60bbb
+  apex_published_date:
+    -
+      value: '2026-11-24T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 371f0eea-44a0-54fa-ba5b-551b41313046
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>November 24, 2026. The program has its first 24 sessions, nine of them from first-time speakers.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See the program'
+              options: {  }
+              target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+              uri: 'internal:/program'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-news-sessions-a8fcdf'
+          pb_content_title:
+            -
+              value: 'The first 24 sessions are announced'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9245f9d5-2bc5-502a-bbc5-87c1afc11e73
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a3951954-63d0-596a-a328-86a256ea3143
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-podium-380688'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-news-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b2ce1fb-d074-51a4-9c96-cc33d0c4463c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><b>Published</b><br>November 24, 2026</p><p><b>Who it concerns</b><br>Anyone choosing what to see, or thinking of sending a talk</p><p><a href="/program">See the program so far</a></p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'In short'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-news-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 99a972be-4f9a-54cf-b9a3-99930d66b656
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>All four keynotes are in it. Dr. Ngozi Adeleke opens the conference on Wednesday morning with <a href="/program/the-cost-of-everything">The Cost of Everything</a>, and Ingrid Halvorsen closes it on Friday afternoon with Twelve Years of One Monolith. Lucia Marchetti and Kenji Nakamura give the other two.</p><p>Around them, the list reaches into all four tracks: a rollback at three in the morning, two hundred public forms with one error summary, a database that has lasted ten years, and an on-call rota nobody dreads.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What is in the first list'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-news-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b13fcfd-6ae7-5cd0-bd44-f322ae3e38dd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Nine of the 24 sessions come from people who have never spoken at a conference. Reviewers read each proposal without a name, a company or a photo, so a first talk is read on the same terms as a keynote.</p><p>A first-time speaker can ask for a mentor, a past APEX speaker who reads the draft and watches a run-through. The <a href="/call-for-speakers">call for speakers</a> is open until March 7, 2027.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Nine first talks'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-news-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f981fe9f-4016-5845-9667-91b695f0c8d7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><b>March 7, 2027:</b> the call for speakers closes at 11:59 pm in Rotterdam</li><li><b>April 9:</b> everyone who sent a proposal has heard back</li><li><b>May 4:</b> the full schedule is published, with a day, a time and a room for all 60 sessions</li></ul>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: 'What happens next'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-news-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e79233a1-1a53-5bac-870c-fcb48ce7b883
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write to the people who put the program together.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'More news'
+              options: {  }
+              target_uuid: 7e6defa4-b2d8-55f6-8738-06379537233f
+              uri: 'internal:/news'
+          pb_content_title:
+            -
+              value: 'Still have a question?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'All four keynotes are in the list, and nine of the 24 sessions come from first-time speakers.'
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Events 2027 has published its first 24 sessions, all four keynotes among them. Nine of the 24 come from first-time speakers."}'

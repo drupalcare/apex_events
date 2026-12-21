@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2ce11cd6-2b7d-5ad3-ab70-a1be43fb5545
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    334c4ea2-09e7-502a-8807-02db00982883: taxonomy_term
+    94ef4bc9-ec29-504a-b4ed-6887d006790d: taxonomy_term
+    adbb33c2-2cab-57e6-a2ca-181de164138d: taxonomy_term
+    ae0e5758-8e0f-5994-9dca-ce431bcda642: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Format
+  created:
+    -
+      value: 1795932000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-format
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 334c4ea2-09e7-502a-8807-02db00982883
+    -
+      entity: 94ef4bc9-ec29-504a-b4ed-6887d006790d
+    -
+      entity: adbb33c2-2cab-57e6-a2ca-181de164138d
+    -
+      entity: ae0e5758-8e0f-5994-9dca-ce431bcda642
+  fw_row_text:
+    -
+      value: '<p>Talk</p><p>One of the 36 talks of 40 minutes. It goes on video afterward, like every other talk.</p>'
+      format: fw_basic

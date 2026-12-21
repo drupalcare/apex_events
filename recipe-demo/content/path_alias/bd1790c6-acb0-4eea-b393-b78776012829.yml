@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: bd1790c6-acb0-4eea-b393-b78776012829
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_news
+  alias:
+    -
+      value: /form/fw-news
+  status:
+    -
+      value: true

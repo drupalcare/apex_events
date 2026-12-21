@@ -1,0 +1,232 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 53e18092-afef-5b9c-8812-215272600f09
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+    f8d85c12-f918-577b-88db-3b38f2f1f107: node
+    9a0d4bc9-65f7-52a7-ac1f-76b23d347615: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Page not found'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-error-page
+  path:
+    -
+      alias: /not-found
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This page of APEX Events 2027 cannot be found. Go on to one of the main pages, or use the search to find what you came for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 16516c55-946a-5b15-bbaa-52df61346150
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The address may have changed, or the page may have moved. Check the spelling in the address bar, or go on from one of these pages.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Page not found'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c18754df-3b23-5f16-9c0e-cc2ded3f6a05
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ebf5039a-e0fe-5fb0-800c-4fb48d8fedfb
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'All announced sessions of APEX Events 2027 by day, time and room: four tracks in four halls in Rotterdam, September 22 to 24.'
+                  pb_content_link_section_url:
+                    -
+                      title: Program
+                      options: {  }
+                      target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                      uri: 'internal:/program'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a5dd64c2-db88-5965-8532-8e5341934352
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Ticket prices for APEX Events 2027 in Rotterdam: early bird 340 euros until March 5, student 95 euros, online 120 euros.'
+                  pb_content_link_section_url:
+                    -
+                      title: Tickets
+                      options: {  }
+                      target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+                      uri: 'internal:/tickets-register'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0ed34b1f-343f-5cfc-8e8c-e21fd6799d58
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Meet the 38 speakers confirmed for APEX Events 2027 in Rotterdam: four keynotes, the talks of each day and the open call for proposals.'
+                  pb_content_link_section_url:
+                    -
+                      title: Speakers
+                      options: {  }
+                      target_uuid: 9a0d4bc9-65f7-52a7-ac1f-76b23d347615
+                      uri: 'internal:/speakers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d8973be6-5013-5580-aa5c-89bfe0094576
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Write to the APEX Events team about tickets, travel, talks or sponsoring, or call 555-0168. Find us at Het Baken in Rotterdam.'
+                  pb_content_link_section_url:
+                    -
+                      title: Contact
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

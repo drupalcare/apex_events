@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bf0a6c3d-991c-56c4-b5cf-8e147ed18f4d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ae7c94ef-1d58-5cd2-8321-55c96a602d51: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'On foot'
+  created:
+    -
+      value: 1795903200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-on-foot
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: ae7c94ef-1d58-5cd2-8321-55c96a602d51
+  fw_row_text:
+    -
+      value: '<p>8 minutes</p><p>Along the harbor edge to the river, then on to Het Baken. The signs for the conference start at the corner.</p>'
+      format: fw_basic

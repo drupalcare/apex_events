@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 09f9cb66-0a4a-5efe-9039-e88cf238a4c0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    03f4439d-1879-50f4-a017-3675911a2b75: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Doors open at 8:00 am'
+  created:
+    -
+      value: 1796058000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-doors-open-at-8-00-am
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Sep 22'
+  fw_row_kicker:
+    -
+      value: Conference
+  fw_row_list:
+    -
+      entity: 03f4439d-1879-50f4-a017-3675911a2b75
+  fw_row_text:
+    -
+      value: '<p>Day 1 starts at Het Baken Congress Center. The opening keynote is at 9:30 am in Maas Hall.</p>'
+      format: fw_basic

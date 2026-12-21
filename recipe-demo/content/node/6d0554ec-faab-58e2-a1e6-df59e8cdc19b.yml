@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6d0554ec-faab-58e2-a1e6-df59e8cdc19b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    70dfe1d5-78bd-586c-9831-cd217c0edc7c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '3:45 pm'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-3-45-pm
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Friday
+  fw_row_list:
+    -
+      entity: 70dfe1d5-78bd-586c-9831-cd217c0edc7c
+  fw_row_text:
+    -
+      value: '<p><b>Ingrid Halvorsen</b> in Maas Hall: Twelve Years of One Monolith.</p>'
+      format: fw_full

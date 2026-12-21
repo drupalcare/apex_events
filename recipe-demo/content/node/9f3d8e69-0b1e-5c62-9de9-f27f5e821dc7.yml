@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9f3d8e69-0b1e-5c62-9de9-f27f5e821dc7
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do I get there by metro?'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-do-i-get-there-by-metro
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Take line D or E to Wilhelminaplein, 7 minutes from Rotterdam Centraal. Het Baken is a 4-minute walk from the station.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How do I get there by metro?'

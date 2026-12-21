@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 06407f21-d3b6-5292-9084-a355b5387686
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-talk-cost-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-talk-cost-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26683
+  status:
+    -
+      value: true

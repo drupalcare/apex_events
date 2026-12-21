@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a4516b5f-6083-54d0-b4ae-3e7ca261e653
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    03f4439d-1879-50f4-a017-3675911a2b75: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Every proposal hears back'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-every-proposal-hears-back
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Apr 9'
+  fw_row_kicker:
+    -
+      value: Speakers
+  fw_row_list:
+    -
+      entity: 03f4439d-1879-50f4-a017-3675911a2b75
+  fw_row_text:
+    -
+      value: '<p>Everyone who sent a proposal gets an answer by this date, whether the talk is in or not.</p>'
+      format: fw_basic

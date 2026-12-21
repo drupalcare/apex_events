@@ -1,0 +1,927 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 754feb94-ea6d-5bc9-a683-9460b793cbc2
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    31eaa9e5-6f05-51ac-a1dd-8f2628e1578e: node
+    8db778e5-dfc6-510a-bc19-1968cf33032a: node
+    f8d85c12-f918-577b-88db-3b38f2f1f107: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Venue and travel'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-venue
+  path:
+    -
+      alias: /venue-and-travel
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"How to reach Het Baken Congress Center in Rotterdam by metro, train, plane or car, and what you find in the building."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 288aa125-28a7-500b-9d3e-36c8342fc5ad
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A 1930s shipping terminal on the south bank of the Maas in Rotterdam, converted in 2016. All four halls are in this one building.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Plan your trip'
+              options: {  }
+              target_uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+              uri: 'internal:/accommodation'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-venue-terminal-a5edda'
+          pb_content_title:
+            -
+              value: 'Het Baken Congress Center'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: deadfc5f-2671-5368-9322-1f89408305e1
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cfef8058-296e-52bc-af09-f39ba473b8ac
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 21b40d9a-d9b7-5838-bd0d-6c1e5d754919
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>A 4-minute walk</b></p><p>Take line D or E to Wilhelminaplein. It is 7 minutes from Rotterdam Centraal, and the route is step-free from the platform to every room.</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'By metro'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: dcf676aa-f6d8-576f-831e-cc4b93571786
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-route-metro-400cb3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'By metro'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1c2fc723-79fe-5c29-8eec-ee801fe5576a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c54fee04-483c-5411-9ea7-5d3648f12db5
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>To Rotterdam Centraal</b></p><p>Every long-distance train to the city stops at Rotterdam Centraal. Change there to metro line D or E, 7 minutes from Wilhelminaplein.</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'By train'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 564454d0-3b38-5715-9a58-ecdd74a85a12
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-route-train-53ab67'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'By train'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 87ac2882-ce99-5c69-b58d-23179154699c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1627108c-729e-51fc-b06b-81897e35284c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Land at Schiphol or Rotterdam</b></p><p>Direct trains run from Amsterdam Schiphol to Rotterdam Centraal. Rotterdam The Hague Airport is closer, and a city bus takes you to Centraal.</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'By air'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 581ca470-c0e5-5389-acfd-58662f9a5950
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-route-air-4d5856'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'By air'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 33353d04-b690-506b-aeb5-c3f5ed4bf19a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d5784015-7e4c-5ee9-ad70-b028f204d961
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p><b>Park outside, ride in</b></p><p>Parking by the river is scarce. Leave the car at the Slinge park and ride in the south of the city, then take metro line D or E to Wilhelminaplein.</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'By car'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a635c0fc-169b-5569-8a38-fc1c4eaf3b23
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-route-car-4976cc'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-tabs-travel-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'By car'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Getting there'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 352f9ccd-c0b5-53c1-be30-9fd52121d2b5
+          bundle: wg_spec_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--spec hx-sc-facts-widget-spec'
+          wg_content_spec_items:
+            -
+              term: 'Four halls'
+              description: 'Maas Hall, Willems Hall, the Delta Room and the Kop Room hold the talks, and Maas Hall holds the keynotes.'
+            -
+              term: 'Studio 1'
+              description: 'The room for the workshops, with laptops out and 40 seats.'
+            -
+              term: 'Step-free route'
+              description: 'From the metro platform at Wilhelminaplein to every room in the building.'
+            -
+              term: Doors
+              description: 'Open at 8:00 am on all three days. The opening keynote is at 9:30 am on Wednesday, September 22.'
+            -
+              term: 'Expo Hall'
+              description: 'Lunch lasts 90 minutes, and the speakers keep an open table here every afternoon.'
+            -
+              term: 'The building'
+              description: 'A 1930s shipping terminal on the south bank of the Maas, converted in 2016.'
+          wg_content_spec_title:
+            -
+              value: 'The building in six facts'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eeabada7-0807-5cdd-8642-3e3c7ec220d0
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1ba3379d-f12e-5761-90ab-c708b0289a8f
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f75cc0a8-824e-5347-b9c1-57b5c33847c3
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The largest of the four halls. Both the opening and the closing keynote are given on this stage.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-venue-maas-hall-718592'
+                          pb_content_title:
+                            -
+                              value: 'Maas Hall'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-gallery-venue-i1-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fd1ac156-e1a2-524f-9ad0-bce4d11c358c
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8d424e1e-21cb-5006-a071-96847d80ebf4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Meet the sponsors at their stands, take the 90-minute lunch, and find the speakers at their table in the afternoon.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-venue-expo-256abc'
+                          pb_content_title:
+                            -
+                              value: 'The Expo Hall'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-gallery-venue-i2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bb4953ec-8065-58ac-be62-994313ce62d2
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bb5b51d4-2355-5fd9-82e7-85ae61b7bb28
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Wilhelminaplein station is a 4-minute walk away. There is no step between the platform and any room.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-venue-metro-792b76'
+                          pb_content_title:
+                            -
+                              value: 'Step-free from the metro'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-venue-gallery-venue-i3-i1
+          pb_content_title:
+            -
+              value: 'Inside and around it'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: dot_play
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-slideshow pb-sl-slideshow--image hx-sc-gallery-slideshow-image'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: false
+          pb_display_slide_play_stop:
+            -
+              value: 6000
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4024bbfc-a10f-5612-a00a-dc4e9a5667bf
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Next stops'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bb7fc77c-d787-5105-8d0f-55d5e5bd1bca
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Where to sleep'
+                  pb_content_link_section_url:
+                    -
+                      title: Hotels
+                      options: {  }
+                      target_uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+                      uri: 'internal:/accommodation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-venue-links-next-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 71c1b8cc-8b7a-5c76-9735-a245a976c900
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Before you travel'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Know before you go'
+                      options: {  }
+                      target_uuid: 8db778e5-dfc6-510a-bc19-1968cf33032a
+                      uri: 'internal:/faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-venue-links-next-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cb4ef43a-8d26-5595-8694-5c4933aa9349
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Book your place'
+                  pb_content_link_section_url:
+                    -
+                      title: Tickets
+                      options: {  }
+                      target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+                      uri: 'internal:/tickets-register'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-venue-links-next-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2e2956f7-206f-54a9-bbe9-522918d188b6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Ask a person'
+                  pb_content_link_section_url:
+                    -
+                      title: Contact
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-venue-links-next-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

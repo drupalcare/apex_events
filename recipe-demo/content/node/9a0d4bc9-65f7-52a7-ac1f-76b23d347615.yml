@@ -1,0 +1,2024 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9a0d4bc9-65f7-52a7-ac1f-76b23d347615
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+    6e80c822-0c76-5ab5-ad42-fb7d25a6e0e5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Speakers
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-speakers
+  path:
+    -
+      alias: /speakers
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Meet the 38 speakers confirmed for APEX Events 2027 in Rotterdam: four keynotes, the talks of each day and the open call for proposals."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a2eed8f-e137-5c3f-89dc-0c735db2aec5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2095b37a-0a41-5fac-9d74-e04d21e7a73d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-speakers-stage-d83db2'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-pagehead-speakers-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 746f96b5-1312-53ed-ba90-6e7472841624
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>So far, 38 speakers are confirmed for 60 sessions, and nine of them have never spoken at a conference before.</p><p>The rest are chosen from <a href="/call-for-speakers">the open call</a>, which closes on Sunday, March 7, 2027. Everyone who sends a proposal hears back by April 9.</p><p><b>38</b> speakers confirmed</p><p><b>4</b> keynotes</p><p><b>9</b> first-time speakers</p><p><b>4</b> tracks</p>'
+                      format: fw_full
+                  pb_content_title:
+                    -
+                      value: Speakers
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-pagehead-speakers-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 90dd401a-1858-504d-a506-3aba17e49e4c
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 428785c7-3434-529f-b318-e63634e39103
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The Cost of Everything</p><p>Opening keynote. Principal Engineer at Velmarrow Cloud, Lagos.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_events:events-speaker-osei-53b28a'
+                  pb_content_title:
+                    -
+                      value: 'Dr. Ngozi Adeleke'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-team-keynotes-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a006e58-8848-5489-b215-6b56a09659f8
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Accessible by Default, Not by Audit</p><p>Keynote. Design Systems Lead at Banca Sereno, Milan.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_events:events-speaker-marchetti-317110'
+                  pb_content_title:
+                    -
+                      value: 'Lucia Marchetti'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-team-keynotes-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7768eda9-1d23-59da-9fd6-2290bcd7c704
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Small Models, Sharp Edges</p><p>Keynote. Head of Data Platform at Rakuwa, Tokyo.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_events:events-speaker-nakamura-963378'
+                  pb_content_title:
+                    -
+                      value: 'Kenji Nakamura'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-team-keynotes-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ddc0faac-8a39-53ce-9a56-86d25980960a
+                  bundle: icon_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Twelve Years of One Monolith</p><p>Closing keynote. Chief Technology Officer at Nordvik Rail, Oslo.</p>'
+                      format: fw_basic
+                  pb_content_gms_fill:
+                    -
+                      value: false
+                  pb_content_gms_grade:
+                    -
+                      value: 0
+                  pb_content_gms_icon_color:
+                    -
+                      value: '#212121'
+                  pb_content_gms_icon_font_size:
+                    -
+                      value: 5
+                  pb_content_gms_icon_name:
+                    -
+                      value: star
+                  pb_content_gms_optical_size:
+                    -
+                      value: 48
+                  pb_content_gms_style:
+                    -
+                      value: outlined
+                  pb_content_gms_weight:
+                    -
+                      value: 400
+                  pb_content_svg_icon:
+                    -
+                      value: 'apex_events:events-speaker-halvorsen-c16e6b'
+                  pb_content_title:
+                    -
+                      value: 'Ingrid Halvorsen'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-team-keynotes-i4
+          pb_content_title:
+            -
+              value: 'The four keynotes'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--icon-cards hx-sc-features-grid-icon-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d3928087-4f0c-5216-bb22-8dab10eaf0c4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>All four are in Maas Hall. Turn a row to see who is on.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'When they speak'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 432a90d5-92ba-540d-aa50-bcb2a13988fe
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_events:events-keynote-hall-1c26da'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 53c88b30-80ac-5e8d-ba51-f546d9230fc0
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_timeline_keynotes
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-board
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e1862f0f-37b4-5950-9f38-640d8ed4b5d3
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3dcar_lheight:
+            -
+              value: '500'
+          pb_content_3dcar_sheight:
+            -
+              value: '450'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e89214e8-ae3f-5e4a-b634-cf4425521d71
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What teams run, what it costs and what woke them up at night.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                      uri: 'internal:/program'
+                  pb_content_image_link_title:
+                    -
+                      value: 'See the program'
+                  pb_content_kicker:
+                    -
+                      value: 'Track 1'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_events:events-track-platform-08e65e'
+                  pb_content_title:
+                    -
+                      value: 'Platform and Infrastructure'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-features-tracks-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21e9487b-eadf-5677-8e48-715932c35974
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Pipelines, warehouses and the quiet work of keeping numbers true.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                      uri: 'internal:/program'
+                  pb_content_image_link_title:
+                    -
+                      value: 'See the program'
+                  pb_content_kicker:
+                    -
+                      value: 'Track 2'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_events:events-track-data-ad30aa'
+                  pb_content_title:
+                    -
+                      value: 'Data and Machine Learning'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-features-tracks-i2
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 77392c61-9189-57e5-978d-2f75b2a721a0
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Design systems, forms, and access built in from the start.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                      uri: 'internal:/program'
+                  pb_content_image_link_title:
+                    -
+                      value: 'See the program'
+                  pb_content_kicker:
+                    -
+                      value: 'Track 3'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_events:events-track-interface-b2a857'
+                  pb_content_title:
+                    -
+                      value: 'Interface and Accessibility'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-features-tracks-i3
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3ff3a5d3-ab13-5290-9843-313f6f616fa3
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Incident review, on-call, hiring and how teams really work.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                      uri: 'internal:/program'
+                  pb_content_image_link_title:
+                    -
+                      value: 'See the program'
+                  pb_content_kicker:
+                    -
+                      value: 'Track 4'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_events:events-track-practice-010016'
+                  pb_content_title:
+                    -
+                      value: 'Practice and Craft'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-features-tracks-i4
+                  pb_display_hero:
+                    -
+                      value: pb__ds_middle
+          pb_content_title:
+            -
+              value: 'Four tracks to speak in'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__768
+          pb_display_3d_car_style:
+            -
+              value: coverflow
+          pb_display_3d_play_stop:
+            -
+              value: 7000
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--3d-carousel-portfolio hx-sc-band-three-d-carousel-portfolio'
+          pb_display_width:
+            -
+              value: pb__pmw_100
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7076f812-72a2-55c0-a1b2-4d9f4cb2b001
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>These 13 speakers, plus the four keynote speakers, already have a day and a room. The other 21 get theirs when the full schedule is published on May 4, 2027.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Who speaks on which day'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 99aa8f45-5de3-5ac9-9db4-06b2c7e6afd5
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e54f6243-0304-51f1-a7b2-f8772167f28a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e576965a-30e0-534a-9dd5-1290f47176de
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Wednesday, September 22</h3>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 72b6ed07-384a-51e8-a977-36e0761f0667
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff site reliability engineer at a freight company, Casablanca</p><p><b>Rolling Back at 3am</b></p><p>11:00 am, Maas Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-benali-469ec6'
+                          pb_content_title:
+                            -
+                              value: 'Fatima Benali'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8b2d8558-0129-5e5f-abc8-75ed4387c7d9
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Principal data engineer at a retail group, Prague</p><p><b>Your Warehouse Is a Queue</b></p><p>11:00 am, Willems Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-novak-ea2a2c'
+                          pb_content_title:
+                            -
+                              value: 'Petr Novak'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: edf41683-2cad-528e-b6e5-99b8695ebb2d
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Front-end architect at a media company, Lisbon</p><p><b>The Component Nobody Uses</b></p><p>11:00 am, Delta Room</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-duarte-e94ff6'
+                          pb_content_title:
+                            -
+                              value: 'Rafael Duarte'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cae051a5-72bc-5be2-81ab-44a7f5b094f9
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Head of Engineering at Paywenlow, Stockholm</p><p><b>Estimates Are a Conversation</b></p><p>11:00 am, Kop Room</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-lindqvist-e20a8c'
+                          pb_content_title:
+                            -
+                              value: 'Nora Lindqvist'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i5
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1f1550cc-c75a-5ef6-9b8f-3329eaf50158
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff engineer at Norrvind Systems, Hamburg</p><p><b>Boring Kubernetes</b></p><p>11:55 am, Maas Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-vogel-4200fa'
+                          pb_content_title:
+                            -
+                              value: 'Marcus Vogel'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i6
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b95e3d87-00f8-5b4b-b839-1db21c846bac
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Engineering manager at a health service, Johannesburg</p><p><b>The On-call Rota Nobody Dreads</b></p><p>2:05 pm, Kop Room</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-mbeki-6a9d37'
+                          pb_content_title:
+                            -
+                              value: 'Grace Mbeki'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i1-i7
+                  pb_content_tab_name:
+                    -
+                      value: 'Wednesday, Sep 22'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f907f80f-0d1a-5464-ba60-9fb1a455286f
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8ca40004-da33-58b9-bc18-05436960c2f9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Thursday, September 23</h3>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e944af71-2aa9-5f22-9e6c-f28c11a963df
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Machine learning infrastructure lead at Quillhaven AI, Vancouver</p><p><b>Feature Stores Without the Store</b></p><p>10:15 am, Willems Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-chen-dd2255'
+                          pb_content_title:
+                            -
+                              value: 'Mei Chen'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e482c5c9-b869-5141-a8e9-412f0b0b7dea
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Accessibility engineer at a public agency, Cardiff</p><p><b>Two Hundred Forms, One Error Summary</b></p><p>11:15 am, Delta Room</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-rahman-6ac7b8'
+                          pb_content_title:
+                            -
+                              value: 'Aisha Rahman'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i2-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 65909c7a-56a4-5c8e-a644-a9510c69a7b4
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Platform lead at a bank, Istanbul</p><p><b>Cutting the Bill in Half Without Cutting the Service</b></p><p>1:45 pm, Maas Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-demir-94dd6d'
+                          pb_content_title:
+                            -
+                              value: 'Yusuf Demir'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i2-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7536fdf2-c985-52e4-b39b-6231f50a8dc2
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff engineer at a haulage company, Berlin</p><p><b>Writing the Postmortem Nobody Skips</b></p><p>2:40 pm, Kop Room</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-brandt-69f84f'
+                          pb_content_title:
+                            -
+                              value: 'Oliver Brandt'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i2-i5
+                  pb_content_tab_name:
+                    -
+                      value: 'Thursday, Sep 23'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f44473a-bc00-5f83-9246-ca7219c3c03d
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: dc4168ea-4460-5b14-9cf1-725552496efc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Friday, September 24</h3>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f4636554-011b-56ab-ad27-2520cbbb6ea1
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Database reliability engineer at a mapping company, Apeldoorn</p><p><b>Ten Years of One Database</b></p><p>9:00 am, Willems Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-devries-cb0a7e'
+                          pb_content_title:
+                            -
+                              value: 'Sanne de Vries'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fde30ed2-57a0-5675-aba5-2caf470413e8
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Security engineer at Brackwater Security, Warsaw</p><p><b>Supply Chain Attacks Are Boring Now</b></p><p>10:15 am, Maas Hall</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-wozniak-bd1b67'
+                          pb_content_title:
+                            -
+                              value: 'Tomasz Wozniak'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e4900b2f-beed-5766-98c5-70518df5bc33
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Head of Research at Ordivane Labs, Beirut</p><p><b>Plain Language Is an Engineering Problem</b></p><p>11:15 am, Delta Room</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-nassar-c08913'
+                          pb_content_title:
+                            -
+                              value: 'Leila Nassar'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i3-i4
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e909003b-c58a-5e79-9e80-4b95c71132bd
+                          bundle: icon_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff engineer at Norrvind Systems, Hamburg</p><p><b>Workshop: Load Testing You Will Repeat</b></p><p>1:30 pm, Studio 1</p>'
+                              format: fw_full
+                          pb_content_gms_fill:
+                            -
+                              value: false
+                          pb_content_gms_grade:
+                            -
+                              value: 0
+                          pb_content_gms_icon_color:
+                            -
+                              value: '#212121'
+                          pb_content_gms_icon_font_size:
+                            -
+                              value: 5
+                          pb_content_gms_icon_name:
+                            -
+                              value: star
+                          pb_content_gms_optical_size:
+                            -
+                              value: 48
+                          pb_content_gms_style:
+                            -
+                              value: outlined
+                          pb_content_gms_weight:
+                            -
+                              value: 400
+                          pb_content_svg_icon:
+                            -
+                              value: 'apex_events:events-speaker-vogel-4200fa'
+                          pb_content_title:
+                            -
+                              value: 'Marcus Vogel'
+                          pb_content_title_tag:
+                            -
+                              value: h4
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-speakers-tabs-speakers-2-i3-i5
+                  pb_content_tab_name:
+                    -
+                      value: 'Friday, Sep 24'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text hx-sc-tabs-text-top'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: efae59da-3447-5faa-9f19-058ee30047ad
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ul><li>Platform and Infrastructure</li><li>Data and Machine Learning</li><li>Interface and Accessibility</li><li>Practice and Craft</li></ul>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bb548e39-3c9b-5e2a-8503-1c7d144f2fcf
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d66af7b6-1865-524e-930b-8cbaa694a6cd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The call for speakers is open until Sunday, March 7, 2027, at 11:59 pm in Rotterdam. The date is never extended.</p><p>Send a 40-minute talk, a 90-minute workshop or a five-minute lightning talk. You need no slides and no employer behind you. Reviewers read every proposal without a name, a company or a photo.</p><p>Every accepted speaker gets a free ticket, travel up to 400 euros within Europe, two hotel nights and, for first-time speakers, a mentor.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Send a proposal'
+                      options: {  }
+                      target_uuid: 6e80c822-0c76-5ab5-ad42-fb7d25a6e0e5
+                      uri: 'internal:/call-for-speakers'
+                  pb_content_title:
+                    -
+                      value: 'Speak at APEX Events'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-speakers-cta-call-i1
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-background-side-sheet hx-sc-band-image-background-side-sheet'
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_min_height:
+            -
+              value: 480
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_events:events-podium-380688'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

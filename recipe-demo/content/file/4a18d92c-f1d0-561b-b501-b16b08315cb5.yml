@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4a18d92c-f1d0-561b-b501-b16b08315cb5
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-watch-cache-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-watch-cache-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15986
+  status:
+    -
+      value: true

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82c003c1-5dd1-5399-9171-32c318b827a9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    867f2e8f-c6a6-507c-857d-13adac3b0aac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Until Aug 20'
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-until-aug-20
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Hotel block'
+  fw_row_list:
+    -
+      entity: 867f2e8f-c6a6-507c-857d-13adac3b0aac
+  fw_row_text:
+    -
+      value: '<p><b>Friday, August 20, 2027.</b> The block for attendees closes that day.</p>'
+      format: fw_full

@@ -1,0 +1,686 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 87a9be81-2b5f-52af-b6a4-bfa80b4c3956
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    68da8881-1703-54bc-8674-9da41990421f: node
+    cf2cd0fc-19e4-57c7-a9e5-d88f670492d2: file
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Forms for People in a Hurry'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-last-year-three
+  path:
+    -
+      alias: /watch/last-year-recording-three
+      langcode: en
+  apex_author:
+    -
+      entity: 68da8881-1703-54bc-8674-9da41990421f
+  apex_featured_image:
+    -
+      alt: 'Aisha Rahman at a lectern beside a form with one field marked in red'
+      title: ''
+      width: 1600
+      height: 900
+      entity: cf2cd0fc-19e4-57c7-a9e5-d88f670492d2
+  apex_resource_type:
+    -
+      value: video
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d67489ed-bc25-531b-aa5d-39cea17111b5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ca458bbc-9aa2-5229-a115-64587417252f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-watch-forms-02a031'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-last-year-three-the-talk-as-a-still-drawing-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f38a6bd-14a6-5b29-abe2-40f10256c047
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Aisha Rahman, 27 minutes. Given at APEX Events 2026.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      uri: 'internal:#transcript'
+                      title: 'Read the transcript'
+                      options: {  }
+                  pb_content_title:
+                    -
+                      value: 'Forms for People in a Hurry'
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-last-year-three-the-talk-as-a-still-drawing-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4ce937c4-2913-5fdc-ad59-472190b6f00c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p id="transcript">Thank you. I want to start with a form that had forty-one fields. Forty people filled it in while we watched, and nobody finished it without stopping at least twice.</p><p>We did not ask them what they thought. We watched where the pen slowed down, where the face changed, and where somebody went to find a document that was not on the desk.</p><p>Half of the questions were there because another office wanted the answer, not because the person needed to give it. So we asked that office whether it still did.</p><p>We kept what the city needed to act, and we put the rest on a second page, optional, after the main work was done.</p><p>The form is now shorter, and people finish it. The next time someone adds a field, we ask one thing: who will read the answer, and what will they do with it?</p>'
+              format: fw_full
+          pb_content_title:
+            -
+              value: Transcript
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0b2dbee6-af51-5ba5-88cc-dc7680f9eea6
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 49d7105a-2b71-52f4-9027-fc37751ae656
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 51840978-5708-59c9-bfff-d3067a63a7c8
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A city office watched forty people fill in the same form and wrote down every place they stopped. Aisha Rahman describes what the team removed, what it moved and what it kept.</p><p>You will leave with one rule for any form: for every field, name the person who will read the answer.</p><p>In 2027 she is back with Two Hundred Forms, One Error Summary, on Thursday, September 23.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the program'
+                              options: {  }
+                              target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                              uri: 'internal:/program'
+                          pb_content_title:
+                            -
+                              value: 'Forty people, one form'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-last-year-three-summary-minutes-and-slides-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ce337adc-91be-5ac8-8b9f-e31d6c1bee88
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-speaker-rahman-6ac7b8'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-last-year-three-summary-minutes-and-slides-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Summary
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0b4393c3-75ea-54a5-8e6e-6690822e4c24
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: db75d5e1-5e95-5ce4-ba3f-f54ebf13f01a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<h3>Where each part starts</h3><p>What the talk covers, by minute</p><dl><dt>0:00</dt><dd>A form with forty-one fields</dd><dt>4:30</dt><dd>What forty people did, and where they stopped</dd><dt>11:45</dt><dd>Questions that were there for someone else</dd><dt>18:20</dt><dd>One page that matters, one that can wait</dd><dt>23:15</dt><dd>Questions from the hall</dd></dl>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-last-year-three-summary-minutes-and-slides-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1a146585-7884-5766-945b-b7e14c6ea842
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-podium-380688'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-last-year-three-summary-minutes-and-slides-i2-i3
+                  pb_content_tab_name:
+                    -
+                      value: 'Minute by minute'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b8618eec-a1a0-5386-bf6f-683d783bd685
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 48286915-527b-5af7-bcc8-855e544f8998
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The slides hold the form before and after, a map of where people stopped and the question the team now asks of every new field.</p><p>They are short and mostly pictures, so they can be read without the talk.</p><p>To ask for a copy in another format, write to us.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'write to us'
+                              options: {  }
+                              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                              uri: 'internal:/contact'
+                          pb_content_title:
+                            -
+                              value: 'Eighteen slides'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-last-year-three-summary-minutes-and-slides-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bc58fa55-306b-5dd9-a6bf-8a15719b5d40
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-keynote-hall-1c26da'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-last-year-three-summary-minutes-and-slides-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Slides
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'About this talk'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2d0901b7-3bab-5c1a-baa2-6875f500aab0
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7b9a0f00-08d2-51fb-b98b-b4791d480850
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/watch/the-deploy-that-took-four-days">The Deploy That Took Four Days</a></h3><p>Fatima Benali, 38 minutes</p><p>A release that should have taken ten minutes ran from Monday to Thursday. Hour by hour, what was tried and what finally worked.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-watch-deploy-5cd841'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-last-year-three-more-talks-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d5000079-02bc-506f-85e8-f414625c1c1c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/watch/last-year-recording-two">The Cache That Lied</a></h3><p>Oliver Brandt, 31 minutes</p><p>Two stores, two answers and one very confident dashboard: how a team found out which number was real.</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-watch-cache-f76c39'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-last-year-three-more-talks-i2
+          pb_content_title:
+            -
+              value: 'More talks from 2026'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4c910fe2-0836-5a6f-99c1-29491f6a4ef4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/watch">All talks from 2026</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+  apex_summary:
+    -
+      value: 'Aisha Rahman on what a city office learned from watching forty people fill in one form, then removing half of it. 27 minutes, captioned, free to watch.'
+  field_meta_tags:
+    -
+      value: '{"description":"Aisha Rahman on what a city office learned from watching forty people fill in one form, then removing half of it. 27 minutes, captioned, free to watch."}'

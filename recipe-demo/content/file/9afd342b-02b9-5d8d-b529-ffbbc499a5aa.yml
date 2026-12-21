@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9afd342b-02b9-5d8d-b529-ffbbc499a5aa
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-talk-rollback-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-talk-rollback-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13341
+  status:
+    -
+      value: true

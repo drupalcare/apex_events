@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 83c30f69-2ffe-5368-a00b-4b5843303575
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-speaker-osei-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-speaker-osei-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 32316
+  status:
+    -
+      value: true

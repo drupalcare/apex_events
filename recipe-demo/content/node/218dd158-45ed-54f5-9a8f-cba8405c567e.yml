@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 218dd158-45ed-54f5-9a8f-cba8405c567e
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I cannot afford a ticket?'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-cannot-afford-a-ticket
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>There are thirty <a href="/scholarships">scholarships</a>, and each one includes travel. Applications close on May 28, 2027.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What if I cannot afford a ticket?'

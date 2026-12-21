@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 68c8e056-93b0-5b00-83ab-bcd647cac746
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    867f2e8f-c6a6-507c-857d-13adac3b0aac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'From 6:30 am'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-from-6-30-am
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Breakfast
+  fw_row_list:
+    -
+      entity: 867f2e8f-c6a6-507c-857d-13adac3b0aac
+  fw_row_text:
+    -
+      value: '<p><b>Served until 10:00 am.</b> The conference doors open at 8:00 am.</p>'
+      format: fw_full

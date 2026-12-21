@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c47f0cc7-ea65-53c2-8072-1bffbacff995
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-hotel-waterkant-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-hotel-waterkant-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20188
+  status:
+    -
+      value: true

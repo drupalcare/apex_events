@@ -1,0 +1,1405 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cae99244-8d4b-5564-b771-d66a96842cb0
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    f8d85c12-f918-577b-88db-3b38f2f1f107: node
+    754feb94-ea6d-5bc9-a683-9460b793cbc2: node
+    31eaa9e5-6f05-51ac-a1dd-8f2628e1578e: node
+    6d28391c-087e-5cab-b480-bd8871f3117e: node
+    0b70d356-9216-54af-94d2-6096d6d2f1e3: node
+    669dc571-e738-583a-a70e-6e8f6bc2ef56: node
+    5b1b6930-22ef-543c-8801-47b58fab7158: node
+    8db778e5-dfc6-510a-bc19-1968cf33032a: node
+    2e2ee725-d653-517a-bffa-29f6d01a1e18: node
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+    ea2bd8b9-c5da-562d-84d9-38bd33101b99: node
+    3b474ab4-2ded-5f62-9ce8-29b0c9457f18: node
+    b48430e6-103b-54e3-854d-033107d00586: node
+    9deec2a3-1647-5e0d-99ca-3ae0acae287d: node
+    119168cd-2864-5a3e-bbed-dade65838a40: node
+    a1cb998f-c704-5f6b-b806-5db1d2fd565f: node
+    9a0d4bc9-65f7-52a7-ac1f-76b23d347615: node
+    b375d1e5-14c2-5cc0-a605-e104e732f0b4: node
+    c4f4b836-1914-5bc4-ad08-b11d182ec37e: node
+    88ae47e1-f0f7-5a28-b152-7a1a17321c53: node
+    8986d569-8510-581b-84a9-6d9086694445: node
+    7346cf71-94df-52d2-98fa-6e6b67fc19bd: node
+    68da8881-1703-54bc-8674-9da41990421f: node
+    6e80c822-0c76-5ab5-ad42-fb7d25a6e0e5: node
+    e54b0dff-4eff-50eb-a9ea-cd6099db674f: node
+    e6ee7f32-830e-5846-a705-87060042a444: node
+    ec4adad4-b4df-5527-88b2-124884c868e6: node
+    7e6defa4-b2d8-55f6-8738-06379537233f: node
+    c2fc3d65-9dfb-5c27-bb3d-5113aec3a6b4: node
+    d295ff5f-fc07-5035-9657-f141aaa42f70: node
+    ebb1488d-967b-5a63-8f5d-fbc0b64088e2: node
+    84c4a867-1c82-5ab9-a398-29bdbdb9f824: node
+    19e01e31-f131-5d6a-ac55-4c205027dd28: node
+    39165c99-7ce2-5548-b123-8bb45fcfac1c: node
+    ac9d4bf1-4c66-52d0-acd9-7fedbe24b51e: node
+    87a9be81-2b5f-52af-b6a4-bfa80b4c3956: node
+    b51c3b5d-de79-59e3-bd20-b338453b7ca1: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    cfcce02e-4871-5ef5-89dd-4f74c86e4aaa: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Site map'
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Events 2027 in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 180a311a-28dc-57ad-9160-464f101c62a5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Events 2027, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Site map'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b15612d2-05f6-590b-a56f-2be886153902
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Attend
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1fdd5615-79c2-5d78-8075-9bd1d0fb9455
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Tickets
+                      options: {  }
+                      target_uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+                      uri: 'internal:/tickets-register'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03c19113-9b10-5f6a-b30d-4e5c66e38043
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Venue and travel'
+                      options: {  }
+                      target_uuid: 754feb94-ea6d-5bc9-a683-9460b793cbc2
+                      uri: 'internal:/venue-and-travel'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5fb07d77-1c5f-5b9e-be72-d4e2f5873bec
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Hotels
+                      options: {  }
+                      target_uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+                      uri: 'internal:/accommodation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eb53921b-02ce-5b2f-a5a4-4a912e8a496d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Hotel Waterkant'
+                      options: {  }
+                      target_uuid: 6d28391c-087e-5cab-b480-bd8871f3117e
+                      uri: 'internal:/accommodation/hotel-waterkant'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2714de59-593a-5578-ace8-c9ab2fd6f8d3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Hotel Oosterhaven'
+                      options: {  }
+                      target_uuid: 0b70d356-9216-54af-94d2-6096d6d2f1e3
+                      uri: 'internal:/accommodation/hotel-oosterhaven'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bcae0eb6-479f-5e2d-9526-e0a601540e22
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Hotel Zuiderlicht'
+                      options: {  }
+                      target_uuid: 669dc571-e738-583a-a70e-6e8f6bc2ef56
+                      uri: 'internal:/accommodation/hotel-zuiderlicht'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8884cf13-3a23-59ad-9d0b-faa361245491
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Hotel Kadepoort'
+                      options: {  }
+                      target_uuid: 5b1b6930-22ef-543c-8801-47b58fab7158
+                      uri: 'internal:/accommodation/hotel-kadepoort'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8f37255e-1b4d-5a72-a0d3-10d9aa2e14ad
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Know before you go'
+                      options: {  }
+                      target_uuid: 8db778e5-dfc6-510a-bc19-1968cf33032a
+                      uri: 'internal:/faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 829467a2-7049-5e97-98dc-0982c2caa35d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Code of Conduct'
+                      options: {  }
+                      target_uuid: 2e2ee725-d653-517a-bffa-29f6d01a1e18
+                      uri: 'internal:/code-of-conduct'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-attend-i9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 358dc2fe-d51b-5d1e-a6ae-1e9ec8c84a70
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Program and speakers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 400d9572-baec-54ae-8623-685aa7f98484
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Program
+                      options: {  }
+                      target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+                      uri: 'internal:/program'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 224b2aba-304e-5077-a7fb-1581e34bcc1e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Cost of Everything'
+                      options: {  }
+                      target_uuid: ea2bd8b9-c5da-562d-84d9-38bd33101b99
+                      uri: 'internal:/program/the-cost-of-everything'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 42283939-2c06-550b-8fa5-63f9f99c427b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Rolling Back at 3am'
+                      options: {  }
+                      target_uuid: 3b474ab4-2ded-5f62-9ce8-29b0c9457f18
+                      uri: 'internal:/program/rolling-back-at-3am'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 251bd9bc-aa9a-5287-bb16-fc839c1c1ccd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Your Warehouse Is a Queue'
+                      options: {  }
+                      target_uuid: b48430e6-103b-54e3-854d-033107d00586
+                      uri: 'internal:/program/your-warehouse-is-a-queue'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 196bc429-994d-5200-8732-9015b1a3a1c8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Component Nobody Uses'
+                      options: {  }
+                      target_uuid: 9deec2a3-1647-5e0d-99ca-3ae0acae287d
+                      uri: 'internal:/program/the-component-nobody-uses'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 24c5f7ae-067a-5039-95ca-a76244b6b220
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Estimates Are a Conversation'
+                      options: {  }
+                      target_uuid: 119168cd-2864-5a3e-bbed-dade65838a40
+                      uri: 'internal:/program/estimates-are-a-conversation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7c5c0fa-e9ec-51a2-a7b8-1118f4e4c1be
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Accessible by Default, Not by Audit'
+                      options: {  }
+                      target_uuid: a1cb998f-c704-5f6b-b806-5db1d2fd565f
+                      uri: 'internal:/program/accessible-by-default'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f056ecf-f544-5569-9e35-eb96ec282aa4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Speakers
+                      options: {  }
+                      target_uuid: 9a0d4bc9-65f7-52a7-ac1f-76b23d347615
+                      uri: 'internal:/speakers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c30caf45-37f0-5c5f-9e39-883d74611dc3
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Dr. Ngozi Adeleke'
+                      options: {  }
+                      target_uuid: b375d1e5-14c2-5cc0-a605-e104e732f0b4
+                      uri: 'internal:/speakers/ngozi-adeleke'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fc63ba0f-4298-5568-91fb-cc7e4fecbf7f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Lucia Marchetti'
+                      options: {  }
+                      target_uuid: c4f4b836-1914-5bc4-ad08-b11d182ec37e
+                      uri: 'internal:/speakers/lucia-marchetti'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf73b7f3-94da-5820-8d1e-dddcf513a862
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Kenji Nakamura'
+                      options: {  }
+                      target_uuid: 88ae47e1-f0f7-5a28-b152-7a1a17321c53
+                      uri: 'internal:/speakers/kenji-nakamura'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i11
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 797341b7-820b-53b6-bf08-d1fe5d5ac219
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ingrid Halvorsen'
+                      options: {  }
+                      target_uuid: 8986d569-8510-581b-84a9-6d9086694445
+                      uri: 'internal:/speakers/ingrid-halvorsen'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i12
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cdcc1a6d-dce2-5795-8501-ab407df3360c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Fatima Benali'
+                      options: {  }
+                      target_uuid: 7346cf71-94df-52d2-98fa-6e6b67fc19bd
+                      uri: 'internal:/speakers/fatima-benali'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i13
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d458a07-8b46-5b30-820b-47cc09c9e850
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Aisha Rahman'
+                      options: {  }
+                      target_uuid: 68da8881-1703-54bc-8674-9da41990421f
+                      uri: 'internal:/speakers/aisha-rahman'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-program-and-speakers-i14
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 00c9593d-3900-505c-9cff-0800665456b7
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Take part'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 31c0bfc8-2e27-57b0-9ea9-8508e147e007
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Call for Speakers'
+                      options: {  }
+                      target_uuid: 6e80c822-0c76-5ab5-ad42-fb7d25a6e0e5
+                      uri: 'internal:/call-for-speakers'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-take-part-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: babbfc1c-de25-5194-acc6-c5fd6cf24c58
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Sponsors
+                      options: {  }
+                      target_uuid: e54b0dff-4eff-50eb-a9ea-cd6099db674f
+                      uri: 'internal:/sponsors'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-take-part-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf028c90-dcea-5836-b857-dce625a45509
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sponsor or exhibit'
+                      options: {  }
+                      target_uuid: e6ee7f32-830e-5846-a705-87060042a444
+                      uri: 'internal:/become-a-sponsor'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-take-part-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7529d65f-b5c1-5465-ae24-4050086b2adc
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Scholarships
+                      options: {  }
+                      target_uuid: ec4adad4-b4df-5527-88b2-124884c868e6
+                      uri: 'internal:/scholarships'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-take-part-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6f503837-9c84-52db-98f5-4ee517bdf71b
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'News and talks'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 629e8758-e5ef-54b1-9a0c-9b6082011938
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: News
+                      options: {  }
+                      target_uuid: 7e6defa4-b2d8-55f6-8738-06379537233f
+                      uri: 'internal:/news'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7676a44-6c74-58e5-8599-fa5d46a571b9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The first 24 sessions are announced'
+                      options: {  }
+                      target_uuid: c2fc3d65-9dfb-5c27-bb3d-5113aec3a6b4
+                      uri: 'internal:/news/first-24-sessions-announced'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3efb6f23-55ef-5464-be67-fe8d2d0414c0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ingrid Halvorsen will close the conference'
+                      options: {  }
+                      target_uuid: d295ff5f-fc07-5035-9657-f141aaa42f70
+                      uri: 'internal:/news/ingrid-halvorsen-closes-the-conference'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c88b10c7-4cd1-53d7-a543-f78c176b789e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The hotel block is open'
+                      options: {  }
+                      target_uuid: ebb1488d-967b-5a63-8f5d-fbc0b64088e2
+                      uri: 'internal:/news/hotel-block-is-open'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8ee0150d-26bb-5b59-bbaa-c70d6f49cd8e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Early bird tickets end March 5'
+                      options: {  }
+                      target_uuid: 84c4a867-1c82-5ab9-a398-29bdbdb9f824
+                      uri: 'internal:/news/early-bird-tickets-end-march-5'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b022c6b1-5e8b-5b08-8d2b-1d21f8e0ea56
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Watch the talks'
+                      options: {  }
+                      target_uuid: 19e01e31-f131-5d6a-ac55-4c205027dd28
+                      uri: 'internal:/watch'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9130d659-9fec-5d83-9ad5-166b8628bd57
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Deploy That Took Four Days'
+                      options: {  }
+                      target_uuid: 39165c99-7ce2-5548-b123-8bb45fcfac1c
+                      uri: 'internal:/watch/the-deploy-that-took-four-days'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2c45fcf2-7bb4-56c0-9b44-175ed3770633
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Recording from 2026 (second sample)'
+                      options: {  }
+                      target_uuid: ac9d4bf1-4c66-52d0-acd9-7fedbe24b51e
+                      uri: 'internal:/watch/last-year-recording-two'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b4aa1c74-6417-57aa-9a09-880ed4554809
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Recording from 2026 (third sample)'
+                      options: {  }
+                      target_uuid: 87a9be81-2b5f-52af-b6a4-bfa80b4c3956
+                      uri: 'internal:/watch/last-year-recording-three'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-and-talks-i9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 55c35330-f880-5d10-a576-81ce87ef13f0
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: About
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7821c4a7-0911-55fc-ab53-399faa58547c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: About
+                      options: {  }
+                      target_uuid: b51c3b5d-de79-59e3-bd20-b338453b7ca1
+                      uri: 'internal:/about'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 68a3b9e9-14c8-5c83-902b-f908c86df7bf
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Contact
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i2
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 88b3c2df-bf5e-56f1-baaf-86db7e49f540
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dc2e59c1-bf5f-5069-b5d4-3ca1b1bbf14c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0d3013fc-bc3b-5c7a-987e-80c4ef1f1d15
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: cfcce02e-4871-5ef5-89dd-4f74c86e4aaa
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 05c59ef6-958b-5d01-b921-3faea1e7cdf8
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Is there a student ticket?'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-is-there-a-student-ticket
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. It costs 95 euros and covers all three days in Rotterdam.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Is there a student ticket?'

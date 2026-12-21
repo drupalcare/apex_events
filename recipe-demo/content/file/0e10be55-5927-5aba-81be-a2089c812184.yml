@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 0e10be55-5927-5aba-81be-a2089c812184
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-speaker-nakamura-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-speaker-nakamura-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 36555
+  status:
+    -
+      value: true

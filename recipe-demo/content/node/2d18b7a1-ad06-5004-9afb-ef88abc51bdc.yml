@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2d18b7a1-ad06-5004-9afb-ef88abc51bdc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    119168cd-2864-5a3e-bbed-dade65838a40: node
+    47c9768d-97a8-57cc-b227-5d56133f6a4d: file
+    24963ad2-502f-55f1-9dc9-eceb5fb2bd0f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Estimates Are a Conversation'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-estimates-are-a-conversation
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Estimates Are a Conversation'
+      options: {  }
+      target_uuid: 119168cd-2864-5a3e-bbed-dade65838a40
+      uri: 'internal:/program/estimates-are-a-conversation'
+  fw_row_image:
+    -
+      alt: 'Two colleagues talking, one with a chart and one with a list'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 47c9768d-97a8-57cc-b227-5d56133f6a4d
+  fw_row_kicker:
+    -
+      value: 'Nora Lindqvist, Wednesday 11:00 am'
+  fw_row_list:
+    -
+      entity: 24963ad2-502f-55f1-9dc9-eceb5fb2bd0f
+  fw_row_text:
+    -
+      value: '<p>A number on its own starts an argument. Here is how to agree on what it stands for.</p>'
+      format: fw_basic

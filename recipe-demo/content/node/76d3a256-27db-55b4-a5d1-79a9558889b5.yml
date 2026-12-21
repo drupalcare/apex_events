@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 76d3a256-27db-55b4-a5d1-79a9558889b5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3b474ab4-2ded-5f62-9ce8-29b0c9457f18: node
+    9afd342b-02b9-5d8d-b529-ffbbc499a5aa: file
+    24963ad2-502f-55f1-9dc9-eceb5fb2bd0f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Rolling Back at 3am'
+  created:
+    -
+      value: 1796022000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-rolling-back-at-3am
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Rolling Back at 3am'
+      options: {  }
+      target_uuid: 3b474ab4-2ded-5f62-9ce8-29b0c9457f18
+      uri: 'internal:/program/rolling-back-at-3am'
+  fw_row_image:
+    -
+      alt: 'A laptop at night showing a clock hand turning back'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 9afd342b-02b9-5d8d-b529-ffbbc499a5aa
+  fw_row_kicker:
+    -
+      value: 'Fatima Benali, Wednesday 11:00 am'
+  fw_row_list:
+    -
+      entity: 24963ad2-502f-55f1-9dc9-eceb5fb2bd0f
+  fw_row_text:
+    -
+      value: '<p>How to undo a bad release at the worst hour of the night, and how to need it less often.</p>'
+      format: fw_basic

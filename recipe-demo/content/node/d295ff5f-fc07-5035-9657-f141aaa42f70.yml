@@ -1,0 +1,412 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d295ff5f-fc07-5035-9657-f141aaa42f70
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    48a48b0d-104e-5f75-b70d-db9029980d81: taxonomy_term
+    d0e8959e-0d4e-571f-90b0-0c4dab765af3: file
+    148da24b-73a3-555b-851f-5fe9d499c21f: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    7e6defa4-b2d8-55f6-8738-06379537233f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ingrid Halvorsen will close the conference'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-ingrid-conference
+  path:
+    -
+      alias: /news/ingrid-halvorsen-closes-the-conference
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>November 17, 2026. The Chief Technology Officer of Nordvik Rail gives Twelve Years of One Monolith on Friday, September 24 at 3:45 pm.</p><h2>Who is closing</h2><p>Ingrid Halvorsen is the Chief Technology Officer at Nordvik Rail in Oslo. She gives the closing keynote in Maas Hall on Friday, September 24, at 3:45 pm. It runs 45 minutes, then 15 minutes of questions.</p><p>It is the last talk of the conference, so the hall will be full of people who have spent three days listening.</p><h2>What she will talk about</h2><p>Her talk is called Twelve Years of One Monolith. For twelve years her team has looked after one large system that the railway runs on. She will describe what it takes to keep such a system healthy, and when the right choice is to leave it alone.</p><p>Nothing else is on at that hour, so you will not have to choose.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 48a48b0d-104e-5f75-b70d-db9029980d81
+  apex_featured_image:
+    -
+      alt: 'Ingrid Halvorsen beside a tall standing stone'
+      title: ''
+      width: 1600
+      height: 1091
+      entity: d0e8959e-0d4e-571f-90b0-0c4dab765af3
+  apex_published_date:
+    -
+      value: '2026-11-17T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 277496b5-9af5-5561-bd8a-9720784d4373
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>November 17, 2026. The Chief Technology Officer of Nordvik Rail gives Twelve Years of One Monolith on Friday, September 24 at 3:45 pm.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Nov 17, 2026'
+          pb_content_link:
+            -
+              title: 'See the program'
+              options: {  }
+              target_uuid: 148da24b-73a3-555b-851f-5fe9d499c21f
+              uri: 'internal:/program'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-news-keynote-5e3ec0'
+          pb_content_title:
+            -
+              value: 'Ingrid Halvorsen will close the conference'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4e38e79c-e4a7-5aa7-b807-90a6259c3257
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 11a51105-b353-51ac-89ba-554aadf2d9c0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-podium-380688'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ingrid-conference-story-beside-the-facts-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 428cdd04-3034-5ff5-920d-77de70d4d3b2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Published</strong><br>November 17, 2026</p><p><strong>Who it concerns</strong><br>Anyone planning which days to attend</p><p><a href="/speakers/ingrid-halvorsen">Meet Ingrid Halvorsen</a></p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ingrid-conference-story-beside-the-facts-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4074185-65e8-51f7-be35-ec0fe31398c1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ingrid Halvorsen is the Chief Technology Officer at Nordvik Rail in Oslo. She gives the closing keynote in Maas Hall on Friday, September 24, at 3:45 pm. It runs 45 minutes, then 15 minutes of questions.</p><p>It is the last talk of the conference, so the hall will be full of people who have spent three days listening.</p><ul><li><a href="/speakers/ingrid-halvorsen">closing keynote</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who is closing'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ingrid-conference-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3d3b2db4-a1e2-58f4-afb9-8956c27e0e49
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Her talk is called Twelve Years of One Monolith. For twelve years her team has looked after one large system that the railway runs on. She will describe what it takes to keep such a system healthy, and when the right choice is to leave it alone.</p><p>Nothing else is on at that hour, so you will not have to choose.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What she will talk about'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ingrid-conference-story-beside-the-facts-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4198c7ec-8ac7-540b-ab3f-98766689b367
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>March 7, 2027: the call for speakers closes at 11:59 pm in Rotterdam</li><li>April 9: everyone who sent a proposal has heard back</li><li>May 4: the full schedule is published, with a day, a time and a room for all 60 sessions</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What happens next'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ingrid-conference-story-beside-the-facts-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 963c0b3b-9d26-539a-ba66-7f861a2a5df9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write to the people who put the program together.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'More news'
+              options: {  }
+              target_uuid: 7e6defa4-b2d8-55f6-8738-06379537233f
+              uri: 'internal:/news'
+          pb_content_title:
+            -
+              value: 'Still have a question?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'The Chief Technology Officer of Nordvik Rail gives Twelve Years of One Monolith on Friday, September 24 at 3:45 pm.'
+  field_meta_tags:
+    -
+      value: '{"description":"Ingrid Halvorsen, Chief Technology Officer at Nordvik Rail in Oslo, will give the closing keynote at APEX Events 2027 on Friday, September 24, at 3:45 pm."}'

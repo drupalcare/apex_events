@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4c154001-c96d-5aee-8a9e-a88f4e14439d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    11f8d6b6-5155-54fa-a327-40ad4bd08e3a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Maas Hall'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-maas-hall
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Room
+  fw_row_list:
+    -
+      entity: 11f8d6b6-5155-54fa-a327-40ad4bd08e3a
+  fw_row_text:
+    -
+      value: '<p><b>The largest hall,</b> step-free from the metro. Doors open at 8:00 am.</p>'
+      format: fw_full

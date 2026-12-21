@@ -1,0 +1,412 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ebb1488d-967b-5a63-8f5d-fbc0b64088e2
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    05315601-014b-57f5-8f08-a99b3dc772d1: taxonomy_term
+    c47f0cc7-ea65-53c2-8072-1bffbacff995: file
+    31eaa9e5-6f05-51ac-a1dd-8f2628e1578e: node
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    7e6defa4-b2d8-55f6-8738-06379537233f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The hotel block is open'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-hotel-block-open
+  path:
+    -
+      alias: /news/hotel-block-is-open
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>November 10, 2026. Attendees can book at four partner hotels near Het Baken. The block closes on August 20, 2027.</p><h2>Four hotels, all close</h2><p>The block runs at four partner hotels, all within a 12-minute walk of Het Baken. Hotel Kadepoort is 4 minutes away, Hotel Waterkant 5, Hotel Oosterhaven 8 and Hotel Zuiderlicht 12.</p><p>They differ in feel. Waterkant sits on the quay, Oosterhaven is an old harbor warehouse, Zuiderlicht is on a street with trees, and Kadepoort stands beside the metro.</p><h2>How to book</h2><p>Say that you are coming to APEX Events when you book, and ask for the APEX Events block. The block for attendees closes on Friday, August 20, 2027.</p><p>If you cannot find the answer on the hotel pages, write to us.</p><h2>Getting from the station</h2><p>From Rotterdam Centraal, take metro line D or E to Wilhelminaplein. The ride takes 7 minutes, and all four hotels and Het Baken are on that side of the river.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 05315601-014b-57f5-8f08-a99b3dc772d1
+  apex_featured_image:
+    -
+      alt: 'A red brick hotel under a gable roof, on a quay with a boat'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: c47f0cc7-ea65-53c2-8072-1bffbacff995
+  apex_published_date:
+    -
+      value: '2026-11-10T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8519d74e-f309-5023-86c9-11f571bf09c5
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>November 10, 2026. Attendees can book at four partner hotels near Het Baken. The block closes on August 20, 2027.</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Nov 10, 2026'
+          pb_content_link:
+            -
+              title: 'See the four hotels'
+              options: {  }
+              target_uuid: 31eaa9e5-6f05-51ac-a1dd-8f2628e1578e
+              uri: 'internal:/accommodation'
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-hotel-waterkant-c4d942'
+          pb_content_title:
+            -
+              value: 'The hotel block is open'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 91633bc2-053c-539e-bca3-4a52fc1ba055
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b4a9f1d6-acda-5d38-a4d1-e6e8d26fd4b3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_events:events-hotel-night-c5ddfd'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hotel-block-open-story-beside-the-facts-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df8caf16-24bc-5fdb-b776-a618b8cc3576
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Published</strong><br>November 10, 2026</p><p><strong>Who it concerns</strong><br>Anyone who needs a room in Rotterdam during the conference</p><p><a href="/accommodation">See the four hotels</a></p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hotel-block-open-story-beside-the-facts-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 75afb541-cde3-52a5-9b69-7f236e93d238
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The block runs at four partner hotels, all within a 12-minute walk of Het Baken. Hotel Kadepoort is 4 minutes away, Hotel Waterkant 5, Hotel Oosterhaven 8 and Hotel Zuiderlicht 12.</p><p>They differ in feel. Waterkant sits on the quay, Oosterhaven is an old harbor warehouse, Zuiderlicht is on a street with trees, and Kadepoort stands beside the metro.</p><ul><li><a href="/accommodation">four partner hotels</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Four hotels, all close'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hotel-block-open-story-beside-the-facts-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed917227-ac35-5652-9485-353889202488
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Say that you are coming to APEX Events when you book, and ask for the APEX Events block. The block for attendees closes on Friday, August 20, 2027.</p><p>If you cannot find the answer on the hotel pages, write to us.</p><ul><li><a href="/contact">write to us</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'How to book'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hotel-block-open-story-beside-the-facts-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 34aa3d91-23f7-5298-8c7c-ea15d15e3d7c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>From Rotterdam Centraal, take metro line D or E to Wilhelminaplein. The ride takes 7 minutes, and all four hotels and Het Baken are on that side of the river.</p><ul><li><a href="/venue-and-travel">Getting there</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Getting from the station'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hotel-block-open-story-beside-the-facts-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 304d1824-c034-579a-a186-efa346809b0f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write to the people who put the program together.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+              uri: 'internal:/contact'
+          pb_content_link_secondary:
+            -
+              title: 'More news'
+              options: {  }
+              target_uuid: 7e6defa4-b2d8-55f6-8738-06379537233f
+              uri: 'internal:/news'
+          pb_content_title:
+            -
+              value: 'Still have a question?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Attendees can book at four partner hotels near Het Baken. The block closes on August 20, 2027.'
+  field_meta_tags:
+    -
+      value: '{"description":"The hotel block for APEX Events 2027 is open at four partner hotels near Het Baken in Rotterdam. It closes on Friday, August 20, 2027."}'

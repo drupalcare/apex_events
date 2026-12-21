@@ -1,0 +1,74 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3ba858c5-4739-5832-9c48-db4e02e1792b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ea2bd8b9-c5da-562d-84d9-38bd33101b99: node
+    06407f21-d3b6-5292-9084-a355b5387686: file
+    6742d3f8-f869-57a0-a0ff-1d741793e936: taxonomy_term
+    bf4ff816-aceb-5646-9304-d1761292940c: taxonomy_term
+    69006486-b32c-5732-8bf7-63a80d3c48eb: taxonomy_term
+    19a3c492-eb5e-5113-8a4f-e473bb6410a2: taxonomy_term
+    5c63c039-237e-5329-9696-0ef964e2c9da: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Cost of Everything'
+  created:
+    -
+      value: 1795968000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-cost-of-everything-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The Cost of Everything'
+      options: {  }
+      target_uuid: ea2bd8b9-c5da-562d-84d9-38bd33101b99
+      uri: 'internal:/program/the-cost-of-everything'
+  fw_row_image:
+    -
+      alt: 'A balance scale: a stack of coins against a server'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 06407f21-d3b6-5292-9084-a355b5387686
+  fw_row_kicker:
+    -
+      value: 'Dr. Ngozi Adeleke, 9:30 am, Maas Hall'
+  fw_row_list:
+    -
+      entity: 6742d3f8-f869-57a0-a0ff-1d741793e936
+    -
+      entity: bf4ff816-aceb-5646-9304-d1761292940c
+    -
+      entity: 69006486-b32c-5732-8bf7-63a80d3c48eb
+    -
+      entity: 19a3c492-eb5e-5113-8a4f-e473bb6410a2
+    -
+      entity: 5c63c039-237e-5329-9696-0ef964e2c9da
+  fw_row_text:
+    -
+      value: '<p>What a running system really costs, counted in money, in hours and in the people who keep it up.</p>'
+      format: fw_basic

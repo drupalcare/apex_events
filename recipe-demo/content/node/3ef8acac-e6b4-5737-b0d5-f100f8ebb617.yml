@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3ef8acac-e6b4-5737-b0d5-f100f8ebb617
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Are the talks recorded?'
+  created:
+    -
+      value: 1796086800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-are-the-talks-recorded
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. They go into the <a href="/watch">free library</a> after the conference. You can already watch the talks from 2026.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Are the talks recorded?'

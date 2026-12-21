@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a9a14c54-6718-5591-84db-6740403d6f6b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-watch-deploy-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-watch-deploy-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 11365
+  status:
+    -
+      value: true

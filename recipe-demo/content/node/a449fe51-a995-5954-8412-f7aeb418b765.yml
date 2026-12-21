@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a449fe51-a995-5954-8412-f7aeb418b765
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    78931f08-49fd-5c4e-9099-2fdbb8a9f98a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Track
+  created:
+    -
+      value: 1795928400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-track-5
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 78931f08-49fd-5c4e-9099-2fdbb8a9f98a
+  fw_row_text:
+    -
+      value: '<p>Every one</p><p>The keynotes stand alone. Nothing else runs at the same time.</p>'
+      format: fw_basic

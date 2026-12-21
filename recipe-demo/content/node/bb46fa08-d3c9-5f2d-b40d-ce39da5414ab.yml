@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bb46fa08-d3c9-5f2d-b40d-ce39da5414ab
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ae0e5758-8e0f-5994-9dca-ce431bcda642: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Track
+  created:
+    -
+      value: 1795946400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-track-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: ae0e5758-8e0f-5994-9dca-ce431bcda642
+  fw_row_text:
+    -
+      value: '<p>Practice and Craft</p><p>Incident review, estimates, hiring and the parts of the job no framework fixes.</p>'
+      format: fw_basic

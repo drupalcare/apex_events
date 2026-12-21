@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3ab4ee1c-7fb5-581d-9d1b-125b97f48218
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    78931f08-49fd-5c4e-9099-2fdbb8a9f98a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Format
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-format-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 78931f08-49fd-5c4e-9099-2fdbb8a9f98a
+  fw_row_text:
+    -
+      value: '<p>Keynote</p><p>The second of four keynotes. It goes on video afterward, like every other talk.</p>'
+      format: fw_basic

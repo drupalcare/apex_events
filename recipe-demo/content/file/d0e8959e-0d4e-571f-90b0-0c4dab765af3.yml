@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d0e8959e-0d4e-571f-90b0-0c4dab765af3
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-news-keynote-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-news-keynote-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 29215
+  status:
+    -
+      value: true

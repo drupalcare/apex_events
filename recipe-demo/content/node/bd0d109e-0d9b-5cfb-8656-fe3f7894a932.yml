@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bd0d109e-0d9b-5cfb-8656-fe3f7894a932
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    70dfe1d5-78bd-586c-9831-cd217c0edc7c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '9:00 am'
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-9-00-am
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Thursday
+  fw_row_list:
+    -
+      entity: 70dfe1d5-78bd-586c-9831-cd217c0edc7c
+  fw_row_text:
+    -
+      value: '<p><b>Kenji Nakamura</b> in Maas Hall: Small Models, Sharp Edges.</p>'
+      format: fw_full

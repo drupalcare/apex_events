@@ -1,0 +1,198 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.apex_category
+    - field.storage.node.apex_featured_image
+    - field.storage.node.apex_published_date
+    - field.storage.node.apex_summary
+    - node.type.apex_announcement
+  module:
+    - datetime
+    - image
+    - node
+    - user
+id: fw_rows_news
+label: 'Rows news'
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: ''
+      fields:
+        apex_published_date:
+          id: apex_published_date
+          table: node__apex_published_date
+          field: apex_published_date
+          entity_type: node
+          entity_field: apex_published_date
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_default_classes: true
+          type: datetime_custom
+          settings:
+            timezone_override: ''
+            date_format: 'M j, Y'
+        apex_category:
+          id: apex_category
+          table: node__apex_category
+          field: apex_category
+          entity_type: node
+          entity_field: apex_category
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_default_classes: true
+          type: entity_reference_label
+          settings:
+            link: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_type: h3
+          element_label_colon: false
+          element_default_classes: true
+          type: string
+          settings:
+            link_to_entity: true
+        apex_summary:
+          id: apex_summary
+          table: node__apex_summary
+          field: apex_summary
+          entity_type: node
+          entity_field: apex_summary
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_default_classes: true
+        apex_featured_image:
+          id: apex_featured_image
+          table: node__apex_featured_image
+          field: apex_featured_image
+          entity_type: node
+          entity_field: apex_featured_image
+          plugin_id: field
+          label: ''
+          exclude: false
+          element_label_colon: false
+          element_default_classes: true
+          type: image
+          settings:
+            image_link: ''
+            image_style: ''
+            image_loading:
+              attribute: lazy
+      pager:
+        type: none
+        options:
+          offset: 0
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            apex_announcement: apex_announcement
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+      style:
+        type: default
+        options: {  }
+      row:
+        type: fields
+        options: {  }
+      query:
+        type: views_query
+        options: {  }
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.apex_category'
+        - 'config:field.storage.node.apex_featured_image'
+        - 'config:field.storage.node.apex_published_date'
+        - 'config:field.storage.node.apex_summary'
+  block_1:
+    id: block_1
+    display_title: 'Rows news'
+    display_plugin: block
+    position: 1
+    display_options:
+      display_extenders: {  }
+      block_description: 'Rows news'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.apex_category'
+        - 'config:field.storage.node.apex_featured_image'
+        - 'config:field.storage.node.apex_published_date'
+        - 'config:field.storage.node.apex_summary'

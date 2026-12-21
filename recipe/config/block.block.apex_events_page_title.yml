@@ -1,0 +1,71 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_events
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_events_page_title
+theme: apex_events
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about
+      /about-this-design
+      /accommodation
+      /accommodation/hotel-kadepoort
+      /accommodation/hotel-oosterhaven
+      /accommodation/hotel-waterkant
+      /accommodation/hotel-zuiderlicht
+      /become-a-sponsor
+      /call-for-speakers
+      /code-of-conduct
+      /contact
+      /faq
+      /news
+      /news/early-bird-tickets-end-march-5
+      /news/first-24-sessions-announced
+      /news/hotel-block-is-open
+      /news/ingrid-halvorsen-closes-the-conference
+      /not-found
+      /program
+      /program/accessible-by-default
+      /program/estimates-are-a-conversation
+      /program/rolling-back-at-3am
+      /program/the-component-nobody-uses
+      /program/the-cost-of-everything
+      /program/your-warehouse-is-a-queue
+      /scholarships
+      /search
+      /sitemap
+      /speakers
+      /speakers/aisha-rahman
+      /speakers/fatima-benali
+      /speakers/ingrid-halvorsen
+      /speakers/kenji-nakamura
+      /speakers/lucia-marchetti
+      /speakers/ngozi-adeleke
+      /sponsors
+      /tickets-register
+      /user/login
+      /venue-and-travel
+      /watch
+      /watch/last-year-recording-three
+      /watch/last-year-recording-two
+      /watch/the-deploy-that-took-four-days

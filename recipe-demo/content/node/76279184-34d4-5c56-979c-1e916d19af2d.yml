@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 76279184-34d4-5c56-979c-1e916d19af2d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    11f8d6b6-5155-54fa-a327-40ad4bd08e3a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '9:30 am'
+  created:
+    -
+      value: 1796004000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-9-30-am-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Wednesday
+  fw_row_list:
+    -
+      entity: 11f8d6b6-5155-54fa-a327-40ad4bd08e3a
+  fw_row_text:
+    -
+      value: '<p><b>September 22, 2027.</b> The talk runs 45 minutes, then 15 minutes of questions.</p>'
+      format: fw_full

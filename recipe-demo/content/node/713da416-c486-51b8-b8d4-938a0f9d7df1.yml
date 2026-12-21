@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 713da416-c486-51b8-b8d4-938a0f9d7df1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    867f2e8f-c6a6-507c-857d-13adac3b0aac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: '64 rooms'
+  created:
+    -
+      value: 1796050800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-64-rooms
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Size
+  fw_row_list:
+    -
+      entity: 867f2e8f-c6a6-507c-857d-13adac3b0aac
+  fw_row_text:
+    -
+      value: '<p><b>Half of them face the river.</b> The other half face a quiet street.</p>'
+      format: fw_full

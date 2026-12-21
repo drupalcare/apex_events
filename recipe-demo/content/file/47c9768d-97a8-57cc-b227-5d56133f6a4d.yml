@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 47c9768d-97a8-57cc-b227-5d56133f6a4d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: events-talk-estimate-art.png
+  uri:
+    -
+      value: 'public://hatchout/events-talk-estimate-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17203
+  status:
+    -
+      value: true

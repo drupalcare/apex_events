@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f7c8260f-4caf-5700-93bc-94c056bef4fb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    94ef4bc9-ec29-504a-b4ed-6887d006790d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Track
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-track-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 94ef4bc9-ec29-504a-b4ed-6887d006790d
+  fw_row_text:
+    -
+      value: '<p>Data and Machine Learning</p><p>Pipelines, warehouses and the daily work of keeping the numbers true.</p>'
+      format: fw_basic

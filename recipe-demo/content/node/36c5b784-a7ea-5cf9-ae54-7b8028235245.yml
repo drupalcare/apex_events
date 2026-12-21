@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 36c5b784-a7ea-5cf9-ae54-7b8028235245
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    334c4ea2-09e7-502a-8807-02db00982883: taxonomy_term
+    78931f08-49fd-5c4e-9099-2fdbb8a9f98a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Room
+  created:
+    -
+      value: 1795939200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-room
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 334c4ea2-09e7-502a-8807-02db00982883
+    -
+      entity: 78931f08-49fd-5c4e-9099-2fdbb8a9f98a
+  fw_row_text:
+    -
+      value: '<p>Maas Hall</p><p>Maas Hall is the largest of the four halls. Every room is on the step-free route from the metro platform. Doors open at 8:00 am.</p>'
+      format: fw_basic

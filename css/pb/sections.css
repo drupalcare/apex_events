@@ -3884,3 +3884,10 @@ body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-featur
     padding-inline: 1.2rem;
   }
 }
+
+/* Round 70, no empty gaps: contact page, last section sits closer to the footer */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block-end: 4.5rem;
+  }
+}

@@ -1,0 +1,1065 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f8d85c12-f918-577b-88db-3b38f2f1f107
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11c0b878-5e17-53a1-890a-68fc17d484d9: node
+    ec4adad4-b4df-5527-88b2-124884c868e6: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Tickets
+  created:
+    -
+      value: 1797220201
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-tickets
+  path:
+    -
+      alias: /tickets-register
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Ticket prices for APEX Events 2027 in Rotterdam: early bird 340 euros until March 5, student 95 euros, online 120 euros."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 21eec6af-ee3c-54c7-b13e-dd753a5f1ed7
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>One ticket covers all three days in Rotterdam: 60 sessions, four tracks and every talk on video afterward. The earlier you book, the less you pay.</p><p>All prices are in euros and exclude 21 percent VAT.</p><p><a href="#prices">Register</a></p><p><b>3</b> days in one building</p><p><b>60</b> sessions to choose from</p><p><b>4</b> tracks, one ticket</p><p><b>1,200</b> people, 31 countries</p>'
+              format: fw_full
+          pb_content_svg_hero:
+            -
+              value: 'apex_events:events-ticket-2328b5'
+          pb_content_title:
+            -
+              value: Tickets
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bda76ce1-1ff6-51b2-a61b-01779f4c9ae6
+          bundle: alert_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_alert_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ece0a1f8-f930-5857-81b2-5047fef1cd76
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The early bird ticket (340 euros) is on sale until the end of that day. <a href="#prices">Register</a></p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-tickets-callout-early-bird-i1
+          pb_content_title:
+            -
+              value: 'Early bird ends March 5, 2027'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_alert_close_persist:
+            -
+              value: none
+          pb_display_alert_countdown_sec:
+            -
+              value: 5
+          pb_display_alert_dismissal_type:
+            -
+              value: none
+          pb_display_alert_show_cdown_lbl:
+            -
+              value: true
+          pb_display_alert_show_state_lbl:
+            -
+              value: false
+          pb_display_alert_state:
+            -
+              value: warning
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-alert pb-sl-alert--standing hx-sc-callout-alert-standing'
+          pb_display_show_close_button:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: afb56fb4-8831-54a1-a1ba-b388d6ec312a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="prices">Three days in Rotterdam</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7763634c-1c14-5551-b42b-8ee4cbfbeeeb
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 370d41eb-ea03-559d-9b2d-491dadd70b94
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-tickets-pricing-phases-i1
+                  wg_content_tier_facts:
+                    -
+                      value: 'Until March 5, 2027'
+                    -
+                      value: 'All three days'
+                    -
+                      value: 'All four tracks'
+                    -
+                      value: 'Every talk on video'
+                  wg_content_tier_featured:
+                    -
+                      value: true
+                  wg_content_tier_link:
+                    -
+                      title: Register
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: 'Early bird'
+                  wg_content_tier_price:
+                    -
+                      value: '340'
+                  wg_content_tier_unit:
+                    -
+                      value: euros
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0ce7a963-ccce-53ff-92fa-7e7c929e6fd2
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-tickets-pricing-phases-i2
+                  wg_content_tier_facts:
+                    -
+                      value: 'March 6 to September 3, 2027'
+                    -
+                      value: 'All three days'
+                    -
+                      value: 'All four tracks'
+                    -
+                      value: 'Every talk on video'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: Register
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: Standard
+                  wg_content_tier_price:
+                    -
+                      value: '480'
+                  wg_content_tier_unit:
+                    -
+                      value: euros
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3af246f2-f3a8-5794-88a8-e4967ff4e43b
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-tickets-pricing-phases-i3
+                  wg_content_tier_facts:
+                    -
+                      value: 'From September 4, 2027'
+                    -
+                      value: 'All three days'
+                    -
+                      value: 'All four tracks'
+                    -
+                      value: 'Every talk on video'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: Register
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: Late
+                  wg_content_tier_price:
+                    -
+                      value: '590'
+                  wg_content_tier_unit:
+                    -
+                      value: euros
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--tiers hx-sc-features-grid-tiers'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 963df791-d754-5593-bdef-29b67bc68e79
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d0e52a93-ca36-5096-8d19-b4a0b601e05e
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-tickets-pricing-other-i1
+                  wg_content_tier_facts:
+                    -
+                      value: 'All three days in Rotterdam'
+                    -
+                      value: 'All four tracks'
+                    -
+                      value: 'Every talk on video'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: Register
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: Student
+                  wg_content_tier_price:
+                    -
+                      value: '95'
+                  wg_content_tier_unit:
+                    -
+                      value: euros
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c16eabda-c29b-5c0d-a7ba-d721b4cc7105
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-tickets-pricing-other-i2
+                  wg_content_tier_facts:
+                    -
+                      value: 'All four tracks, live'
+                    -
+                      value: 'Ask questions from your desk'
+                    -
+                      value: 'Every talk on video'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: Register
+                      options: {  }
+                      target_uuid: 11c0b878-5e17-53a1-890a-68fc17d484d9
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: Online
+                  wg_content_tier_price:
+                    -
+                      value: '120'
+                  wg_content_tier_unit:
+                    -
+                      value: euros
+          pb_content_title:
+            -
+              value: 'For students, or from your desk'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--tiers hx-sc-features-grid-tiers'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 2
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 139c6c75-da34-599e-836a-b9167fc44266
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>If the price keeps you away, <a href="/scholarships">apply for one of thirty scholarships</a>. Each one includes travel.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 94754bb1-282d-50ca-bf93-8452d86b306d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<table><thead><tr><th scope="col">Ticket</th><th scope="col">Days in Rotterdam</th><th scope="col">Talks on video</th><th scope="col">Live online</th><th scope="col">Questions</th><th scope="col">Expo Hall</th></tr></thead><tbody><tr><th scope="row">In Rotterdam</th><td>All three days</td><td>Every talk on video</td><td>No live stream</td><td>Ask in the room</td><td>Expo Hall included</td></tr><tr><th scope="row">Student</th><td>All three days</td><td>Every talk on video</td><td>No live stream</td><td>Ask in the room</td><td>Expo Hall included</td></tr><tr><th scope="row">Online</th><td>No seat in Rotterdam</td><td>Every talk on video</td><td>All four tracks, live</td><td>Ask from your desk</td><td>No Expo Hall</td></tr></tbody></table>'
+              format: fw_full
+          pb_content_title:
+            -
+              value: 'Compare every ticket'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--table hx-sc-intro-simple-table'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 614c2c88-4fd4-5a30-ac4d-273fd4f5a7d7
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5602a37a-0414-5fce-82ff-a95501bca925
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eeef7622-0362-5254-9386-7360e2f1df22
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>All three days, from Wednesday, September 22 to Friday, September 24, 2027. You can move between the four tracks as you like, and every talk is on video afterward.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What does one ticket cover?'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 55d5a5ef-9436-5b24-ab1a-7a9deee64ae3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>No. Every price on this page excludes 21 percent VAT.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Do the prices include tax?'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 660c92e7-cd70-52b6-bd09-f4db3a48ee29
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The early bird price of 340 euros ends on March 5, 2027. The standard price of 480 euros ends on September 3. From September 4 a ticket costs 590 euros.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'When does the price go up?'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i1-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 16016caa-80f9-5024-8814-5e28f684cc94
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-tickets-770654'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i1-i4
+                  pb_content_tab_name:
+                    -
+                      value: 'Prices and dates'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 06c85fb4-4bd0-53da-9941-e483c0617bf7
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c75e67c9-645d-5642-862e-122ba48b92fc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The same as any other ticket in Rotterdam: all three days, all four tracks and every talk on video. It costs 95 euros.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What does the student ticket include?'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 06a93f7c-a76f-5ea8-a46a-bc006739b984
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>There are thirty scholarships, and each one includes travel. Applications close on May 28, 2027. See <a href="/scholarships">how to apply</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What if I cannot afford a ticket?'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1c00427b-644d-5b21-8cc7-95aaff0b7ad0
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-gets-travel-d9cfb7'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i2-i3
+                  pb_content_tab_name:
+                    -
+                      value: 'Students and scholarships'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: baa544d8-df10-5cb2-90db-4bff74c6f478
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4ba0175a-c99a-5b52-9adc-841dd4b2b259
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Yes. The online ticket costs 120 euros. You watch all four tracks live and ask questions from your desk. Last year’s talks are free to <a href="/watch">watch now</a>.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Can I take part without traveling?'
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 00f6738c-28cc-5c18-b7b1-bb7fcee63f35
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_events:events-remote-54f7d5'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-tickets-tabs-questions-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Join from home'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Ticket questions'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--text pb-sl-tabs--vertical hx-sc-tabs-text-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7d0777ea-8621-5db5-abc2-5666c409a73c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/faq">More answers in Know before you go</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 433374c4-ac75-58a5-9acc-56dda64b37b7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Pick your ticket now, or ask for a scholarship if the price keeps you away.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#prices'
+              title: Register
+              options: {  }
+          pb_content_link_secondary:
+            -
+              title: Scholarships
+              options: {  }
+              target_uuid: ec4adad4-b4df-5527-88b2-124884c868e6
+              uri: 'internal:/scholarships'
+          pb_content_title:
+            -
+              value: 'See you in Rotterdam in September'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440
