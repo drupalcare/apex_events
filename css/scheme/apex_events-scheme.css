@@ -200,20 +200,20 @@
   color: var(--r-background);
 }
 
-body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio > .pb-3d-carousel__inner.pb-3d-carousel__inner {
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-hotel-block-open, .hx-pg-article-ingrid-conference, .hx-pg-article-session, .hx-pg-page-accessible-by-default, .hx-pg-page-conversation, .hx-pg-page-the-component-uses, .hx-pg-page-your-warehouse-queue, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht, .hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .apex-main .paragraphs-bundles.pb-3d-carousel.pb-pattern--3d-carousel-portfolio > .pb-3d-carousel__inner.pb-3d-carousel__inner {
   background: none;
 }
 
-body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-session, .hx-pg-home, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-speaker) .apex-main .paragraphs-bundles.pb-sl-grid:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *, .hx-sc-features-grid-layout, .hx-sc-features-grid-layout *) .pb-grid__wrapper > .paragraph > :is(.pb-icon__inner, .pb-image__inner) {
+body:is(.hx-pg-about-conference, .hx-pg-article-news, .hx-pg-article-hotel-block-open, .hx-pg-article-ingrid-conference, .hx-pg-article-session, .hx-pg-page-accessible-by-default, .hx-pg-page-conversation, .hx-pg-page-the-component-uses, .hx-pg-page-your-warehouse-queue, .hx-pg-home, .hx-pg-landing-program, .hx-pg-landing-sponsors, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-speakers, .hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht, .hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .apex-main .paragraphs-bundles.pb-sl-grid:is(.hx-sc-features-grid-icon-cards, .hx-sc-features-grid-icon-cards *, .hx-sc-features-grid-layout, .hx-sc-features-grid-layout *) .pb-grid__wrapper > .paragraph > :is(.pb-icon__inner, .pb-image__inner) {
   border-color: var(--r-border);
 }
 
-body:is(.hx-pg-article-news, .hx-pg-article-session, .hx-pg-guide-faq, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-talks, .hx-pg-page-conduct, .hx-pg-page-hotel, .hx-pg-video-recording) .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-hero__text-inner p a {
+body:is(.hx-pg-article-news, .hx-pg-article-hotel-block-open, .hx-pg-article-ingrid-conference, .hx-pg-article-session, .hx-pg-page-accessible-by-default, .hx-pg-page-conversation, .hx-pg-page-the-component-uses, .hx-pg-page-your-warehouse-queue, .hx-pg-guide-faq, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-talks, .hx-pg-page-conduct, .hx-pg-page-about-this-design, .hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht, .hx-pg-video-recording, .hx-pg-page-last-year-three, .hx-pg-page-last-year-two) .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-hero__text-inner p a {
   color: var(--r-button-text);
   background: var(--r-button-background);
 }
 
-body:is(.hx-pg-article-news, .hx-pg-article-session, .hx-pg-guide-faq, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-landing-venue, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-talks, .hx-pg-page-conduct, .hx-pg-page-hotel, .hx-pg-video-recording) .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .hx-sc-hero-aperture *, .hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-hero__text-inner p a:hover {
+body:is(.hx-pg-article-news, .hx-pg-article-hotel-block-open, .hx-pg-article-ingrid-conference, .hx-pg-article-session, .hx-pg-page-accessible-by-default, .hx-pg-page-conversation, .hx-pg-page-the-component-uses, .hx-pg-page-your-warehouse-queue, .hx-pg-guide-faq, .hx-pg-landing-sponsors, .hx-pg-landing-tickets, .hx-pg-landing-venue, .hx-pg-listing-hotels, .hx-pg-listing-news, .hx-pg-listing-talks, .hx-pg-page-conduct, .hx-pg-page-about-this-design, .hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht, .hx-pg-video-recording, .hx-pg-page-last-year-three, .hx-pg-page-last-year-two) .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .hx-sc-hero-aperture *, .hx-sc-hero-keyline, .hx-sc-hero-keyline *) .pb-hero__text-inner p a:hover {
   background: var(--r-button-background-hover);
 }
 
@@ -233,7 +233,7 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
 
 /* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
    as the region's own roles on that section; the ground runs to both screen edges. */
-.apex-page .hx-pg-contact-apply .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-contact-apply, .hx-pg-landing-become-a-sponsor) .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-contact-us .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-guide-faq .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-contact-call .hx-sc-features-two-columns-picture-text,
@@ -241,13 +241,13 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
 .apex-page .hx-pg-contact-call .hx-sc-prose-simple:nth-child(5),
 .apex-page .hx-pg-contact-call .hx-sc-prose-simple:nth-child(9),
 .apex-page .hx-pg-listing-speakers .hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-page-conduct .hx-sc-intro-simple-intro,
+.apex-page :is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .hx-sc-intro-simple-intro,
 .apex-page .hx-pg-landing-program .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-landing-program .hx-sc-prose-simple,
 .apex-page .hx-pg-landing-program .hx-sc-rows-views-latest,
-.apex-page .hx-pg-video-recording .hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-page-speaker .hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-page-speaker .hx-sc-band-carousel-dockrail,
+.apex-page :is(.hx-pg-video-recording, .hx-pg-page-last-year-three, .hx-pg-page-last-year-two) .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .hx-sc-band-carousel-dockrail,
 .apex-page .hx-pg-landing-venue .hx-sc-facts-widget-spec,
 .apex-page .hx-pg-listing-talks .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-home .hx-sc-band-carousel-nightstory,
@@ -273,10 +273,10 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
 .apex-page .hx-pg-about-conference .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-guide-faq .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-contact-call .hx-sc-features-two-columns-media-row-reverse,
-.apex-page .hx-pg-article-news .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-hotel-block-open, .hx-pg-article-ingrid-conference) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-program .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-article-session .hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-page-speaker .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-session, .hx-pg-page-accessible-by-default, .hx-pg-page-conversation, .hx-pg-page-the-component-uses, .hx-pg-page-your-warehouse-queue) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-sponsors .hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-tickets .hx-sc-prose-simple-action-band {
   --r-background: var(--apex-scheme-secondary);
@@ -297,7 +297,7 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-page-conduct .hx-sc-intro-simple-essay {
+.apex-page :is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay {
   --r-background: var(--apex-scheme-ink-light);
   --r-text: #4a3c31;
   --r-heading: var(--apex-scheme-primary);
@@ -585,7 +585,7 @@ body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-b
 }
 
 /* Round 68, pages by their mockups */
-.apex-page .apex-main .hx-pg-page-hotel .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
   color: #5c6d37;
   border-color: #5c6d37;
 }
