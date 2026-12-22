@@ -248,7 +248,6 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-about-conference .hx-sc-prose-simple-action-band,
@@ -275,7 +274,6 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay {
@@ -294,7 +292,6 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table :is(tr, tr:nth-child(n), th) {
@@ -320,6 +317,27 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout .field--name-pb-content-link a:is(:hover, :focus-visible) {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
+}
+
+/* Program grid cell edges: the track colors of the legend below; a cell across all rooms takes the ink. */
+.hx-pg-home .apex-main .hx-sc-tabs-text-top .apex-table__wrapper table td[colspan] {
+  border-inline-start-color: var(--r-text);
+}
+
+.hx-pg-home .apex-main .hx-sc-tabs-text-top .apex-table__wrapper table td:not([colspan]):nth-child(2) {
+  border-inline-start-color: color-mix(in srgb, var(--r-text) 60%, #c24);
+}
+
+.hx-pg-home .apex-main .hx-sc-tabs-text-top .apex-table__wrapper table td:not([colspan]):nth-child(3) {
+  border-inline-start-color: color-mix(in srgb, var(--r-text) 45%, #5c7034);
+}
+
+.hx-pg-home .apex-main .hx-sc-tabs-text-top .apex-table__wrapper table td:not([colspan]):nth-child(4) {
+  border-inline-start-color: var(--r-text);
+}
+
+.hx-pg-home .apex-main .hx-sc-tabs-text-top .apex-table__wrapper table td:not([colspan]):nth-child(5) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-text) 45%, var(--r-background));
 }
 
 /* Track legend and speakers band. */
@@ -511,7 +529,6 @@ body .apex-page .apex-main .hx-pg-contact-call .node__content > .hx-sc-prose-sim
 
   background-color: transparent;
   box-shadow: none;
-  clip-path: none;
 }
 
 /* Program: the sessions band sits on the light page ground. */
@@ -525,7 +542,6 @@ body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-b
 
   background-color: transparent;
   box-shadow: none;
-  clip-path: none;
 }
 
 .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {

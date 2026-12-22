@@ -159,7 +159,7 @@
 }
 
 .hx-pg-home.hx-pg-home .pb-two-columns .pb-col-left > .pb-layout-col__content > .paragraphs-bundles.pb-image.hx-it-content-home-faq-access-i1 .pb-image__wrapper > .pb-svg--art {
-  aspect-ratio: 436 / 318;
+  aspect-ratio: 440 / 480;
 }
 
 .hx-pg-home.hx-pg-home .pb-two-columns .pb-col-left > .pb-layout-col__content > .paragraphs-bundles.pb-image.hx-it-content-home-faq-access-i1 .pb-svg--art > svg {
@@ -250,9 +250,68 @@
   font-weight: 700;
 }
 
-/* Sponsors: logo cards. */
-.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon {
-  min-block-size: 306px;
+/* Program grid: session titles in bold, as the mockup. */
+.hx-pg-home.hx-pg-home .hx-sc-tabs-text-top .apex-table__wrapper table td a {
+  font-weight: 700;
+}
+
+/* Sponsors: picture cards, the full-width logo panel above left-aligned words (as the mockup). */
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-grid__wrapper > .pb-icon > .pb-icon__inner {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  text-align: start;
+  border: 1px solid var(--r-border);
+  border-radius: 4px;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .pb-content__full {
+  display: block;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .pb-icon__header {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .icon-wrapper {
+  display: block;
+  order: -1;
+  border-radius: 0;
+  background: none;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 480 / 180;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .pb-svg,
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .pb-svg svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title {
+  margin: 0;
+  padding: 1rem 1.5rem 0.25rem;
+  text-align: start;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title > .field {
+  padding: 0;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .field {
+  padding: 0 1.5rem 1.25rem;
+  text-align: start;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-grid-icon-cards .pb-icon .field p {
+  margin: 0 0 0.4rem;
 }
 
 .hx-pg-home.hx-pg-home .hx-sc-tabs-text-top + .hx-sc-prose-simple ul {
@@ -1220,7 +1279,7 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.0625rem;
 
     font-size: var(--apex-text-base);
@@ -1264,6 +1323,10 @@
   margin: 0;
   padding: 1rem 1.5rem 0.25rem;
   text-align: start;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title > .field {
+  padding: 0;
 }
 
 .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field {
@@ -2382,7 +2445,7 @@
   }
 }
 
-.apex-page .apex-main .paragraphs-bundles td:nth-child(3) > :is(a, b, strong) {
+.apex-page .apex-main .paragraphs-bundles td:nth-child(3):not(:has(> br)) > :is(a, b, strong) {
   display: block;
   inline-size: fit-content;
 }
@@ -3722,4 +3785,52 @@ body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-featur
   .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
     padding-block-end: 4.5rem;
   }
+}
+
+/* Full-bleed bands: the 100vmax shadow is clipped to the band's own height so it bleeds sideways only. */
+.apex-page :is(.hx-pg-contact-apply, .hx-pg-landing-become-a-sponsor) .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-us .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-guide-faq .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-call .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-contact-call .hx-sc-prose-simple:nth-child(4),
+.apex-page .hx-pg-contact-call .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-contact-call .hx-sc-prose-simple:nth-child(9),
+.apex-page .hx-pg-listing-speakers .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .hx-sc-intro-simple-intro,
+.apex-page .hx-pg-landing-program .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-program .hx-sc-prose-simple,
+.apex-page .hx-pg-landing-program .hx-sc-rows-views-latest,
+.apex-page :is(.hx-pg-video-recording, .hx-pg-page-last-year-three, .hx-pg-page-last-year-two) .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .hx-sc-band-carousel-dockrail,
+.apex-page .hx-pg-landing-venue .hx-sc-facts-widget-spec,
+.apex-page .hx-pg-listing-talks .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-home .hx-sc-band-carousel-nightstory,
+.apex-page .hx-pg-home .hx-sc-prose-simple:nth-child(7) {
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-about-conference .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-guide-faq .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-contact-call .hx-sc-features-two-columns-media-row-reverse,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-hotel-block-open, .hx-pg-article-ingrid-conference) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-program .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-article-session, .hx-pg-page-accessible-by-default, .hx-pg-page-conversation, .hx-pg-page-the-component-uses, .hx-pg-page-your-warehouse-queue) .hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-sponsors .hx-sc-prose-simple-action-band,
+.apex-page .hx-pg-landing-tickets .hx-sc-prose-simple-action-band {
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page :is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay {
+  clip-path: inset(0 -100vmax);
+}
+
+/* These bands sit on the page ground, so they are not clipped. */
+body .apex-page .apex-main .hx-pg-contact-call .node__content > .hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
+  clip-path: none;
+}
+
+body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  clip-path: none;
 }
