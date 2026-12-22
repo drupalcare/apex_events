@@ -1,19 +1,8 @@
 /**
  * @file
- * APEX Events: the link beside each transcript paragraph (feature EV4), outside any layer.
- *
- * Paragraphs Bundles resets every link inside its paragraphs outside any cascade
- * layer: paragraphs_bundles/css/paragraphs-bundles-base.css:93-99
- * (`.paragraphs-bundles a { all: unset; ... }`, specificity 0,1,1). Layered
- * rules lose to it, so these declarations live here, also outside a layer, naming
- * the PB class at 0,2,0 (CSS-88 exception). State selectors put the PB class in
- * :where() so they stay at 0,2,0.
- * Markup comes from js/transcript-links.js. Colors: css/scheme/apex_events-scheme.css.
- * The passage outline (`.is-targeted`, a paragraph, not a link) stays in
- * css/components/transcript-links.css.
+ * APEX Events: the link beside each transcript paragraph, outside any layer.
  */
 
-/* A small glyph in the text line; its 44px target is drawn by ::after so the line height does not change. */
 .paragraphs-bundles .apex-events-transcript-link {
   position: relative;
   display: inline-block;

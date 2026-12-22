@@ -1,21 +1,14 @@
 /* cspell:ignore nightstory vvja */
 /**
  * @file
- * APEX Events: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * The scheme's own variables are read here. Round 5 (owner, 2026-12-13): the few
- * mockup colors that are mixes in the scheme are set as the mockup's own hex on the
- * existing role variables (--r-text, --r-border, --r-link-hover, --r-button-*),
- * source mockups/sites/e/events/_work/home.html lines 9-11. Attached last, as the apex_events/scheme library.
+ * APEX Events: color declarations of the theme's own CSS.
  */
 
-/* The logo tile (css/regions/header.css sets its size): the scheme's light ink. */
+/* The logo tile: the scheme's light ink. */
 :where(.hx-sc-site-logo, .hx-sc-site-logo-footer) .apex-branding__logo-svg {
   background-color: var(--apex-scheme-ink-light);
 }
 
-/* Main menu underline (css/regions/main-menu.css sets its width): none, and the
-   header region's heading color on the current page, as the mockup draws it. */
 .hx-sc-main-menu :where(.apex-menu__link) {
   border-color: transparent;
 }
@@ -25,12 +18,12 @@
   border-color: transparent transparent var(--r-heading);
 }
 
-/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
+/* Footer brand name: the footer's heading color. */
 .hx-sc-site-logo-footer .site-name-link {
   color: var(--r-heading);
 }
 
-/* Speaker card preview (css/components/talk-preview.css sets its layout). */
+/* Speaker card preview. */
 .apex-events-talk-preview__card {
   color: var(--r-text);
   border-color: var(--r-border);
@@ -42,7 +35,7 @@
   color: var(--r-heading);
 }
 
-/* Transcript passage links (css/pb/transcript-links.css sets their size). */
+/* Transcript passage links. */
 .paragraphs-bundles .apex-events-transcript-link {
   color: var(--r-link);
 }
@@ -59,7 +52,7 @@
   outline-color: var(--r-link);
 }
 
-/* The top region's button is the mockup's page accent (home.html .apex-page: #5c6d37, hover #465428, white text). The scheme sets the region roles on the slot as well, so the override sits on the region itself. */
+/* The top region's button is the page accent. */
 .apex-region--top-first {
   --r-button-background: #5c6d37;
   --r-button-text: #fff;
@@ -67,7 +60,6 @@
   --r-button-text-hover: #fff;
 }
 
-/* Tickets band in the top region (css/pb/top-band.css sets its layout): the button face, its link and its icon. */
 .apex-region--top-first .pb-icon > .pb-ui-inner > .pb-content__full {
   background-color: var(--r-button-background);
 }
@@ -90,15 +82,13 @@
   outline-color: var(--apex-focus-ring-color);
 }
 
-/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
 @media (max-width: 74.9988rem) {
   .hx-sc-main-menu .apex-menu__responsive {
     background-color: var(--r-background);
   }
 }
 
-/* Content sections (css/pb/sections.css sets their space and headings). The mockup's dark and
-   coral bands, from the scheme's own colors: ink-dark ground with ink-light text, secondary ground. */
+/* Content sections. */
 :where(.node__content) :is(.hx-sc-features-two-columns-layout:has(.hx-it-content-home-hero-dates-i1), .hx-sc-prose-simple:has(+ .hx-sc-tabs-text-top), .hx-sc-tabs-text-top, .hx-sc-prose-simple:has(+ .hx-sc-band-carousel-nightstory), .hx-sc-band-carousel-nightstory) {
   --r-background: var(--apex-scheme-ink-dark);
   --r-text: #fff;
@@ -128,7 +118,7 @@
   color: var(--r-heading);
 }
 
-/* Same color on the pattern sections' h2, which apex_patterns styles at 0,3,1 and 0,5,0 (see css/pb/sections.css). */
+/* Same color on the pattern sections' h2, which apex_patterns styles at 0,3,1 and 0,5,0. */
 .paragraphs-bundles.pb-sl:is(.hx-sc-features-two-columns-layout, .hx-sc-features-grid-flip-boxes, .hx-sc-tabs-text-top, .hx-sc-features-two-columns-faq-photo, .hx-sc-gallery-slideshow-image, .hx-sc-features-grid-icon-cards, .hx-sc-features-grid-layout, .hx-sc-features-two-columns-signup) .pb-ui-inner .pb-content__full > h2.pb-content__title,
 .paragraphs-bundles.hx-sc-band-carousel-nightstory .pb-ui-inner > h2.pb-content__title,
 .paragraphs-bundles.hx-sc-rows-vvja-agenda .pb-content__full > h2.pb-content__title,
@@ -136,9 +126,9 @@
   color: var(--r-heading);
 }
 
-/* Home page buttons: the mockup's accent ground (home.html line 9: #5c6d37, hover #465428, white text). */
+/* Home page buttons: the accent ground. */
 .hx-pg-home {
-  /* The mockup's light palette (home.html line 9): body text, hairline and field ground. The generated scheme has #3d2410, #5c6d37 and #ececec. */
+  /* The light palette: body text, hairline and field ground. */
   --r-text: #4a3c31;
   --r-border: #d8ccc1;
   --r-form-background: #fff;
@@ -148,9 +138,7 @@
   --r-button-text-hover: #fff;
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* Beats the solid button surface apex_form gives every button in a paragraph (0,4,0, outside the layers). */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -180,22 +168,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 .apex-page .apex-main .pb-grid .pb-ui-inner p.apex-wg-tier__badge {
   color: var(--r-background);
 }
@@ -229,10 +213,7 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   color: var(--r-button-text);
   background: var(--r-button-background);
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page :is(.hx-pg-contact-apply, .hx-pg-landing-become-a-sponsor) .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-contact-us .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-guide-faq .hx-sc-features-two-columns-picture-text,
@@ -316,9 +297,6 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   clip-path: inset(0 -100vmax);
 }
 
-/* End of the generated band grounds. */
-
-/* Timetable, round 22: the theme's light row and head grounds go, the cells are a tint of the band itself. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top table :is(tr, tr:nth-child(n), th) {
   color: var(--r-text);
   background-color: transparent;
@@ -344,7 +322,7 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   background-color: var(--r-button-background-hover);
 }
 
-/* Track legend and speakers band, round 22 (mockup home.html). */
+/* Track legend and speakers band. */
 .hx-pg-home .apex-main .hx-sc-tabs-text-top + .hx-sc-prose-simple.hx-sc-prose-simple li:nth-child(1) {
   border-color: color-mix(in srgb, var(--r-text) 60%, #c24);
 }
@@ -446,7 +424,7 @@ body.hx-pg-landing-venue .apex-main .pb-hero.pb-hero:is(.hx-sc-hero-aperture, .h
   background-color: var(--r-button-background-hover);
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in: the panel wears the heading color, its words the page ground. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -483,10 +461,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: var(--r-link);
 }
 
-/* End of log in. */
-
-/* Last details, round 37. */
-/* The open entry's mark on the line is filled, not the color of the page. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles .vvj-pattern.vvja.vvj-pattern--vvja-agenda .vvja-item.opened::after {
   border-color: var(--r-heading);
   background: var(--r-heading);
@@ -509,7 +483,6 @@ body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.paragraph
   background: none;
 }
 
-/* The opening keeps the mockup's dark ground (#3d2410) at every width; the inner wrappers take it on phones only, so the desktop picture shows (round 61). */
 body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
 body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
   background: #3d2410;
@@ -527,8 +500,7 @@ body .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.paragraphs-b
   color: var(--r-background);
 }
 
-/* Round 38, pages by their mockups */
-/* Call for speakers: the heading above the form sits on the page ground, as in the mockup. */
+/* Call for speakers: the heading above the form sits on the page ground. */
 body .apex-page .apex-main .hx-pg-contact-call .node__content > .hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
   --r-background: inherit;
   --r-text: inherit;
@@ -542,8 +514,7 @@ body .apex-page .apex-main .hx-pg-contact-call .node__content > .hx-sc-prose-sim
   clip-path: none;
 }
 
-/* Round 38b */
-/* Program: the sessions band sits on the light page ground, as in the mockup. */
+/* Program: the sessions band sits on the light page ground. */
 body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
   --r-background: inherit;
   --r-text: inherit;
@@ -557,7 +528,6 @@ body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-b
   clip-path: none;
 }
 
-/* Round 42, speakers listing: the track key sits on the tabs band's dark ground, its rules use the mockup's four track colors. */
 .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {
   --r-background: var(--apex-scheme-ink-dark);
   --r-text: #fff;
@@ -584,7 +554,6 @@ body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-b
   border-inline-start-color: color-mix(in sRGB, var(--r-border) 80%, var(--r-text));
 }
 
-/* Round 68, pages by their mockups */
 .apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
   color: #5c6d37;
   border-color: #5c6d37;

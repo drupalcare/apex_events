@@ -2,11 +2,7 @@
  * @file
  * APEX Events: program card preview on the call-for-speakers proposal form.
  *
- * While a speaker types, a card under the "What is the talk about?" field
- * shows how the talk will look in the program: title, speaker, the first
- * paragraph of the description and its word count. Nothing is stored or sent;
- * the form and its submit are untouched. Without JavaScript the form is as
- * before. Visitor input is written with textContent only, never as markup.
+ * Visitor input is written with textContent only, never as markup.
  */
 
 // cspell:ignore webform

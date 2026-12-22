@@ -1,20 +1,8 @@
 /**
  * @file
- * APEX Events: the tickets band in the top region (dates on the left, "Register" button on the right).
- *
- * Source: the approved mockup, mockups/view/events/v001/home.html (.apex-top, .bar, .btn).
- * Outside any cascade layer: Paragraphs Bundles resets every link inside its
- * paragraphs with `all: unset` outside any layer (paragraphs_bundles/css/
- * paragraphs-bundles-base.css:93-99, specificity 0,1,1), so layered rules lose
- * (CSS-88). Selectors stay low; the link rule is 0,3,1 because Paragraphs
- * Bundles' `.paragraphs-bundles p a[href]` underline (0,2,2) must lose. The band's blocks carry no APEX class of
- * their own, so they are reached through the region class and the PB classes
- * `.pb-ui-block`, `.pb-simple`, `.pb-icon`. Verdict (CSS-10): SUB.
- * Colors: only the region's --r-* variables (CSS-98). The dark ground and the
- * button colors come from the top region's scheme values (needs a script change).
+ * APEX Events: the tickets band in the top region.
  */
 
-/* The row: dates left, button right, 60px tall, a hairline above and below. */
 .apex-region--top-first > .pb-ui-block {
   display: flex;
   align-items: center;
@@ -23,7 +11,7 @@
   gap: 1rem;
 }
 
-/* The hairlines run the full width of the region, as in the mockup (.apex-top border-block). */
+/* The hairlines run the full width of the region. */
 .apex-top {
   border-block: 1px solid var(--r-border);
 }
@@ -41,7 +29,6 @@
   margin-inline-end: 1rem;
 }
 
-/* The button: the icon block is the button face; the link stretches over it. */
 .apex-region--top-first .pb-icon > .pb-ui-inner > .pb-content__full {
   position: relative;
   display: inline-flex;
@@ -78,7 +65,6 @@
   outline-offset: var(--apex-focus-ring-offset);
 }
 
-/* The ticket icon is a 20px glyph inside the button, as in the mockup (.btn .ic); the icon bundle draws it 80px by default. */
 .apex-region--top-first .pb-icon .pb-svg.pb-svg--icon {
   inline-size: 1.25rem;
   block-size: 1.25rem;

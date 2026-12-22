@@ -1,14 +1,9 @@
 /**
  * @file
  * APEX Events: program card preview on the call-for-speakers form, layout and type only.
- *
- * The section and card are built by js/talk-preview.js, under the "What is the
- * talk about?" field. Colors are not here: the scheme file sets them (CSS-87).
- * Without JavaScript none of these classes exist on the page.
  */
 
 @layer apex.subtheme {
-  /* The section: one column under the field, with the form's own spacing above it. */
   .apex-events-talk-preview {
     margin-block: var(--apex-space-m);
   }
@@ -20,7 +15,7 @@
     font-weight: var(--apex-font-bold);
   }
 
-  /* The card: a thin outline, so its edge shows without color (and in forced colors). */
+  /* The card: a thin outline, so its edge shows without color. */
   .apex-events-talk-preview__card {
     display: grid;
     gap: var(--apex-px8);
@@ -49,7 +44,7 @@
     font-size: var(--apex-text-2xs);
   }
 
-  /* Placeholder lines (a field still empty): italic, so the state is not shown by color alone. */
+  /* Placeholder lines: italic, so the state is not shown by color alone. */
   .apex-events-talk-preview .is-placeholder {
     font-style: italic;
   }

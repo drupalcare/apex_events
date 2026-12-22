@@ -1,19 +1,9 @@
 /**
  * @file
- * APEX Events: the link beside each transcript paragraph (feature EV4).
- *
- * The link's own rules moved to css/pb/transcript-links.css (Paragraphs Bundles
- * resets links outside any layer, CSS-88 exception); this file keeps the passage outline.
- * Markup comes from js/transcript-links.js: `.apex-events-transcript-passage` on each
- * paragraph, `.apex-events-transcript-link` for its link, `.is-targeted` on the
- * paragraph the address names. Layout and type only; colors live in
- * css/scheme/apex_events-scheme.css (website rules CSS-87, CSS-98). The
- * outline below has no color of its own, so it takes the text color.
- * Scroll offset for the jump is apex_theme's (apex-base.css, every [id]).
+ * APEX Events: the link beside each transcript paragraph.
  */
 
 @layer apex.subtheme {
-  /* The passage a visitor arrived at: an outline, so it never depends on color alone. */
   .apex-events-transcript-passage.is-targeted {
     border-radius: var(--apex-radius-sm);
     outline-width: var(--apex-focus-ring-width);

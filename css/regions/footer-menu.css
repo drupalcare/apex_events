@@ -1,19 +1,15 @@
 /**
  * @file
- * APEX Events: the footer menu row (the nav_footer region), layout only.
- *
- * Source: the approved mockup, mockups/view/events/v001/home.html.
- * Verdicts (CSS-10): SUB; APEX has no setting for the row spacing.
+ * APEX Events: the footer menu row, layout only.
  */
 
 @layer apex.subtheme {
-  /* One row from the left, 24px between links, labels underlined, as in the mockup. */
+  /* One row from the left, labels underlined. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
     gap: var(--apex-px4) var(--apex-px24);
   }
 
-  /* Plain links as in the mockup: no padding, 36px rows, normal weight, 8px between the icon and the label. */
   .hx-sc-menu-block-footer-menu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -26,8 +22,7 @@
     text-decoration-line: underline;
   }
 
-  /* Icons 1.25em (21px) and only the link's 8px gap before the label, as in the mockup. Each icon carries its own inline
-   * 16px width from the menu link, so the box is sized here. */
+  /* Icons 1.25em, with the link's gap before the label. */
   .hx-sc-menu-block-footer-menu .apex-menu__icon {
     inline-size: 1.25em;
     block-size: 1.25em;

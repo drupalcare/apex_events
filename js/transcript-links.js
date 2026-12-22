@@ -1,18 +1,9 @@
 /**
  * @file
- * APEX Events: a link to each paragraph of a talk transcript (feature EV4).
+ * APEX Events: a link to each paragraph of a talk transcript.
  *
- * Hook: the talk pages (/watch/<talk>) carry `p#transcript` in their text
- * field, followed by the rest of the transcript as sibling paragraphs. Each
- * paragraph gets a real link to its own address (#transcript, #transcript-2,
- * ...), so a visitor can send someone the exact passage. Arriving by such a
- * link marks the paragraph with `is-targeted` and scrolls it into view: the
- * ids after the first are added here, after the browser has already tried to
- * jump, so the class (not :target) is the reliable highlight.
- *
- * Progressive enhancement: without this file, or on a page without
- * `p#transcript`, the page is exactly as before. Paragraphs Bundles markup
- * is never read; only the content's own paragraphs are touched.
+ * Ids after the first are added here after the browser tried to jump, so the
+ * is-targeted class, not :target, is the reliable highlight.
  */
 
 (function (Drupal, once) {
