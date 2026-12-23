@@ -1,0 +1,172 @@
+/* cspell:ignore nightstory */
+/**
+ * @file
+ * APEX Events: Contact pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+  padding-block-end: 5rem;
+}
+
+.apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+  padding-block-start: 5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-contact-call .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 8rem;
+  }
+}
+
+/* Contact: the form has its frame, with name and email side by side. */
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px 24px;
+  padding: clamp(16px, 2vw, 32px);
+  border: 1px solid var(--r-border);
+}
+
+body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form > .form-item {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .webform-submission-form > :not(.form-item-your-name, .form-item-email) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* About: the four figures stand in the middle on phones. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol {
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0.75rem 1rem 0 0;
+    border-block-start: 2px solid var(--r-border);
+    font-size: 0.9rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(1) {
+    border-block-start-style: dashed;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(2) {
+    border-block-start-color: var(--r-link);
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li > p {
+    margin: 0;
+    font-weight: 400;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 1.5rem;
+  }
+}
+
+/* News list: the hero picture keeps a margin on its outer side. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin: 0;
+    padding: 0 0 1rem 1rem;
+    border-inline-start: 2px solid var(--r-border);
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(1) {
+    border-inline-start-style: dashed;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li:nth-child(2) {
+    border-inline-start-color: var(--r-link);
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol > li > p {
+    margin: 0;
+    font-weight: 400;
+  }
+}
+
+/* Watch list: the sign-up pair sits flat, without cards. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel .pb-ui-inner > .pb-content__full {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel textarea.form-textarea {
+    min-block-size: 4.5rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-call .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-call .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__button {
+    padding-block: 1rem;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 1.5rem;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel textarea.form-textarea {
+    min-block-size: 4.5rem;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-call .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
+
+/* About: opening and the two-column band. */
+@media (min-width: 62rem) {
+  /* Call for speakers: heading close to the panel, room below. */
+  body .apex-page .apex-main .hx-pg-contact-call .hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel.hx-sc-form-panel {
+    padding-block-start: 0;
+    padding-block-end: 4.2rem;
+  }
+
+  .apex-page .apex-main .hx-pg-contact-us .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+    padding-block-end: 4.5rem;
+  }
+}
+
+/* These bands sit on the page ground, so they are not clipped. */
+body .apex-page .apex-main .hx-pg-contact-call .node__content > .hx-sc-prose-simple.hx-sc-prose-simple:nth-child(9) {
+  clip-path: none;
+}

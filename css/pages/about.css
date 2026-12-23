@@ -1,0 +1,111 @@
+/* cspell:ignore nightstory */
+/**
+ * @file
+ * APEX Events: About pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block-start: 9.5rem;
+}
+/* About: the four figures stand in the middle on phones. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures :is(.pb-ui-inner, .pb-content__title, .pb-content__title *, p) {
+    text-align: center;
+  }
+}
+
+/* About: opening and the two-column band. */
+.apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+  padding-block-start: 0;
+}
+
+.apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-hero__text-inner .apex-field--text-formatted > p {
+  margin-block: 0;
+}
+
+.apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner .apex-field--text-formatted > p {
+  max-inline-size: 31.8rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-block: 0;
+}
+
+.apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing .pb-simple__inner .apex-field--text-formatted > p + p {
+  margin-block-start: 1rem;
+}
+
+.apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing > .pb-two-columns__inner > .pb-content__full > h2 {
+  margin-block-end: 1.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .hero-bundle-inner > .pb-u-image-full {
+    overflow: hidden;
+    block-size: 500px;
+  }
+
+  .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full > .pb-svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full > .pb-svg svg {
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures {
+    padding-block: 4.3rem;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead {
+    padding-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .hero-bundle-inner > .pb-u-image-full {
+    overflow: hidden;
+    block-size: 300px;
+  }
+
+  .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full > .pb-svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: 771px;
+    block-size: 300px;
+  }
+
+  .apex-page .apex-main .hx-pg-about-conference .paragraphs-bundles.pb-hero.hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full > .pb-svg svg {
+    inline-size: 771px;
+    block-size: 300px;
+  }
+
+  .apex-page .hx-pg-about-conference .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing {
+    padding-block: 2.5rem;
+  }
+
+  .apex-page .apex-main .hx-pg-about-conference .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full {
+    margin-inline: 1rem;
+  }
+}
+
+@media (min-width: 48rem) and (max-width: 61.9375rem) {
+  .apex-page .apex-main .hx-pg-about-conference .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full {
+    margin-inline: 1.75rem;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-about-conference .hx-sc-hero-masthead.hx-sc-hero-masthead .pb-u-image-full {
+    margin-inline: 3rem;
+  }
+}

@@ -1,0 +1,515 @@
+/* cspell:ignore nightstory */
+/**
+ * @file
+ * APEX Events: Landing pages: one topic, sector or campaign each.
+ */
+
+/* Program, announced sessions: one views-row holds three views-col. */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest {
+  padding-block: clamp(2.5rem, 1.6rem + 3vw, 4.5rem);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest h2.pb-content__title {
+  margin-block-end: 1.5rem;
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+  line-height: 1.25;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem 1.5rem;
+  padding-block: 1rem;
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Program, announced sessions: one views-row holds three views-col. */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .view-content > .views-row {
+  display: block;
+  padding: 0;
+  border: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field {
+  margin-block: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-featured-image img {
+  display: block;
+  margin-block-end: 0.75rem;
+  object-fit: cover;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 8 / 5;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-title {
+  font-size: 1.25rem;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-title h3 {
+  margin-block: 0 0.35em;
+  font-size: 1.5625rem;
+  line-height: 1.25;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-speaker {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary p {
+  margin-block: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-listing.pb-sl-listing--latest.hx-sc-rows-views-latest .views-row .views-field-apex-speaker {
+  line-height: 1.55;
+}
+
+/* Program, track key: the package prints the track names as a plain list in its own section after the tabs. */
+.hx-pg-landing-program.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {
+  padding: 1rem 0 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li {
+  margin: 0;
+  padding-inline-start: 0.6rem;
+  border-inline-start: 5px solid var(--r-border);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(1) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-link) 60%, var(--r-text));
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(2) {
+  border-inline-start-color: var(--r-button-background);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(3) {
+  border-inline-start-color: var(--r-text);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li:nth-child(4) {
+  border-inline-start-color: color-mix(in sRGB, var(--r-border) 80%, var(--r-text));
+}
+
+/* Program, day tables: the tab panel is as wide as the band, with a left rule on each cell. */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-tabs.hx-sc-tabs-text-top {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table {
+  border-spacing: 0 4px;
+  border-collapse: separate;
+  font-size: 1.0625rem;
+  inline-size: 100%;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td {
+  padding: 0.75rem 0.9rem;
+  vertical-align: top;
+  border: 0;
+  border-inline-start: 4px solid var(--r-border);
+  background: var(--r-button-background);
+}
+
+.hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td a {
+  font-weight: 700;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table :is(th, td):first-child {
+    inline-size: 9rem;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td:nth-child(2) {
+    inline-size: 14rem;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td:last-child {
+    inline-size: 16rem;
+  }
+}
+
+@media (max-width: 61.99875rem) {
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table :is(tbody, tr, th, td) {
+    display: block;
+  }
+
+  .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper table td {
+    margin-block-end: 4px;
+  }
+}
+
+/* Program, day tables: the tab panel is as wide as the band, with a left rule on each cell. */
+.hx-pg-landing-program .paragraphs-bundles.pb-sl.pb-sl-tabs.pb-sl-tabs--text.pb-sl-tabs--text.hx-sc-tabs-text-top:not(.pb-sl-tabs--vertical) .pb-tabs__tabset > .pb-tabs__tablist .pb-tabs__tab {
+  padding: 12px 24px;
+  font-size: 1rem;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl.pb-sl-tabs.pb-sl-tabs--text.pb-sl-tabs--text.hx-sc-tabs-text-top:not(.pb-sl-tabs--vertical) .pb-tabs__tabset .pb-tabs__panel {
+  padding: 2rem;
+}
+
+.hx-pg-landing-program .paragraphs-bundles.pb-sl-tabs.hx-sc-tabs-text-top .pb-tabs__panel .field--name-pb-content-body > h3 {
+  margin-block: 0 0.35em;
+  font-size: 1.5625rem;
+  line-height: 1.25;
+}
+
+/* Sponsors page. */
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem 1.5rem;
+  align-content: start;
+  box-sizing: border-box;
+  padding: 2rem;
+  border: 1px solid var(--r-border);
+  border-radius: 4px;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) > .pb-simple {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-icon__inner {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-content__full {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  text-align: start;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .icon-wrapper {
+  border-radius: 0;
+  background: none;
+  inline-size: 72px;
+  block-size: 72px;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-svg,
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-svg svg {
+  inline-size: 72px;
+  block-size: 72px;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon p {
+  margin: 0;
+  text-align: start;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards > .pb-grid__inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards .pb-grid__wrapper > .paragraph:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) > .pb-simple h3 {
+  margin-block: 0 0.5rem;
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon .pb-icon__header {
+  margin: 0;
+  padding: 0;
+  block-size: 72px;
+}
+
+@media (min-width: 36rem) {
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tickets, compare table: padded cells with a left rule, a bold first column, one block on narrow screens. */
+.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table {
+  border-spacing: 0 4px;
+  border-collapse: separate;
+  inline-size: 100%;
+}
+
+.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table th {
+  padding: 0.6rem 0.75rem;
+  text-align: start;
+  vertical-align: top;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table td {
+  padding: 0.75rem 0.9rem;
+  vertical-align: top;
+  border: 0;
+  border-inline-start: 4px solid var(--r-border);
+  background: var(--r-form-background);
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table thead {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table :is(tbody, tr, th, td) {
+    display: block;
+  }
+
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table td {
+    margin-block-end: 4px;
+  }
+
+  .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-intro-simple-table .apex-table__wrapper table th {
+    padding-inline: 0;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+  padding-block-end: 5.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+    padding-block-end: 6rem;
+  }
+
+  .apex-page .hx-pg-landing-tickets .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers:nth-child(4) {
+    padding-block-end: 6.5rem;
+  }
+
+  .apex-page .hx-pg-landing-venue .paragraphs-bundles.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec.hx-sc-facts-widget-spec {
+    padding-block-start: 6rem;
+  }
+}
+
+/* Phones and tablets: the same sections keep the page's side room, once. */
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+  padding: 48px clamp(1.25rem, 4vw, 48px);
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline > .hero-bundle-inner {
+  padding: 0;
+  background-position:
+    0 0,
+    0 100%;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper > * :is(.pb-content__title, .field__item, p) {
+  inline-size: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards {
+  padding-block-end: 64px;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * {
+  align-self: stretch;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-one-column > :first-child {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 62rem) {
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > [class*="tiers-diamond"] .pb-content__full > .pb-one-column {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > [class*="tiers-i4"] .pb-content__full > .pb-one-column {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > [class*="tiers-i5"] .pb-content__full > .pb-one-column {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Phones and tablets: the same sections keep the page's side room, once. */
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner {
+  border-radius: 10px;
+}
+
+body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+/* Program: day panel sits snug around the schedule table. */
+body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-tabs__panel > .pb-sl {
+  padding-block: 0;
+  margin-block-end: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top .pb-tabs__panel .apex-table__wrapper {
+  margin-block-end: 0;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-start: 4.3rem;
+    padding-block-end: 4.3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+    padding-block-end: 4.3rem;
+  }
+}
+
+/* Watch list: the sign-up pair sits flat, without cards. */
+@media (max-width: 47.9375rem) {
+  /* Session cards: rows sit close together. */
+  body .apex-page .apex-main .hx-pg-landing-program .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    row-gap: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+    padding-block: 0;
+    padding-inline: 16px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-wrapper.pb-hero__text-wrapper {
+    padding-inline: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .field--name-pb-content-body p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__action {
+    margin-block-start: 20px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards {
+    padding-block-end: 40px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-one-column {
+    padding: 26px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-one-column > :first-child .field--name-pb-content-body {
+    margin-block-start: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-one-column > :first-child h3 {
+    margin-block-end: 0;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-one-column > :first-child p {
+    margin-block-start: 10px;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-icon .field--name-pb-content-body p {
+    font-size: 1rem;
+  }
+
+  body[class] .apex-page .apex-main .hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-grid__wrapper > * .pb-icon .field--name-pb-content-body {
+    margin-block-start: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-content__full {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .icon-wrapper,
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-svg,
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-svg svg {
+    inline-size: 96px;
+    block-size: 96px;
+  }
+
+  .hx-pg-landing-sponsors.hx-pg-landing-sponsors.hx-pg-landing-sponsors .paragraphs-bundles.hx-sc-features-grid-icon-cards div.pb-one-column:not(.paragraph) .pb-icon.hx-it-content-landing-sponsors-logos-tiers-diamond-i2 .pb-icon__header {
+    block-size: 96px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .hero-bundle-inner > .pb-u-image-full {
+    overflow: hidden;
+    block-size: 500px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full > .pb-svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full > .pb-svg svg {
+    inline-size: 100%;
+    block-size: auto;
+  }
+}
+
+/* Venue opening: the picture box takes the editor's height. */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .hero-bundle-inner > .pb-u-image-full {
+    overflow: hidden;
+    block-size: 400px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full > .pb-svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: 800px;
+    block-size: 400px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full > .pb-svg svg {
+    inline-size: 800px;
+    block-size: 400px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-venue .paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner > .apex-field--text-formatted > p {
+    margin-block: 0;
+  }
+}
+
+/* These bands sit on the page ground, so they are not clipped. */
+body .apex-page .apex-main .hx-pg-landing-program .node__content > .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  clip-path: none;
+}

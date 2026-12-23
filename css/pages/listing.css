@@ -1,0 +1,357 @@
+/* cspell:ignore nightstory */
+/**
+ * @file
+ * APEX Events: Listing pages: a list of records.
+ */
+
+/* Sponsors page. */
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-grid__wrapper > .pb-icon > .pb-icon__inner {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  text-align: start;
+  border: 1px solid var(--r-border);
+  border-radius: 4px;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .pb-icon__header {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .icon-wrapper {
+  order: -1;
+  border-radius: 0;
+  background: none;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .pb-svg,
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .pb-svg svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title {
+  margin: 0;
+  padding: 1rem 1.5rem 0.25rem;
+  text-align: start;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title > .field {
+  padding: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field {
+  padding: 0 1.5rem 1.25rem;
+  text-align: start;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field p {
+  margin: 0 0 0.4rem;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel:not([aria-hidden="true"]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  align-items: stretch;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel > .pb-simple {
+  grid-column: 1 / -1;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel > .pb-icon {
+  inline-size: auto;
+  max-inline-size: none;
+  min-inline-size: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-icon__inner {
+  padding: 1rem;
+  text-align: start;
+  border: 0;
+  border-inline-start: 4px solid var(--r-border);
+  border-radius: 0;
+  background: color-mix(in sRGB, var(--r-text) 12%, var(--r-background));
+  block-size: 100%;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-content__full {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 0 1rem;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-icon__header {
+  display: contents;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .icon-wrapper {
+  grid-row: 1 / 3;
+  grid-column: 1;
+  align-self: start;
+  border-radius: 3px;
+  background: none;
+  inline-size: 96px;
+  block-size: 96px;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-svg,
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .pb-svg svg {
+  display: block;
+  inline-size: 96px;
+  block-size: 96px;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon :is(h4, .field) {
+  grid-column: 2;
+  margin: 0;
+  text-align: start;
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel:not([aria-hidden="true"]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon h3.pb-content__title {
+    font-size: 1.2rem;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon h4.pb-content__title {
+    font-size: 1.2rem;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    column-gap: 32px;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > * {
+    grid-column: 1 / -1;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > .hx-sc-features-grid-icon-cards + .hx-sc-prose-simple {
+    grid-row: 3;
+    grid-column: 1;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > .hx-sc-features-grid-icon-cards + .hx-sc-prose-simple + .hx-sc-band-image {
+    grid-row: 4;
+    grid-column: 1;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > .hx-sc-band-image + .hx-sc-rows-vvjf-board {
+    grid-row: 3 / span 2;
+    grid-column: 2;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-band-image .pb-image__wrapper > .pb-svg--art {
+    block-size: 330px;
+    overflow: hidden;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-band-image .pb-image__wrapper > .pb-svg--art > svg {
+    margin-block-start: -12%;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers > .node__content > * {
+    inline-size: 100%;
+    min-inline-size: 0;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field p:first-child {
+    font-size: 1.6rem;
+    line-height: 1.15;
+  }
+}
+
+/* Sponsors page. */
+.hx-pg-listing-speakers.hx-pg-listing-speakers.hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-grid-icon-cards > .pb-grid__inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers :is(.hx-sc-features-grid-icon-cards .pb-grid__wrapper, .hx-sc-tabs-text-top .pb-tabs__panel) .pb-icon .field p {
+  margin-block: 0;
+}
+
+.hx-pg-listing-speakers.hx-pg-listing-speakers :is(.hx-sc-features-grid-icon-cards .pb-grid__wrapper, .hx-sc-tabs-text-top .pb-tabs__panel) .pb-icon .field p + p {
+  margin-block-start: 1rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel .pb-icon .field {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-listing-speakers.hx-pg-listing-speakers .hx-sc-features-grid-icon-cards .pb-icon .field p + p {
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block-end: 9rem;
+  }
+
+  .apex-page .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block-start: 9rem;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-listing-speakers.hx-pg-listing-speakers .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: 1.6rem;
+  line-height: 1.15;
+}
+
+/* Speakers: a link inside a sentence stays a link. */
+body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .field--name-pb-content-body.field--name-pb-content-body.field--name-pb-content-body > p:nth-last-child(5) > a:only-child {
+  display: inline;
+  padding: 0;
+  text-decoration: underline;
+}
+/* Call for speakers: the form card sits close under its heading. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog {
+    padding-block: 4.3rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog.hx-sc-rows-views-changelog .views-row {
+    padding: 1rem 2rem 1rem 1.5rem;
+  }
+}
+
+/* Call for speakers: the form card sits close under its heading. */
+body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup :is(.pb-simple__inner, .pb-default__inner) {
+  padding: 0;
+  border: 0;
+}
+/* News list: the hero picture keeps a margin on its outer side. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .pb-u-image-full {
+    margin-inline-end: 3rem;
+  }
+}
+
+/* Watch list: the two starter talks fill the row in two columns. */
+@media (min-width: 48rem) {
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
+  }
+}
+
+/* Watch list: wide 16:9 pictures and a tight line under each talk title. */
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row .views-field-apex-featured-image img {
+  aspect-ratio: 16 / 9;
+}
+
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .views-row .views-field-apex-summary {
+  margin-block-start: 0;
+  line-height: 1.5;
+}
+
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest {
+  padding-block-end: 4.3rem;
+}
+/* Watch list: the library picture is cropped to a 4:3 frame. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns__middle .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns__middle .pb-svg {
+    display: block;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns__middle .pb-svg svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+/* Watch list: the sign-up pair sits flat, without cards. */
+body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup :is(.pb-simple__inner, .pb-default__inner) {
+  padding: 0;
+  border: 0;
+}
+
+@media (max-width: 47.9375rem) {
+  /* Starter talks: rows sit close together. */
+  body .apex-page .apex-main .hx-pg-listing-talks .paragraphs-bundles.hx-sc-rows-views-latest.hx-sc-rows-views-latest.hx-sc-rows-views-latest .view-content:has(> .views-row) {
+    row-gap: 0;
+  }
+
+  /* Whole-year picture: cropped to 4:3. */
+  body .apex-page .apex-main .hx-pg-listing-talks .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-image__wrapper.pb-card__image {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-image__wrapper.pb-card__image .pb-svg {
+    display: block;
+    block-size: 100%;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-talks .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-image__wrapper.pb-card__image svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    translate: 0 -50%;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-tabs-text-top .pb-tabs__panel:not([aria-hidden="true"]) > :not(.pb-icon) {
+    grid-column: 1 / -1;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-tabs-text-top.hx-sc-tabs-text-top.hx-sc-tabs-text-top {
+    padding-block-end: 1rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-speakers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(.field--name-pb-content-body > ul > li:nth-child(4):last-child) {
+    padding-block: 0 69px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-speakers .hx-sc-prose-simple .field--name-pb-content-body > ul:has(> li:nth-child(4):last-child) > li {
+    margin: 0;
+    padding-inline-start: 0.6rem;
+    border-inline-start: 5px solid var(--r-border);
+  }
+}

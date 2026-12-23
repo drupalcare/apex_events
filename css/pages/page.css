@@ -1,0 +1,397 @@
+/* cspell:ignore nightstory */
+/**
+ * @file
+ * APEX Events: Basic pages (legal, policy, sitemap and other plain pages).
+ */
+
+/* Register: button with a ticket glyph before the word. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+  columns: 3 19rem;
+  column-gap: 3rem;
+  padding-inline: 16px; /* Page gutter: narrow, wider from 62rem. */
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content {
+    padding-inline: 48px;
+  }
+}
+
+/* Register: button with a ticket glyph before the word. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
+  padding-inline: 0;
+  columns: auto;
+}
+
+@media (max-width: 61.9988rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.pb-sl-links .pb-link__inner .pb-content__full.pb-content__full {
+    padding-inline: calc(var(--apex-space-m) * 0.9417);
+  }
+}
+
+/* Register: button with a ticket glyph before the word. */
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  padding-block: 0.706em;
+}
+
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+  padding-block-end: 0; /* No band padding under the title block. */
+  column-span: all;
+  margin-inline: -32px;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-page-sitemap > .node__content > .paragraphs-bundles.hx-sc-intro-simple-intro {
+    margin-inline: -16px;
+  }
+}
+
+/* Register: button with a ticket glyph before the word. */
+.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-links-link-contents.hx-sc-links-link-contents {
+  break-inside: avoid;
+  padding-block-end: 2rem;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents h2.pb-content__title.pb-content__title {
+  margin: 0 0 0.5rem;
+  column-span: none;
+  font-size: 1.25rem;
+  line-height: 1;
+  break-after: avoid;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section {
+  inline-size: 100%;
+  max-inline-size: none;
+}
+
+/* Site map: apex_patterns sets the intro's top padding at 0,5,0, so this rule must beat it. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 50px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 77px;
+  }
+}
+
+/* Site map: apex_patterns sets the intro's top padding at 0,5,0, so this rule must beat it. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  margin-block-end: 11px;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro h1.pb-content__title {
+  margin-block-end: 10px;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro .field--name-pb-content-body p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap > .node__content > .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    margin-block-end: 69px;
+  }
+
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro h1.pb-content__title {
+    margin-block-end: 12px;
+  }
+}
+
+/* Site map: apex_patterns sets the intro's top padding at 0,5,0, so this rule must beat it. */
+.hx-pg-page-sitemap .paragraphs-bundles.pb-sl-links.pb-link.hx-sc-links-link-contents .pb-link-section a {
+  font-family: var(--apex-font-global), var(--apex-font-global-fallback);
+}
+/* An empty label field prints an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 2rem;
+  }
+
+  :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main article {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 32px;
+  }
+
+  :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main article > * {
+    grid-column: 1 / -1;
+  }
+
+  :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main article > :is(.hx-sc-prose-simple, .hx-sc-band-image) {
+    grid-column: 1;
+  }
+
+  :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main article > .hx-sc-band-image {
+    align-self: start;
+    margin-block-end: 72px;
+  }
+
+  :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main article > .hx-sc-rows-vvjf-board {
+    grid-row: 2 / span 2;
+    grid-column: 2;
+    min-inline-size: 0;
+  }
+}
+
+/* Home opening: the band ends with the same room it starts with. */
+:is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main article {
+  margin-block-start: -24px;
+}
+
+:is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .apex-page .apex-main .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row .pb-simple__inner.pb-simple__inner .field--name-pb-content-link a {
+  border-radius: 0;
+}
+
+/* Code of conduct: the opening has room around its title. */
+:is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro:has(h1) {
+  padding: 88px 48px;
+}
+/* Watch list: the sign-up pair sits flat, without cards. */
+@media (max-width: 47.9375rem) {
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 29px 40px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 8 / 5;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    translate: 0 -50%;
+    display: block;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper svg {
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body {
+    row-gap: 16px;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner {
+    padding: 26px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:nth-of-type(n + 5) {
+    padding: 16px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:nth-of-type(n + 5):nth-of-type(-n + 6) {
+    margin-block-start: 8px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:nth-of-type(n + 7) {
+    margin-block-start: -13px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p > b {
+    font-size: 3rem;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-end: 40px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight > .pb-ui-inner > .pb-content__full > h2.pb-content__title {
+    margin-block-end: 24px;
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner {
+    padding: 26px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner .field--name-pb-content-body > p + p {
+    margin-block-start: 16px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail h2.pb-content__title {
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-carousel__slides .pb-svg--art {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-carousel__slides .pb-svg--art svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-image__desc p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail h2.pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right h1.pb-content__title {
+    margin-block-end: 16px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
+    padding-block-end: 40px;
+  }
+}
+
+@media (min-width: 62rem) {
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right :is(.pb-simple__inner, .pb-content__full) {
+    justify-content: flex-start;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-carousel__slides .pb-svg--art {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-carousel__slides .pb-svg--art svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-image__desc p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail h2.pb-content__title {
+    margin-block-end: 0;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  body[class] .apex-page .apex-main article:is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti):is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) {
+    margin-block: calc(-1 * var(--apex-region-padding-block));
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
+    padding-block-end: 69px;
+  }
+
+  body[class] .apex-page .apex-main :is(.hx-pg-page-speaker, .hx-pg-page-aisha-rahman, .hx-pg-page-fatima-benali, .hx-pg-page-ingrid-halvorsen, .hx-pg-page-kenji-nakamura, .hx-pg-page-lucia-marchetti) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block: 69px;
+  }
+
+  /* Hotel: crop the map, centered. */
+  body .apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-image__inner {
+    position: relative;
+    overflow: hidden;
+    block-size: 20.6rem;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .hx-sc-band-image.hx-sc-band-image.hx-sc-band-image .pb-image__inner svg {
+    position: absolute;
+    inset-block-start: 40%;
+    inset-inline: 0;
+    inline-size: 100%;
+    block-size: auto;
+    max-inline-size: none;
+    translate: 0 -40%;
+  }
+
+  .apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
+    padding-block: 0;
+  }
+}
+
+/* About: opening and the two-column band. */
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .apex-field--text-formatted > p {
+  margin-block: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .hx-sc-hero-keyline.hx-sc-hero-keyline .pb-hero__text-inner .pb-hero__action {
+  margin-block-start: 1.25rem;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .pb-sl-two-col.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .apex-field--text-formatted > p:first-child {
+  margin-block-start: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .pb-sl-two-col.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .apex-field--text-formatted > p:last-child {
+  margin-block-end: 0;
+}
+
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .pb-sl-two-col.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-simple__inner .apex-field--text-formatted + .apex-field {
+  margin-block-start: 1.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block-end: 4.5rem;
+  }
+}
+
+/* About: opening and the two-column band. */
+.apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
+  display: flex;
+  align-items: center;
+  inline-size: fit-content;
+  min-block-size: 3rem;
+  margin-block-start: 0.75rem;
+  padding-block: 0;
+  padding-inline: 1.5rem;
+  text-decoration: none;
+  border: 2px solid;
+  border-radius: 3px;
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main :is(.hx-pg-page-hotel, .hx-pg-page-hotel-kadepoort, .hx-pg-page-hotel-oosterhaven, .hx-pg-page-hotel-zuiderlicht) .paragraphs-bundles.hx-sc-features-two-columns-media-row .field--name-pb-content-link-secondary a {
+    padding-inline: 1.2rem;
+  }
+}
+
+/* Full-bleed bands: the 100vmax shadow is clipped to the band's own height so it bleeds sideways only. */
+.apex-page :is(.hx-pg-page-conduct, .hx-pg-page-about-this-design) .hx-sc-intro-simple-essay {
+  clip-path: inset(0 -100vmax);
+}
