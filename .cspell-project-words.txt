@@ -190,3 +190,4 @@ xxlg
 zindex
 zuiderlicht
 zuidoever
+changefreq

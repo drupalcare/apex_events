@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Events is a demo of a Drupal theme for conferences. The conference, its speakers, sponsors, prices and dates on this site are invented."}'
+      value: '{"description":"APEX Events is a demo of a Drupal theme for conferences. The conference, its speakers, sponsors, prices and dates on this site are invented.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -52,9 +52,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>This site shows the APEX Events theme for Drupal, made by Flash Web Center. The conference on it is fictional.</p>'
@@ -89,9 +86,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>APEX Events 2027 does not exist. The conference, its speakers, sponsors, hotels, prices and dates were invented to fill the pages, and nothing on this site is an offer.</p><h3>What the demo shows</h3><p>A conference site with a program, speaker and session pages, tickets, a venue and hotels, sponsors, news, recordings, a call for speakers and a scholarship form. Every page is built from the layouts and page parts that come with the theme.</p><h3>The forms</h3><p>The forms on this site are demos. They send nothing and keep nothing.</p><h3>Where to get the theme</h3><p>The APEX Events theme is free on Drupal.org. The demo was made by Flash Web Center.</p><ul><li><a href="https://www.drupal.org/project/apex_events">APEX Events, free on Drupal.org</a></li><li><a href="https://flashwebcenter.com/">Flash Web Center</a></li><li><a href="/contact">Contact us</a></li></ul>'

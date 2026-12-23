@@ -39,7 +39,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Events 2027 is three days of talks for people who build software: 60 sessions, four tracks, September 22 to 24 in Rotterdam."}'
+      value: '{"description":"APEX Events 2027 is three days of talks for people who build software: 60 sessions, four tracks, September 22 to 24 in Rotterdam.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -56,9 +56,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -75,9 +72,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_grid_body:
                     -
                       entity:
@@ -94,9 +88,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_main:
                             -
                               entity:
@@ -113,9 +104,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><a href="#a-11-1-day-1">22 Wednesday</a></p>'
@@ -168,9 +156,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_main:
                             -
                               entity:
@@ -187,9 +172,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><a href="#a-11-2-day-2">23 Thursday</a></p>'
@@ -242,9 +224,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_main:
                             -
                               entity:
@@ -261,9 +240,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p><a href="#a-11-3-day-3">24 Friday</a></p>'
@@ -332,9 +308,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>September 22 to 24, 2027</p><h1>APEX Events 2027, Rotterdam</h1><p>Sixty sessions, four tracks, one building on the Maas. Three days with the people who run the software you use, at Het Baken Congress Center. Doors open at 8:00 am each day.</p>'
@@ -366,9 +339,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_grid_body:
                     -
                       entity:
@@ -385,9 +355,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><b>3</b> days in one building</p>'
@@ -413,9 +380,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><b>60</b> sessions to choose from</p>'
@@ -441,9 +405,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><b>4</b> tracks side by side</p>'
@@ -469,9 +430,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><b>1,200</b> people, 31 countries</p>'
@@ -560,9 +518,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -579,9 +534,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -598,9 +550,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Every talk describes a system running in production, named and measured, with the part that went wrong left in.</p>'
@@ -627,9 +576,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_events:events-why-running-d77a23'
@@ -678,9 +624,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -697,9 +640,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Platform, Data, Interface and Practice run side by side. Move between them freely all three days.</p>'
@@ -726,9 +666,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_events:events-why-tracks-e84ee0'
@@ -777,9 +714,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -796,9 +730,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>1,200 attendees, a 90-minute lunch and an open speakers table in the Expo Hall every afternoon.</p>'
@@ -825,9 +756,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_events:events-why-people-d7fac6'
@@ -897,9 +825,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2 id="a-11-1-day-1"><span id="a-11-3-day-3"></span><span id="a-11-2-day-2"></span>What is on, day by day</h2>'
@@ -925,9 +850,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -944,9 +866,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -963,9 +882,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>Day 1, Wednesday, September 22</h3><table><thead><tr><th scope="col">Time</th><th scope="col">Maas Hall</th><th scope="col">Willems Hall</th><th scope="col">Delta Room</th><th scope="col">Kop Room</th></tr></thead><tbody><tr><th scope="row">9:30 am</th><td colspan="4">Opening keynote, Maas Hall<br><a href="/program/the-cost-of-everything">The Cost of Everything</a><br>Dr. Ngozi Adeleke</td></tr><tr><th scope="row">11:00 am</th><td><a href="/program/rolling-back-at-3am">Rolling Back at 3am</a><br>Fatima Benali<br>Platform, Maas Hall</td><td><a href="/program/your-warehouse-is-a-queue">Your Warehouse Is a Queue</a><br>Petr Novak<br>Data, Willems Hall</td><td><a href="/program/the-component-nobody-uses">The Component Nobody Uses</a><br>Rafael Duarte<br>Interface, Delta Room</td><td><a href="/program/estimates-are-a-conversation">Estimates Are a Conversation</a><br>Nora Lindqvist<br>Practice, Kop Room</td></tr><tr><th scope="row">4:45 pm</th><td colspan="4">Keynote, Maas Hall<br><a href="/program/accessible-by-default">Accessible by Default, Not by Audit</a><br>Lucia Marchetti</td></tr></tbody></table>'
@@ -997,9 +913,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1016,9 +929,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>Day 2, Thursday, September 23</h3><table><thead><tr><th scope="col">Time</th><th scope="col">Room</th><th scope="col">Session</th><th scope="col">Speaker</th></tr></thead><tbody><tr><th scope="row">9:00 am</th><td>Maas Hall</td><td>Keynote <b>Small Models, Sharp Edges</b></td><td>Kenji Nakamura</td></tr><tr><th scope="row">10:15 am</th><td>Willems Hall</td><td><b>Feature Stores Without the Store</b></td><td>Mei Chen</td></tr><tr><th scope="row">11:15 am</th><td>Delta Room</td><td><b>Two Hundred Forms, One Error Summary</b></td><td>Aisha Rahman</td></tr><tr><th scope="row">1:45 pm</th><td>Maas Hall</td><td><b>Cutting the Bill in Half Without Cutting the Service</b></td><td>Yusuf Demir</td></tr><tr><th scope="row">2:40 pm</th><td>Kop Room</td><td><b>Writing the Postmortem Nobody Skips</b></td><td>Oliver Brandt</td></tr></tbody></table>'
@@ -1050,9 +960,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1069,9 +976,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<h3>Day 3, Friday, September 24</h3><table><thead><tr><th scope="col">Time</th><th scope="col">Room</th><th scope="col">Session</th><th scope="col">Speaker</th></tr></thead><tbody><tr><th scope="row">9:00 am</th><td>Willems Hall</td><td><b>Ten Years of One Database</b></td><td>Sanne de Vries</td></tr><tr><th scope="row">10:15 am</th><td>Maas Hall</td><td><b>Supply Chain Attacks Are Boring Now</b></td><td>Tomasz Wozniak</td></tr><tr><th scope="row">11:15 am</th><td>Delta Room</td><td><b>Plain Language Is an Engineering Problem</b></td><td>Leila Nassar</td></tr><tr><th scope="row">1:30 pm</th><td>Studio 1</td><td><b>Workshop: Load Testing You Will Repeat</b></td><td>Marcus Vogel</td></tr><tr><th scope="row">3:45 pm</th><td>Maas Hall</td><td>Keynote <b>Twelve Years of One Monolith</b></td><td>Ingrid Halvorsen</td></tr></tbody></table>'
@@ -1121,9 +1025,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<ul><li>Platform and Infrastructure</li><li>Data and Machine Learning</li><li>Interface and Accessibility</li><li>Practice and Craft</li></ul>'
@@ -1155,9 +1056,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -1174,9 +1072,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>Wednesday, 9:30 am.</b> Dr. Ngozi Adeleke, Principal Engineer at Velmarrow Cloud in Lagos, opens the conference with what a running system really costs.</p>'
@@ -1217,9 +1112,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>Wednesday, 4:45 pm.</b> Lucia Marchetti, Design Systems Lead at Banca Sereno in Milan, on building access in before anyone had to check for it.</p>'
@@ -1260,9 +1152,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>Thursday, 9:00 am.</b> Kenji Nakamura, Head of Data Platform at Rakuwa in Tokyo, on where a small model beats a large one, and where it cuts you.</p>'
@@ -1303,9 +1192,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><b>Friday, 3:45 pm.</b> Ingrid Halvorsen, Chief Technology Officer at Nordvik Rail in Oslo, closes the conference with one system that never got split.</p>'
@@ -1388,9 +1274,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/speakers">All 38 confirmed speakers</a></p>'
@@ -1416,9 +1299,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'Dates to keep in 2027'
@@ -1451,9 +1331,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1470,9 +1347,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>All prices exclude 21 percent VAT.</p>'
@@ -1510,9 +1384,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_events:events-tickets-acbbfc'
@@ -1541,9 +1412,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_grid_body:
                     -
                       entity:
@@ -1560,9 +1428,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_display_css_classes:
                             -
                               value: hx-it-content-home-pricing-tickets-i3-i1
@@ -1600,9 +1465,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_display_css_classes:
                             -
                               value: hx-it-content-home-pricing-tickets-i3-i2
@@ -1642,9 +1504,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_display_css_classes:
                             -
                               value: hx-it-content-home-pricing-tickets-i3-i3
@@ -1699,9 +1558,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_grid_body:
                     -
                       entity:
@@ -1718,9 +1574,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_display_css_classes:
                             -
                               value: hx-it-content-home-pricing-tickets-i4-i1
@@ -1756,9 +1609,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_display_css_classes:
                             -
                               value: hx-it-content-home-pricing-tickets-i4-i2
@@ -1857,9 +1707,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -1876,9 +1723,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_events:events-remote-e01008'
@@ -1907,9 +1751,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_accordion_section:
                     -
                       entity:
@@ -1926,9 +1767,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -1945,9 +1783,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Watch all four tracks live and ask questions from your desk. <a href="/tickets-register">Get an online ticket</a>.</p>'
@@ -1976,9 +1811,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -1995,9 +1827,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The student ticket covers all three days in Rotterdam.</p>'
@@ -2026,9 +1855,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -2045,9 +1871,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>There are thirty scholarships, and each one includes travel. <a href="/scholarships">How to apply</a>.</p>'
@@ -2076,9 +1899,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_accordion_body:
                             -
                               entity:
@@ -2095,9 +1915,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Every talk goes into <a href="/watch">the free library</a>. You need no account and no email address.</p>'
@@ -2198,9 +2015,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -2217,9 +2031,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -2236,9 +2047,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A 1930s shipping terminal on the south bank of the Maas in Rotterdam, converted in 2016. All four halls are in this one building.</p>'
@@ -2279,9 +2087,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -2298,9 +2103,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A 4-minute walk from Wilhelminaplein metro station, 7 minutes from Rotterdam Centraal on line D or E. The route is step-free from the platform to every room.</p>'
@@ -2341,9 +2143,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -2360,9 +2159,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Rooms start at 42 euros a night in the four partner hotels. The hotel block for attendees is open until Friday, August 20, 2027.</p>'
@@ -2430,9 +2226,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/venue-and-travel">Plan your trip</a></p>'
@@ -2458,9 +2251,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -2477,9 +2267,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Velmarrow Cloud is the lead sponsor of APEX Events 2027 in Rotterdam.</p>'
@@ -2538,9 +2325,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Norrvind Systems and Quillhaven AI are the two platinum sponsors this year.</p>'
@@ -2599,9 +2383,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Kestrawick Data, Brackwater Security, Ordivane Labs and Paywenlow.</p>'
@@ -2660,9 +2441,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tallowmere, Marrowfen Analytics, Dunevrick, Kadevolt, Formelune and Fernquoit.</p>'
@@ -2721,9 +2499,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Kranenkade Coders, Rivierkant Python Club, Zuidoever Devs and Open Kade.</p>'
@@ -2782,9 +2557,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><a href="/become-a-sponsor">Sponsor or exhibit in 2027</a> and meet 1,200 people who build software.</p>'
@@ -2864,9 +2636,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -2883,9 +2652,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>November 24, 2026</p>'
@@ -2926,9 +2692,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>November 17, 2026</p>'
@@ -2969,9 +2732,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>November 10, 2026</p>'
@@ -3033,9 +2793,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -3052,9 +2809,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_events:events-watch-still-df8e50'
@@ -3083,9 +2837,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>All 58 talks from the 2026 edition are online, free and captioned. Start with The Deploy That Took Four Days by Fatima Benali, 38 minutes.</p>'
@@ -3123,9 +2874,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>I came back with three things we shipped the following month, and the phone number of the person who had already solved the fourth.</p></blockquote><p>Sample attendee quote. Marieke Jansen, platform engineer, attended 2024, 2025 and 2026.</p>'
@@ -3202,9 +2950,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -3221,9 +2966,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Six emails a year, no more: program announcements, ticket dates and the day the recordings go up.</p>'
@@ -3256,9 +2998,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_webform:
                     -
                       target_id: fw_news
