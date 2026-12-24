@@ -35,7 +35,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Events is a demo of a Drupal theme for conferences. The conference, its speakers, sponsors, prices and dates on this site are invented.","robots":"index, follow"}'
+      value: '{"description":"APEX Events is a demo of a Drupal theme for conferences. The conference, its speakers, sponsors, prices and dates on this site are invented."}'
   pb_content_type_body:
     -
       entity:

@@ -37,7 +37,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"The Code of Conduct for APEX Events 2027: how we ask attendees, speakers, sponsors and volunteers to treat each other, and who to tell if something is wrong."}'
+      value: '{"description":"The Code of Conduct for APEX Events 2027: how attendees, speakers, sponsors and volunteers treat each other, and who to tell if something is wrong."}'
   pb_content_type_body:
     -
       entity:
@@ -54,9 +54,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>For everyone at APEX Events: attendees, speakers, sponsors, volunteers and the people who run it.</p>'
@@ -91,9 +88,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Twelve hundred people from 31 countries share one building for three days. Disagree about the work as much as you like. Be kind about the person.</p><h3>Do</h3><p>Let people finish. Make room in the circle for someone standing alone. Use the name on the badge. Ask before you take a photo, and take no for an answer the first time.</p><h3>Do not</h3><p>No harassment, insults or threats. No comments on anyone’s body, accent, faith, age, gender or disability. No following people, no unwanted touch, no pressure to drink. This covers the talks, the Expo Hall, the evenings and every online channel.</p><h3>If something is wrong</h3><p>Tell a volunteer at the registration desk, or call 555-0168. If you are in danger, call 112 first. You can bring a friend, and you do not have to be certain before you speak.</p>'
