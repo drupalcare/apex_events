@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: f3fcd6ce-9913-4c1b-b611-f3dd35846565
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_proposal/confirmation
+  alias:
+    -
+      value: /form/fw-proposal/confirmation
+  status:
+    -
+      value: true

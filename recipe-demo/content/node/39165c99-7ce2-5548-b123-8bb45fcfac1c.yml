@@ -20,7 +20,7 @@ default:
       value: 'The Deploy That Took Four Days'
   created:
     -
-      value: 1797220201
+      value: 1798174614
   promote:
     -
       value: false
@@ -392,7 +392,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<table><tbody><tr><th scope="row">0:00</th><td>The plan: one column, ten minutes</td></tr><tr><th scope="row">6:30</th><td>Monday: a copy that never catches up</td></tr><tr><th scope="row">14:10</th><td>Tuesday and Wednesday: reasons to wait</td></tr><tr><th scope="row">24:45</th><td>Thursday: stopping, and going back</td></tr><tr><th scope="row">32:00</th><td>Questions from the hall</td></tr></tbody></table>'
+                              value: '<table><caption>Start time of each part of the talk</caption><tbody><tr><th scope="row">0:00</th><td>The plan: one column, ten minutes</td></tr><tr><th scope="row">6:30</th><td>Monday: a copy that never catches up</td></tr><tr><th scope="row">14:10</th><td>Tuesday and Wednesday: reasons to wait</td></tr><tr><th scope="row">24:45</th><td>Thursday: stopping, and going back</td></tr><tr><th scope="row">32:00</th><td>Questions from the hall</td></tr></tbody></table>'
                               format: fw_full
                           pb_display_bg_opacity:
                             -

@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 80bb8bd8-7683-495a-a3a3-b8f341e24a3d
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_apply/drafts
+  alias:
+    -
+      value: /form/fw-apply/drafts
+  status:
+    -
+      value: true

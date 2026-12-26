@@ -19,7 +19,7 @@ default:
       value: Tickets
   created:
     -
-      value: 1797220201
+      value: 1798174614
   promote:
     -
       value: false
@@ -558,7 +558,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<table><thead><tr><th scope="col">Ticket</th><th scope="col">Days in Rotterdam</th><th scope="col">Talks on video</th><th scope="col">Live online</th><th scope="col">Questions</th><th scope="col">Expo Hall</th></tr></thead><tbody><tr><th scope="row">In Rotterdam</th><td>All three days</td><td>Every talk on video</td><td>No live stream</td><td>Ask in the room</td><td>Expo Hall included</td></tr><tr><th scope="row">Student</th><td>All three days</td><td>Every talk on video</td><td>No live stream</td><td>Ask in the room</td><td>Expo Hall included</td></tr><tr><th scope="row">Online</th><td>No seat in Rotterdam</td><td>Every talk on video</td><td>All four tracks, live</td><td>Ask from your desk</td><td>No Expo Hall</td></tr></tbody></table>'
+              value: '<table><caption>What each ticket includes</caption><thead><tr><th scope="col">Ticket</th><th scope="col">Days in Rotterdam</th><th scope="col">Talks on video</th><th scope="col">Live online</th><th scope="col">Questions</th><th scope="col">Expo Hall</th></tr></thead><tbody><tr><th scope="row">In Rotterdam</th><td>All three days</td><td>Every talk on video</td><td>No live stream</td><td>Ask in the room</td><td>Expo Hall included</td></tr><tr><th scope="row">Student</th><td>All three days</td><td>Every talk on video</td><td>No live stream</td><td>Ask in the room</td><td>Expo Hall included</td></tr><tr><th scope="row">Online</th><td>No seat in Rotterdam</td><td>Every talk on video</td><td>All four tracks, live</td><td>Ask from your desk</td><td>No Expo Hall</td></tr></tbody></table>'
               format: fw_full
           pb_content_title:
             -

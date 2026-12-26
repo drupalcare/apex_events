@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 7a2e8700-ccb0-4762-a791-e0415ac5b880
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_become_a_sponsor/drafts
+  alias:
+    -
+      value: /form/fw-become-a-sponsor/drafts
+  status:
+    -
+      value: true

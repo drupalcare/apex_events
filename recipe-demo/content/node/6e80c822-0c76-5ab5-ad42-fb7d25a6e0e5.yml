@@ -16,7 +16,7 @@ default:
       value: 'Call for Speakers'
   created:
     -
-      value: 1797220201
+      value: 1798174614
   promote:
     -
       value: false
@@ -588,7 +588,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<table><thead><tr><th scope="col">Format</th><th scope="col">Length</th><th scope="col">Sessions and notes</th></tr></thead><tbody><tr><th scope="row">Talk</th><td>40 minutes, with 8 for questions</td><td>The main format, 36 of the 60 sessions.</td></tr><tr><th scope="row">Deep dive</th><td>75 minutes</td><td>One subject taken to the bottom. Six sessions, best if you have taught it before.</td></tr><tr><th scope="row">Workshop</th><td>90 minutes, 40 seats</td><td>Laptops out. Six sessions, plus the longer workshops on Tuesday, September 21.</td></tr><tr><th scope="row">Lightning talk</th><td>5 minutes, no questions</td><td>Eight sessions on Thursday afternoon. Use the same form; it is read in the same round.</td></tr><tr><th scope="row">Panel</th><td>45 minutes, four people at most</td><td>Four sessions. Propose the whole panel, with every name and their agreement.</td></tr></tbody></table>'
+              value: '<table><caption>Session formats, lengths and notes</caption><thead><tr><th scope="col">Format</th><th scope="col">Length</th><th scope="col">Sessions and notes</th></tr></thead><tbody><tr><th scope="row">Talk</th><td>40 minutes, with 8 for questions</td><td>The main format, 36 of the 60 sessions.</td></tr><tr><th scope="row">Deep dive</th><td>75 minutes</td><td>One subject taken to the bottom. Six sessions, best if you have taught it before.</td></tr><tr><th scope="row">Workshop</th><td>90 minutes, 40 seats</td><td>Laptops out. Six sessions, plus the longer workshops on Tuesday, September 21.</td></tr><tr><th scope="row">Lightning talk</th><td>5 minutes, no questions</td><td>Eight sessions on Thursday afternoon. Use the same form; it is read in the same round.</td></tr><tr><th scope="row">Panel</th><td>45 minutes, four people at most</td><td>Four sessions. Propose the whole panel, with every name and their agreement.</td></tr></tbody></table>'
               format: fw_full
           pb_content_title:
             -
@@ -1859,6 +1859,9 @@ default:
           pb_display_slide_prev_next:
             -
               value: true
+          pb_display_slide_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:
