@@ -2,7 +2,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: apex_events_scheme
-label: apex_events_scheme
+label: 'APEX Events'
 description: ''
 weight: 0
 created: 1797220382
