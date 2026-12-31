@@ -7,9 +7,8 @@ public queue.
 
 ## Where a change belongs
 
-- This theme: the printed-program look, the page order in
-  `partials/_composition.html.twig`, the speaker, venue and program templates
-  and the two components.
+- This theme: the printed-program look, the color scheme, the page styles, the
+  templates in `templates/` and the two recipes.
 - [apex_theme](https://www.drupal.org/project/apex_theme): page structure,
   regions and shared templates. If an issue shows with APEX Theme alone,
   report it there.
@@ -20,7 +19,7 @@ public queue.
 ## CSS rules
 
 - Use the APEX tokens and scheme properties: no hardcoded colors outside
-  `css/base/variables.css`.
+  `css/scheme/`.
 - Use logical properties only, so right-to-left languages work. Stylelint
   rejects `margin-left` and its relatives.
 - Write brand defaults in a layer that loses to the site owner's settings.
@@ -41,4 +40,3 @@ files.
 - [ ] phpcs, phpstan and twig-cs pass, with a file count above zero
 - [ ] the change belongs in this theme, not in `apex_theme` or an APEX module
 - [ ] no new hardcoded color
-- [ ] a change to the page order has a test in `tests/`

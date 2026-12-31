@@ -30,6 +30,87 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_events_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about
+              /about-this-design
+              /accommodation
+              /accommodation/hotel-kadepoort
+              /accommodation/hotel-oosterhaven
+              /accommodation/hotel-waterkant
+              /accommodation/hotel-zuiderlicht
+              /become-a-sponsor
+              /call-for-speakers
+              /code-of-conduct
+              /contact
+              /faq
+              /news
+              /news/early-bird-tickets-end-march-5
+              /news/first-24-sessions-announced
+              /news/hotel-block-is-open
+              /news/ingrid-halvorsen-closes-the-conference
+              /program
+              /program/accessible-by-default
+              /program/estimates-are-a-conversation
+              /program/rolling-back-at-3am
+              /program/the-component-nobody-uses
+              /program/the-cost-of-everything
+              /program/your-warehouse-is-a-queue
+              /scholarships
+              /search
+              /sitemap
+              /speakers
+              /speakers/aisha-rahman
+              /speakers/fatima-benali
+              /speakers/ingrid-halvorsen
+              /speakers/kenji-nakamura
+              /speakers/lucia-marchetti
+              /speakers/ngozi-adeleke
+              /sponsors
+              /tickets-register
+              /user/login
+              /venue-and-travel
+              /watch
+              /watch/last-year-recording-three
+              /watch/last-year-recording-two
+              /watch/the-deploy-that-took-four-days
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Events Theme Demo | APEX Events'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Events: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_events/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_events/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_announcement:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_location:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_person:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_resource:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_announcement:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Announcement (card layout) on the APEX Events site: browse the full list and open any entry to read it in full.'
